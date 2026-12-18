@@ -43,7 +43,7 @@ unknowable from the client. The iOS binary was not examined.
 | You want | Go to |
 |---|---|
 | The short version | [docs/final-verdict.md](docs/final-verdict.md) |
-| The actual code structures | [snippets/](snippets/) |
+| Plain-language feature guides | [features/](features/) |
 | What each variable means | [docs/field-definitions.md](docs/field-definitions.md) |
 | Full lane reports | [reports/](reports/) |
 | Raw census data | [evidence/](evidence/) |
@@ -54,6 +54,7 @@ unknowable from the client. The iOS binary was not examined.
 ```
 README.md            this file
 docs/                verdict, field definitions
+features/            plain-language guide per system, one README each
 snippets/            recovered schemas, class chains, gate keys, inventories
 reports/             per-lane analysis reports
 evidence/            census JSON, string hits, identifier tables

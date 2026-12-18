@@ -1,6 +1,6 @@
 9a46bdb5850cfb724eb7a912a3a6bab965fcb918ee9c08762ac598ee47ef901a  ./.gitignore
 cfa48d4772794f61a88ff842ab7163366bc8f59a7a3e22a306430d3674976962  ./PROVENANCE.md
-f1cfe56842b80b3e79cad9d33dba42edef260f4e3897f8faa96ba1550abe5cdb  ./README.md
+6a701673646e501b0bcec1170955ce16369440693f72f1c0a1259c29f4e70077  ./README.md
 5bd148a997735fe06ffceba1feb4c307633cae4c06df681bbb16bd50ef1352e0  ./assets/infographic.png
 fe2c05b87fb3c667770ce32a5beb99d21bcfe0ed09d54f361dc222c1537f529f  ./docs/field-definitions.md
 e50be324b37cc1a1e0978259f417b61fb993a0eb9c5312aa09b61910e24fe1e6  ./docs/final-verdict.md
@@ -51,6 +51,19 @@ b9d6bc268c033ddca1233a1bd68cb6189d0bde3415a05daa60a03476b272a644  ./evidence/sec
 dd69bae0974b92b6cfb7f2ceb278deab4a399448f8b30f1e385b82a41d2834cb  ./evidence/secondary/lane4-taxonomy/work/manifest-strings.txt
 47633c34a4bfa0e1aacf20d73ec5996ba2ca9313eafaf8a122ab8ed3ad43a635  ./evidence/telemetry-lane/census.json
 011e2dbf0ebc536d3fe4fe4cc3c925eefc04b26b6296217592f7183ff0e3fef0  ./evidence/verify-output.txt
+8f262b0bd3c98590131c2632cd17148ca82846470b9ce1a1e591176373b0bb61  ./features/README.md
+b714de51c704248278d92eac5c5e4b720bae120e411ec160017ef4fb6c18fe20  ./features/age-and-gender/README.md
+e3d44c9c0523ee6c10f1bb4fa6c364cc72c8b1ef174d858fd4345b7ea7147206  ./features/clipboard-wifi-touch/README.md
+1776b6240c26bf6e1d8ae77af064cec317fa66e608c11dfee1cb7bbf3a0bebaf  ./features/device-bundle/README.md
+25171b42218e9893497d07c284d578c75c1ebf6bf3df500a30f94a853088c997  ./features/drowsy-detection/README.md
+c882ab96185214a5fbcf57cdb392454afc5b9e1050d05efe6ae58815d02c22d3  ./features/handedness/README.md
+36e9798fe82f01f18225a70f2dd21451fe4ad55f57e395185e85443d5aec1d5a  ./features/installed-app-detection/README.md
+549d7bc1431a53b000bebcf518509d2b87767473e644c45a04d283fdd7989272  ./features/lie-down-detector/README.md
+f644ba0500b3ae13cf658295d8e74a7341e5612b371d445ec5335eccea4dbcea  ./features/next-open-prediction/README.md
+a8a1da097e889287b986adbaad2466c6d924231bf36b62725e4d79e91b43489d  ./features/obscured-layer/README.md
+8a46a06790f58f319060bf78c7343716528e38c43e6fe92cbc00ee912f37b770  ./features/play-time-prediction/README.md
+d8c54bdfbfaee0b8ba18ea9acd9d50dbbfb77ac4a9b1409419b911acb37acb12  ./features/recommend-scores/README.md
+007f81b2e83e6b9df42f58302a9ea4383de062cacf4db116c46913e95cbd8144  ./features/server-gates/README.md
 aa930576a09641b965c2472d526b5df5c6d0b5e123815d9f919fda19048762dc  ./reports/REPORT.md
 ba0ec1d0d87abcf12af9b933aa3849c625b371f29f28e0622c39d9fdc965bb4e  ./reports/REPORT2.md
 d6e1e21b4a09c550cfa5d786ba81ba0b33975442c9bae8ba5164f2c7f4460af2  ./reports/config-lane/REPORT-CONFIG.md
