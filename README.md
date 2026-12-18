@@ -51,15 +51,18 @@ unknowable from the client. The iOS binary was not examined.
 
 ## Layout
 
-```
-README.md            this file
-docs/                verdict, field definitions
-features/            plain-language guide per system, one README each
-snippets/            recovered schemas, class chains, gate keys, inventories
-reports/             per-lane analysis reports
-evidence/            census JSON, string hits, identifier tables
-scripts/             census and scan scripts used
-assets/              infographic
+```text
+assets/
+docs/
+evidence/
+features/
+reports/
+scripts/
+snippets/
+.gitignore
+MANIFEST.sha256
+PROVENANCE.md
+README.md
 ```
 
 ## Provenance
