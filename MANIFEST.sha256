@@ -1,4 +1,4 @@
-9a46bdb5850cfb724eb7a912a3a6bab965fcb918ee9c08762ac598ee47ef901a  ./.gitignore
+9f353792361d5d7e28268d5639bdcd209ad998603d8ae01e63aa8b7715795ed3  ./.gitignore
 cfa48d4772794f61a88ff842ab7163366bc8f59a7a3e22a306430d3674976962  ./PROVENANCE.md
 f20eeafe64ab7dbfb5dcec7fb367d2436ed53b6fd9d9ed1a3b2a4603391debfe  ./README.md
 53dee73b974d4e9396ba5ba503188d19d1642f6945862778cc7b164cb64d8089  ./assets/readme-hero.png
@@ -80,7 +80,6 @@ c0a04a3e05775d1ffe38d9468bf69242745eed6428ca47515b8ed80bacee12d1  ./reports/seco
 30bae27c8cb3ec08c1889778a37d50a38a63c53a9c442f581b4a02f4a3924bb6  ./reports/secondary/lane4-taxonomy/REPORT-LANE4.md
 c84bc4d5c33a3b40f81ca91d9dd3c298c12f28ab72d81fc7ac37a5f9c007a018  ./reports/secondary/lane4-taxonomy/work/taxonomy-draft.md
 48db638c2e5bb5ed39edc25d51b622bc9618b4bacad06ee2004b3c5480a1097e  ./reports/telemetry-lane/REPORT-TELEMETRY.md
-e1378a13128af30791bafd262bac99013484c4b6618183190a7df1ded8819030  ./scripts/__pycache__/verify.cpython-312.pyc
 ae5fb332c09de87d4f9fefbfa7576b2ed6e2a02b1303f0ad1b0c546cff698572  ./scripts/config-lane/scan.py
 ce9744eff9168fcc07e61490a6c20972770b1e2f58672dd9a76f27610666d752  ./scripts/hydrogen/census.py
 094f8e21e5e7afd1ef3f6fc4fe415797f191d3b6f2c8b6304ace9f3e7ed9ad2b  ./scripts/native-lane/extract.py

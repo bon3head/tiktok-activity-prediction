@@ -4,3 +4,5 @@
 *.dex
 *.epmock
 slices/
+__pycache__/
+*.pyc
