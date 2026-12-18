@@ -1,0 +1,46 @@
+XAPK sha256: 36d59cd3010df0eb76f85dc901ba0b08a230addd2354889f97088c9ec5349c48
+PIN MATCH
+
+com.zhiliaoapp.musically.apk!classes4.dex: 7964548 bytes, sha256 ecd4787e34167a9b535aa70b52c33cc079271a1298ab6dedb03cd288222661a7
+string table: 69494 entries
+  PASS  lie_down_percent: string index 54532
+  PASS  walking_percent: string index 68898
+  PASS  static_percent: string index 65286
+  PASS  by_car_percent: string index 40748
+  PASS  har_predict: string index 51236
+  PASS  enable_har_predict: string index 45438
+  PASS  real_time_client_info_v2: string index 60278
+  PASS  play_time_predict: string index 58928
+  PASS  ohr_predict: string index 57333
+  PASS  app_ads_detect_rsp: string index 39618
+  PASS  detect_status_bitmap_part1: string index 43850
+  PASS  install_status_bitmap_part1: string index 52298
+  PASS  smart_har_ml: string index 64842
+  PASS  Lcom/ss/android/ugc/aweme/ml/impl/har/SmartHARServiceImpl;: string index 31192
+
+com.zhiliaoapp.musically.apk!classes6.dex: 7761940 bytes, sha256 6a6ac7ae9866f2ad062784b8f7fe18b22c3b2094a0c01d0baab9c9a27e4cdd68
+string table: 67210 entries
+  PASS  enhance_drowsy: string index 44555
+  PASS  enhance_drowsy_confirm_count: string index 44556
+
+com.zhiliaoapp.musically.apk!classes5.dex: 9506204 bytes, sha256 01df317d0121b5c9b08629f579b7053b768b4f4c54e59d587476766877186001
+string table: 84193 entries
+  PASS  har_service_android: string index 57617
+
+com.zhiliaoapp.musically.apk!classes14.dex: 9602096 bytes, sha256 2a82b8e37f995f9bbe6d9735e8db56d9b308a3a5a1d37bde7cc0ff9036be0f30
+string table: 72038 entries
+  PASS  kairos_casper_next_open_predict: string index 58861
+
+com.zhiliaoapp.musically.apk!classes7.dex: 7892284 bytes, sha256 7b6cd2b93a34a555c17299f2402068b51c220c2dc1279cb634b417c731358ec0
+string table: 71392 entries
+  PASS  enable_pitaya_lost_focus: string index 46692
+
+df_a_dex.apk!classes24.dex: 8638284 bytes, sha256 c310c1a602ddbd2f8f6f4a5a656e80b6845d970335ba1b5576fa8069ca042ec5
+string table: 58139 entries
+  PASS  lost_focus: string index 46154
+
+df_a_dex.apk!classes6.dex: 9468312 bytes, sha256 a52ab28522ad0da0639cbf5fcbab8071203d7302b179ff4516cacfcac02ec4c5
+string table: 53102 entries
+  PASS  raw_keyword: string index 48424
+
+ALL CHECKS PASS

@@ -61,6 +61,10 @@ scripts/             census and scan scripts used
 assets/              infographic
 ```
 
+## Provenance
+
+Every claim traces to a byte: [PROVENANCE.md](PROVENANCE.md), one-command verifier `scripts/verify.py`, hash manifest `MANIFEST.sha256`.
+
 ## Reproduce
 
 Get TikTok Android 47.9.3 (`com.zhiliaoapp.musically`) from a public APK
