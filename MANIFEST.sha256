@@ -1,8 +1,8 @@
 9a46bdb5850cfb724eb7a912a3a6bab965fcb918ee9c08762ac598ee47ef901a  ./.gitignore
 cfa48d4772794f61a88ff842ab7163366bc8f59a7a3e22a306430d3674976962  ./PROVENANCE.md
-7e587f5fe6ad88d51ec080560d7474f34a405726f7a85602c5f3f07596571171  ./README.md
-a25de8f6bb187ee50bf18ded73c02186e03ca52c1d8117a2b7e6ee2583231646  ./assets/infographic-neon.png
-533e8cee94dde5d0a1ff575f7c1ba1981088971a00103a324ab635c55a414dc7  ./assets/infographic-neon.svg
+f20eeafe64ab7dbfb5dcec7fb367d2436ed53b6fd9d9ed1a3b2a4603391debfe  ./README.md
+53dee73b974d4e9396ba5ba503188d19d1642f6945862778cc7b164cb64d8089  ./assets/readme-hero.png
+fffd214966bd68aa10ffb76c61c436bc6f0e9320b0eb5e703ffafd52e474a40e  ./assets/readme-hero.svg
 fe2c05b87fb3c667770ce32a5beb99d21bcfe0ed09d54f361dc222c1537f529f  ./docs/field-definitions.md
 e50be324b37cc1a1e0978259f417b61fb993a0eb9c5312aa09b61910e24fe1e6  ./docs/final-verdict.md
 28115c4b898930cca81f14abbb6250f0e3171f2a2b3a8d3fb6242e8ecccd9c01  ./evidence/config-lane/hits.json
