@@ -1,55 +1,69 @@
 # TikTok activity prediction
 
-Reverse-engineering findings on TikTok's on-device activity, drowsiness,
-handedness, play-time, and next-open prediction systems, and the device
-telemetry bundle they ride in.
+Static reverse engineering of TikTok Android 47.9.3, focused on on-device
+activity prediction, related behavioral models, server-controlled model
+delivery, and the device telemetry included in feed requests.
 
-![Infographic](assets/infographic.png)
+![TikTok activity prediction infographic](assets/infographic.png)
 
-## Verdict
+## Key findings
 
-| Claim | Verdict | Evidence |
-|---|---|---|
-| Lie-down detector exists | VERIFIED | `har_predict.lie_down_percent` in feed-request `device_info`; producer traced to a runtime-fetched PitayaML model (`har_service_android`) fed raw accelerometer/gyroscope data |
-| 50+ variables per video batch | UNDERSTATED | Feed request is ~190 fields; `device_info` alone is 29 |
-| 25+ / 52 on-device models | UNVERIFIED | 13 ship in the binary, 140+ referenced in code, runtime catalog unknown |
-| Recommend scores | VERIFIED, server-side | `rec_skip/finish/like/comment/follow` returned by server, cached on device |
-| Emergency batch on skip | NOT FOUND | No match in 979 MB scanned |
-| Unsent typed text shapes feed | UNVERIFIED | `raw_keyword` is one string, zero references |
-| Next-open prediction | VERIFIED machinery | `kairos_casper_next_open_predict`, self-grading |
-| Handedness prediction | VERIFIED structure | `ohr_predict` left/right percent |
-| Installed-app detection | VERIFIED structure | `app_ads_detect_rsp` versioned bitmaps in `device_info` |
-
-## What was analyzed
-
-| | |
+| System | Finding |
 |---|---|
-| App | TikTok Android 47.9.3 |
+| Activity prediction | `har_predict` contains still, walking, lying-down, and in-car percentages. |
+| Activity model | Raw accelerometer and gyroscope data feed `SmartHARServiceImpl` and the runtime-delivered `har_service_android` model. |
+| Drowsiness | `enhance_drowsy` tracks a likely-dozing state with confirmation hysteresis. |
+| Handedness | `ohr_predict` contains left-hand and right-hand probabilities with confidence. |
+| Play time | `play_time_predict` estimates viewing past 2, 8, and 12 seconds. |
+| Next open | `kairos_casper_next_open_predict` predicts the next app open and records prediction accuracy. |
+| Installed apps | `app_ads_detect_rsp` encodes detected and installed states as versioned bitmaps. |
+| Feed request | `real_time_client_info_v2` contains a 29-field `device_info` structure within an approximately 190-field request. |
+| Model delivery | 13 models ship in the app; 140+ model names are referenced; Pitaya can deliver additional models after installation. |
+| User control | No user-facing toggle was found for activity prediction, next-open prediction, or idle detection. |
+
+## Target
+
+| Field | Value |
+|---|---|
+| App | TikTok |
+| Platform | Android |
+| Version | 47.9.3 |
 | Package | `com.zhiliaoapp.musically` |
-| Size | 443,404,470 bytes |
+| Package size | 443,404,470 bytes |
 | SHA-256 | `36d59cd3010df0eb76f85dc901ba0b08a230addd2354889f97088c9ec5349c48` |
-| Source | Uptodown listing, hash matched |
-| Method | Static only. Dex string-table and field parsing, Wire protobuf class recovery, native library inventory, YARA, entropy scan. Nothing installed or executed. |
-| Coverage | 7,215,893 strings, 624 entries, 280 split APKs, 62 dex files, 598 native libraries, 979 MB |
+| Source | Uptodown listing; published hash matched the downloaded package |
 
-Static analysis proves capability present in the shipped app. It does not
-prove a field fires for a given user: population is controlled by
-server-side experiment gates (`enable_har_predict` and family) whose
-defaults are not in the binary. Server-side use of any field is
-unknowable from the client. The iOS binary was not examined.
+## Scope
 
-## Start here
+Analysis was static only. The package was not installed or executed.
 
-| You want | Go to |
+Coverage included:
+
+1. 280 split APKs
+2. 62 dex files
+3. 598 native-library entries
+4. 7,215,893 extracted strings
+5. 979 MB of package content
+
+Methods included dex string-table parsing, field and class recovery, Wire
+protobuf structure reconstruction, cross-reference tracing, archive and
+native-library inventories, entropy scanning, and independent grep
+re-derivation.
+
+## Documentation
+
+| Document | Contents |
 |---|---|
-| The short version | [docs/final-verdict.md](docs/final-verdict.md) |
-| Plain-language feature guides | [features/](features/) |
-| What each variable means | [docs/field-definitions.md](docs/field-definitions.md) |
-| Full lane reports | [reports/](reports/) |
-| Raw census data | [evidence/](evidence/) |
-| Reproduce it | [scripts/](scripts/) against your own copy of the APK |
+| [features/](features/) | Plain-language guide for each system |
+| [docs/field-definitions.md](docs/field-definitions.md) | Request-field definitions |
+| [snippets/request-schema.md](snippets/request-schema.md) | Recovered request structure |
+| [snippets/producer-chain.md](snippets/producer-chain.md) | Sensor, service, model, and request chain |
+| [snippets/gates-and-delivery.md](snippets/gates-and-delivery.md) | Server gates, model inventory, and obscured containers |
+| [reports/](reports/) | Per-lane analysis reports |
+| [evidence/](evidence/) | Census data, string hits, and identifier tables |
+| [PROVENANCE.md](PROVENANCE.md) | Chain of custody and exact identifier locations |
 
-## Layout
+## Repository layout
 
 ```text
 assets/
@@ -65,20 +79,38 @@ PROVENANCE.md
 README.md
 ```
 
-## Provenance
+## Verification
 
-Every claim traces to a byte: [PROVENANCE.md](PROVENANCE.md), one-command verifier `scripts/verify.py`, hash manifest `MANIFEST.sha256`.
+Obtain TikTok Android 47.9.3 and confirm the SHA-256 above, then run:
 
-## Reproduce
+```bash
+python3 scripts/verify.py /path/to/tiktok-47-9-3.xapk
+```
 
-Get TikTok Android 47.9.3 (`com.zhiliaoapp.musically`) from a public APK
-mirror and verify the SHA-256 above. The scripts in `scripts/` parse dex
-string tables and field definitions directly; they never execute the app.
+The verifier uses only the Python standard library. It checks the package
+hash and asserts 21 identifiers at exact dex string-table indices. Recorded
+output is in [evidence/verify-output.txt](evidence/verify-output.txt).
+
+Repository file hashes are listed in `MANIFEST.sha256`:
+
+```bash
+sha256sum -c MANIFEST.sha256
+```
+
+## Limitations
+
+1. Static analysis establishes code and data structures present in the shipped app.
+2. Server-side experiment gates control whether individual features run.
+3. Gate defaults and per-account activation are not present in the client.
+4. Server-side use and retention of submitted fields cannot be determined from the client.
+5. Runtime-delivered model weights and the complete Pitaya catalog are not in the package.
+6. The iOS app was not examined.
 
 ## Notes
 
-Class names in the binary are obfuscated (`LX/06TX;` and similar); field
-names are not. Snippets here are short recovered structures and
-identifiers quoted for research and criticism. No APK, dex, native
-library, or decompiled source tree is included. Not affiliated with
-TikTok or ByteDance.
+Application class names are obfuscated; field names are not. This repository
+contains short recovered structures and identifiers for research and
+criticism. It does not contain the APK, dex files, native libraries, or a
+decompiled source tree.
+
+Not affiliated with TikTok or ByteDance.
