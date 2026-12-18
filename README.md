@@ -95,7 +95,10 @@ Repository file hashes are listed in `MANIFEST.sha256`:
 
 ```bash
 sha256sum -c MANIFEST.sha256
+python3 scripts/secret_scan.py .
 ```
+
+Credential-like manifest meta-data values are redacted in the saved evidence.
 
 ## Limitations
 

@@ -1,6 +1,6 @@
 9f353792361d5d7e28268d5639bdcd209ad998603d8ae01e63aa8b7715795ed3  ./.gitignore
 cfa48d4772794f61a88ff842ab7163366bc8f59a7a3e22a306430d3674976962  ./PROVENANCE.md
-f20eeafe64ab7dbfb5dcec7fb367d2436ed53b6fd9d9ed1a3b2a4603391debfe  ./README.md
+cd956124420dd0e50cf9ba0f4a6d1985c0a8126f9e90c5fbefcc48b654fe66ea  ./README.md
 53dee73b974d4e9396ba5ba503188d19d1642f6945862778cc7b164cb64d8089  ./assets/readme-hero.png
 fffd214966bd68aa10ffb76c61c436bc6f0e9320b0eb5e703ffafd52e474a40e  ./assets/readme-hero.svg
 fe2c05b87fb3c667770ce32a5beb99d21bcfe0ed09d54f361dc222c1537f529f  ./docs/field-definitions.md
@@ -95,6 +95,7 @@ d41617b7f391330ea19e1593108d56ccf41c82bf617c5c1c6fff80361a805b30  ./scripts/sche
 2b05be775c7b00d1894614371b12b6d4d627ac88257ea7c175c5327eaeb563f5  ./scripts/secondary/lane3-obscured/census_entropy.py
 dfd76316bb6b48378bf3c22ea41fd1ca5082d6fde11a6a8158d3deeef56565db  ./scripts/secondary/lane3-obscured/dex_scan.py
 ab04c81c103047f4b20fa20dd9490413d436653290c8a42ce1ad09ab0e269170  ./scripts/secondary/lane4-taxonomy/work/scan.py
+ccf786076cfd470067a997e66886cb2a3205e4561b631efdd2869c4cecdc700b  ./scripts/secret_scan.py
 8611df3e692d54e3042a788d1e52afd48602e3f40cdd915ea5e0e8c351a97bf4  ./scripts/telemetry-lane/census.py
 ae8aae0fffa38e2ae80993e01fcebfd230c378983c90d51bb2f9a18c17cef4af  ./scripts/verify.py
 22a19bcc0a29565ec912bc50077516f0dce3332cc7fdcbf1db1885e48b452ced  ./snippets/gates-and-delivery.md
