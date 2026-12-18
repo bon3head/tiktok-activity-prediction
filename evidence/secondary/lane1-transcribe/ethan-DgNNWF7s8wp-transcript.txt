@@ -1,0 +1,20 @@
+# grade: final (small model)
+[0.000 - 3.700] I reverse engineered TikTok to find out what makes their algorithm so addicting.
+[3.840 - 6.780] I found 52 different AI models that they have running on your phone.
+[6.940 - 11.760] One model uses motion sensors to see if you're lying down, walking, or even if you're right
+[11.760 - 12.600] handed or left handed.
+[12.780 - 17.380] Their AI model tracks 57 possible inputs, including how hot your phone is, your battery
+[17.380 - 19.560] level, and even the Wi-Fi networks around you.
+[19.620 - 23.180] Even if you start typing a message and then delete it, even that gets tracked.
+[23.420 - 26.640] So when you almost send a thirsty text to someone, even that changes your for
+[26.640 - 27.060] you page.
+[27.060 - 31.600] TikTok gets all this information to calculate whether or not you'll skip a video or like
+[31.600 - 32.000] a video.
+[32.160 - 34.620] Their code also has a section called predicted age group.
+[34.700 - 35.700] I didn't make these names up.
+[35.820 - 38.120] They also have something to classify your age group.
+[38.260 - 40.300] These AI models activate right on your phone.
+[40.480 - 43.560] And if you keep scrolling in bed, they'll know you fell asleep because of a tool they
+[43.560 - 45.020] have called enhanced drowsy.
+[45.140 - 46.860] Send this to your friend who doomscrolls on TikTok.
+[47.160 - 50.100] There's a lot more to cover, so follow and I will post a part too.

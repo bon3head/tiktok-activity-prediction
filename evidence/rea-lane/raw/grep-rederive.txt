@@ -1,0 +1,8 @@
+by_car_percent
+enable_har_predict
+har_predict
+lie_down_percent
+play_time_predict
+real_time_client_info_v2
+static_percent
+walking_percent

@@ -1,0 +1,900 @@
+libdex_df_pitaya.so head: b'PK\x03\x04\n\x00\x00\x08\x00\x00\xd7cs]\x926\xb0\xdcH\xc7\x03\x00H\xc7\x03\x00\x0b\x00\x03\x00cl'
+=== Scanning com.zhiliaoapp.musically.apk ===
+  [classes.dex] 28 hits
+    "description": "Enable tt_face model mapping for scene"
+    "description": "Enable tt_face_extra model mapping for scene"
+    "description": "bytenn ab test interface"
+    "description": "support bytenn recordableQueue device list"
+    "key": "bytenn_ab_test",
+    "key": "enable_tt_face_extra_model_mapping",
+    "key": "enable_tt_face_model_mapping",
+    Dependency(androidx.work.impl.model.Dependency).
+ Expected:
+
+    Invalid device posture getter/setter
+    Preference(androidx.work.impl.model.Preference).
+ Expected:
+
+    SystemIdInfo(androidx.work.impl.model.SystemIdInfo).
+ Expected:
+
+    WorkName(androidx.work.impl.model.WorkName).
+ Expected:
+
+    WorkProgress(androidx.work.impl.model.WorkProgress).
+ Expected:
+
+    WorkSpec(androidx.work.impl.model.WorkSpec).
+ Expected:
+
+    WorkTag(androidx.work.impl.model.WorkTag).
+ Expected:
+
+    bytenn
+    bytenn_ab_test
+    df_gemini_nano
+    enable_tt_face_extra_model_mapping
+    enable_tt_face_model_mapping
+    getPosture
+    model/ttfaceattrmodel/tt_face_attribute_age_v2.0.model
+    model/ttfacemodel/tt_face_v11.1.model
+    null cannot be cast to non-null type com.appsflyer.internal.model.rc.Features
+    null cannot be cast to non-null type com.appsflyer.internal.model.rc.RDConfiguration
+    posture
+    result.model
+    setPosture
+  [classes10.dex] 27 hits
+    SMART_MODEL_ERROR
+    SMART_MODEL_POSTPROCESSING_ERROR
+    SMART_MODEL_POSTPROCESSING_LIST_SIZE_ERROR
+    SMART_MODEL_POSTPROCESSING_MAPPING_ERROR
+    SMART_MODEL_RETURN
+    SMART_MODEL_RETURN_EMPTY
+    SMART_MODEL_RETURN_ERROR
+    client_ai_dynamic_threshold
+    com.bytedance.android.live.base.model.proto.ProtocolBuffersCollector
+    com.ss.android.ugc.aweme.search.pages.result.autoplay.core.model.dataproviders.neo.SearchListAutoplayHelper$SearchListAutoplay$checkLogicV2$6
+    dynamic_smart_release_model
+    f_client_ai
+    game_live_client_ai_simple_model
+    gift_guide_client_ai_settings
+    live_broadcast_har_model_for_driving_setting
+    live_client_ai_algorithm_package_launch_filter
+    live_client_ai_preload_config
+    live_client_ai_preload_enable
+    live_client_ai_settings
+    live_fans_club_guide_client_ai_settings
+    live_match_client_ai_setting
+    live_pcs_client_ai_anchor_opt_in
+    live_pcs_client_ai_anchor_opt_in_enable
+    live_pcs_client_ai_event_driven_config
+    live_pcs_run_pin_card_client_ai_strategy2
+    search_desc_client_ai_translation_strategy
+    shared_feed_client_ai
+  [classes11.dex] 24 hits
+    .model
+    USER-HumanActivityRecognition
+    [ttlive_client_ai]
+    \.model|_model|\.dat
+    client_ai
+    client_ai_im
+    client_ai_stub_map
+    game_live_client_ai_simple_model
+    gift_guide_client_ai_settings
+    is_update_by_client_ai
+    live_broadcast_har_model_for_driving_setting
+    live_client_ai_algorithm_package_launch_filter
+    live_client_ai_preload_config
+    live_client_ai_preload_enable
+    live_client_ai_settings
+    live_fans_club_guide_client_ai_settings
+    live_match_client_ai_setting
+    live_pcs_client_ai_anchor_opt_in
+    live_pcs_client_ai_anchor_opt_in_enable
+    live_pcs_client_ai_event_driven_config
+    live_pcs_run_pin_card_client_ai_strategy2
+    livesdk_client_ai_cep_coverage_monitor
+    tt_face_extra
+    ttlive_client_ai_frequent_control_performance_data
+  [classes12.dex] 3 hits
+    .model
+    client_ai_bert_vocab_zip
+    com.bytedance.article.wschannel.model.Frame$ExtendedEntry#ADAPTER
+  [classes13.dex] 65 hits
+    /client_ai/lang/
+    /tiktok_client_ai/sync/all/v1
+    Expected non-null com.ss.android.ugc.aweme.feed.model.Aweme, but it was null.
+    Lcom/bytedance/pitaya/api/feature/store/PTYModelInstance;
+    Lcom/ss/ugc/tiktok/mobile_arch/client_ai/proto/CaiAction;
+    Lcom/ss/ugc/tiktok/mobile_arch/client_ai/proto/CaiActionEmitEventToAppLog;
+    Lcom/ss/ugc/tiktok/mobile_arch/client_ai/proto/CaiActionEmitEventToGlobalStream;
+    Lcom/ss/ugc/tiktok/mobile_arch/client_ai/proto/CaiActionManageScene$StrategyOperation;
+    Lcom/ss/ugc/tiktok/mobile_arch/client_ai/proto/CaiActionManageScene;
+    Lcom/ss/ugc/tiktok/mobile_arch/client_ai/proto/CaiActionStoreValueToFeatureCenter;
+    Lcom/ss/ugc/tiktok/mobile_arch/client_ai/proto/CaiAppVersion;
+    Lcom/ss/ugc/tiktok/mobile_arch/client_ai/proto/CaiBaseResp;
+    Lcom/ss/ugc/tiktok/mobile_arch/client_ai/proto/CaiEventStream;
+    Lcom/ss/ugc/tiktok/mobile_arch/client_ai/proto/CaiFeatureTTMDerivedRule;
+    Lcom/ss/ugc/tiktok/mobile_arch/client_ai/proto/CaiFeatureTTMEliminationStrategy;
+    Lcom/ss/ugc/tiktok/mobile_arch/client_ai/proto/CaiFeatureTTMEvent$relativeField;
+    Lcom/ss/ugc/tiktok/mobile_arch/client_ai/proto/CaiFeatureTTMEvent;
+    Lcom/ss/ugc/tiktok/mobile_arch/client_ai/proto/CaiFeatureTTMRule;
+    Lcom/ss/ugc/tiktok/mobile_arch/client_ai/proto/CaiFeatureTTMTable;
+    Lcom/ss/ugc/tiktok/mobile_arch/client_ai/proto/CaiManager;
+    Lcom/ss/ugc/tiktok/mobile_arch/client_ai/proto/CaiScene;
+    Lcom/ss/ugc/tiktok/mobile_arch/client_ai/proto/CaiStrategy;
+    Lcom/ss/ugc/tiktok/mobile_arch/client_ai/proto/CaiStrategyPackage;
+    Lcom/ss/ugc/tiktok/mobile_arch/client_ai/proto/CaiStrategyPackageFeatureProducer$Feature;
+    Lcom/ss/ugc/tiktok/mobile_arch/client_ai/proto/CaiStrategyPackageFeatureProducer;
+    Lcom/ss/ugc/tiktok/mobile_arch/client_ai/proto/CaiStreamOperation;
+    Lcom/ss/ugc/tiktok/mobile_arch/client_ai/proto/CaiTag;
+    Lcom/ss/ugc/tiktok/mobile_arch/client_ai/sync/proto/CaiFeatureResp$syncFeatureData;
+    Lcom/ss/ugc/tiktok/mobile_arch/client_ai/sync/proto/CaiFeatureResp$syncGroupFeatureData;
+    Lcom/ss/ugc/tiktok/mobile_arch/client_ai/sync/proto/CaiFeatureResp;
+    Lcom/ss/ugc/tiktok/mobile_arch/client_ai/sync/proto/CaiStrategyResp;
+    Lcom/ss/ugc/tiktok/mobile_arch/client_ai/sync/proto/CaiValueResp;
+    Lcom/ss/ugc/tiktok/mobile_arch/client_ai/sync/proto/cai_sync_all_response;
+    TT_FACE
+    com.ss.android.ugc.aweme.aigc.adaptation.creation.model.SourceDispatchCreationAsyncTaskInfoWorkflowStateTransform
+    com.ss.android.ugc.aweme.pipo.quality.ParamsCheckV2Handler$checkParamsV2$1$5
+    com.ss.ugc.tiktok.mobile_arch.client_ai.proto.CaiAction#ADAPTER
+    com.ss.ugc.tiktok.mobile_arch.client_ai.proto.CaiActionEmitEventToAppLog#ADAPTER
+    com.ss.ugc.tiktok.mobile_arch.client_ai.proto.CaiActionEmitEventToGlobalStream#ADAPTER
+    com.ss.ugc.tiktok.mobile_arch.client_ai.proto.CaiActionManageScene#ADAPTER
+  [classes14.dex] 38 hits
+    Lcom/bytedance/ies/ugc/aweme/commercialize/intelligence/pitaya/model/ExtraLastState;
+    Lcom/ss/bytenn/API;
+    Lcom/tiktok/android/bytenn/llm/IGeminiNanoSpi;
+    client_ai_algorithm_output_monitor
+    client_ai_cloud_offload_sample_rate
+    client_ai_crash
+    client_ai_enabled
+    client_ai_request_retry_opt
+    com.bytedance.android.livesdk.comp.impl.pcs.business.foundation.serviceplus.calendlymeeting.model.PcsCalendlyMeetingRepository
+    com.bytedance.android.livesdk.comp.impl.pcs.business.foundation.serviceplus.calendlymeeting.model.PcsCalendlyMeetingRepository$fetchMeetingDataPollingAndCache$1
+    com.bytedance.android.livesdk.comp.impl.pcs.business.foundation.serviceplus.calendlymeeting.model.PcsCalendlyMeetingRepository$fetchMeetingDataServer$2
+    com.bytedance.android.livesdk.comp.impl.pcs.business.foundation.serviceplus.thirdpartylink.model.PcsThirdPartyLinkRepository
+    com.bytedance.android.livesdk.comp.impl.pcs.business.foundation.serviceplus.thirdpartylink.model.PcsThirdPartyLinkRepository$fetchThirdPartyLink$2
+    com.bytedance.android.starship.strategy.model.StarshipModelManager$pitayaTask$2$1
+    com.bytedance.android.starship.strategy.model.StarshipModelPredict
+    com.bytedance.android.starship.strategy.model.StarshipModelPredict$onDeviceModelPredict$2
+    com.bytedance.android.starship.strategy.model.StarshipModelPredict$onDeviceModelPredict$2$1
+    com.bytedance.im.core.model.MessageRequestConversationModel$batchMarkRead$2
+    com.bytedance.lynx.hybrid.param.HybridContext$getInitDataRes$2
+    com.bytedance.lynx.hybrid.param.HybridContext$getInitDataRes$2$1
+    com.ss.android.ugc.aweme.hangout.container.model.MultiTopLiveDataManagerV2
+    com.ss.android.ugc.aweme.hangout.container.model.MultiTopLiveDataManagerV2$preloadHangoutTabTopLive$1
+    com.ss.android.ugc.aweme.partnership.model.GameMixHomeViewModel$buildFirstPageWithRest$restAwemeList$1
+    com.ss.android.ugc.aweme.partnership.model.GameMixHomeViewModel$buildFirstPageWithRest$restAwemeList$1$1$1
+    com.ss.android.ugc.aweme.partnership.model.GameMixHomeViewModel$fetchData$gameMixVideoItemList$awemeList$1$1
+    com.ss.android.ugc.aweme.partnership.model.GameMixHomeViewModel$fetchData$gameMixVideoItemList$awemeList$1$1$1$1
+    com.ss.android.ugc.aweme.partnership.model.GameMixHomeViewModel$fetchPrefetchedFirstPage$homeAwemeList$1
+    com.ss.android.ugc.aweme.partnership.model.GameMixHomeViewModel$fetchPrefetchedFirstPage$homeAwemeList$1$1$1
+    com.ss.android.ugc.aweme.partnership.model.GameMixHomeViewModel$fetchPrefetchedFirstPage$restAwemeList$1
+    com.ss.android.ugc.aweme.partnership.model.GameMixHomeViewModel$fetchPrefetchedFirstPage$restAwemeList$1$1$1
+    com.ss.android.ugc.aweme.partnership.model.GameMixVideosViewModel$fetchData$gameMixVideoItemList$awemeList$1$1
+    com.ss.android.ugc.aweme.partnership.model.GameMixVideosViewModel$fetchData$gameMixVideoItemList$awemeList$1$1$1$1
+    com.ss.android.ugc.aweme.search.pages.result.autoplay.core.model.dataproviders.neo.SearchListAutoplayHelper$SearchListAutoplay$initDataSourceChangeObserverV2$1$onChildViewAttachedT
+    com.ss.android.ugc.aweme.search.pages.result.topsearch.cs.core.model.ClickSearchViewModel$setVisibleIndex$2
+    live_client_ai_preload_enable
+    live_pcs_client_ai_anchor_opt_in_enable
+    ttlive_client_ai_algorithm_output_monitor
+    ttmStarShipRunPitayaTask error: model not found, business:
+  [classes15.dex] 14 hits
+    Lcom/example/bytennandroidaar/R$styleable;
+    Lcom/ss/android/ugc/tiktok/bytenn_api/R$styleable;
+    Lcom/ss/bytenn/R$styleable;
+    TT_FACE
+    com.ss.android.ugc.aweme.aiportrait.detail.model.AIPortraitDetailViewModel$ensureGeneratingPoll$1
+    com.ss.android.ugc.aweme.aiportrait.detail.model.AIPortraitDetailViewModel$observeCameoStateChanges$1
+    com.ss.android.ugc.aweme.draft.model.AwemeDraftExtension$loadThumbCoverAsync$1
+    com.ss.android.ugc.aweme.draft.model.AwemeDraftExtension$loadThumbCoverAsync$callback$1$onGetVideoCoverFailed$1
+    com.ss.android.ugc.aweme.draft.model.AwemeDraftExtension$loadThumbCoverAsync$callback$1$onGetVideoCoverSuccess$1
+    com.ss.android.ugc.aweme.im.chatlist.impl.model.SessionConverterDeps$getLocalUser$1
+    com.ss.android.ugc.aweme.search.model.SugExtraInfo$confirmPenetrateInfo$1
+    com.ss.android.ugc.aweme.search.model.SugExtraInfo$confirmQueryLang$1
+    com.ss.android.ugc.aweme.search.model.SugExtraInfo$confirmRecallReason$1
+    com.ss.android.ugc.gamora.editorpro.aiediting.aigc.panel.base.modelselect.EPAIGCModelAdapter$VH$bind$1
+  [classes2.dex] 28 hits
+    /tiktok_client_ai/sync/all/v1
+    bytenn
+    client_ai
+    client_ai_data_enable
+    client_ai_feature_set_raw_configs
+    client_ai_feature_upload_configs
+    client_ai_request_delay_time
+    client_ai_threshold
+    com.bytedance.ies.ugc.aweme.rich.model.fake.IGmtPlayerDepend
+    com.bytedance.lynx.hybrid.param.HybridSchemaParam
+    com.bytedance.lynx.spark.schema.model.SparkCardSchemaParam
+    com.bytedance.lynx.spark.schema.model.SparkPopupSchemaParam
+    com.bytedance.lynx.spark.schema.model.SparkSchemaParam
+    com.ss.android.ugc.aweme.aigc.adaptation.creation.model.SourceCreationAsyncTaskInfoWorkflowStateTransform
+    com.ss.android.ugc.aweme.aikit.api.create.model.CreationBusinessPayloadSyncer
+    com.ss.android.ugc.aweme.aikit.api.create.model.CreationBusinessPayloadSyncer#com/ss/android/ugc/aweme/theater/creation/generation/workflow/AITheaterCreationBusinessPayloadSyncer
+    com.ss.android.ugc.aweme.commercialize.model.IAdAwemeService
+    com.ss.android.ugc.aweme.commercialize.model.ICommercePerfOptService
+    com.ss.android.ugc.aweme.feed.model.story.highlights.IStoryHighlightInfoMergeService
+    com.ss.android.ugc.playerkit.model.PlayerGlobalConfig
+    com.tiktok.android.bytenn.llm.IByteNNSpi
+    com.tiktok.android.bytenn.llm.IByteNNSpi#com/tiktok/android/bytenn/llm/jni/ByteNNSpiImpl
+    com.tiktok.android.bytenn.llm.IGeminiNanoSpi
+    com.tiktok.android.bytenn.llm.IGeminiNanoSpi#com/ss/android/ugc/aweme/ml/tars/execution/GeminiNanoExecution
+    com.tiktok.android.bytenn.llm.jni.ByteNNSpiImpl
+    df_gemini_nano
+    f_client_ai
+    optimize_downgrade_client_ai_4170
+  [classes3.dex] 14 hits
+    android.os.Build.MODEL
+    client_ai_crash
+    client_ai_stub_map
+    client_ai_upload_json_str
+    com$ss$ugc$tiktok$proto$CommercePitayaInfo$$com$ss$android$ugc$aweme$commercialize$model$CommercePitayaInfo
+    com.google.android.gms.maps.model.CircleOptions.center
+    com.google.android.gms.maps.model.LatLngBounds$Builder.include
+    com.google.android.gms.maps.model.LatLngBounds.contains
+    com.google.android.gms.maps.model.Marker.setPosition
+    com.google.android.gms.maps.model.MarkerOptions.position
+    df_gemini_nano
+    f_client_ai
+    null cannot be cast to non-null type com.ss.android.ugc.aweme.profile.model.User
+    tt_face_extra
+  [classes4.dex] 22 hits
+    /tiktok_client_ai/sync/all/v1
+    Lcom/bytedance/ies/ugc/aweme/commercialize/intelligence/feed/expirement/AdPitayaReRankClientAbModel;
+    Lcom/bytedance/ies/ugc/aweme/commercialize/intelligence/pitaya/model/BaseRankModel;
+    Lcom/bytedance/ies/ugc/aweme/commercialize/intelligence/pitaya/model/CandidateAdData;
+    Lcom/bytedance/ies/ugc/aweme/commercialize/intelligence/pitaya/model/CorrespondPostRollAdData;
+    Lcom/bytedance/ies/ugc/aweme/commercialize/intelligence/pitaya/model/ExtraLastState;
+    Lcom/bytedance/ies/ugc/aweme/commercialize/intelligence/pitaya/model/FeedActionData;
+    Lcom/bytedance/ies/ugc/aweme/commercialize/intelligence/pitaya/model/PostRollAdData;
+    client_ai_download_json_str
+    com.google.android.gms.maps.model.Circle
+    com.google.android.gms.maps.model.CircleOptions
+    com.google.android.gms.maps.model.LatLngBounds$Builder
+    com.google.android.gms.maps.model.Marker
+    com.google.android.gms.maps.model.MarkerOptions
+    com.ss.android.ugc.aweme.model.CaptionKevaCache$1
+    com.ss.android.ugc.aweme.model.CombineEntranceAutoTranslateSetting$1
+    com.ss.android.ugc.aweme.search.pages.result.topsearch.core.model.SearchMixFeedList
+    com.ss.android.ugc.aweme.search.pages.sug.core.model.SearchSugResponse
+    com.ss.android.ugc.aweme.translation.model.TranslationLangKevaCache$1
+    f_client_ai
+    lie_down_percent
+    repo_client_ai_kv
+  [classes5.dex] 41 hits
+    Lcom/bytedance/ies/ugc/aweme/commercialize/intelligence/feed/expirement/AdPitayaReRankClientAbModel;
+    app_m10n_client_ai_pitaya_download_settings
+    bytenn
+    client_ai_agent_tool_entry_config
+    client_ai_batch_feature_config
+    client_ai_cloud_offload_sample_rate
+    client_ai_crash
+    client_ai_data_collection_downgrade_opt
+    client_ai_dm_sort_strategy
+    client_ai_idle_detection_config
+    client_ai_idle_detection_track
+    client_ai_monitor
+    client_ai_request_bg_retry_opt
+    client_ai_request_delay_time
+    client_ai_request_retry_opt
+    client_ai_scene_predict
+    client_ai_stub_map
+    client_ai_threshold
+    com.ss.android.ugc.aweme.comment.param.ICommentPageParamsAppDiffProtocol
+    comment_preload_client_ai_result
+    dynamic_smart_release_model
+    ec_preview_enable_client_ai
+    enable_client_ai_realtime_feature_reading
+    f_client_ai
+    flash_client_ai_feature_config
+    im_message_request_priority_client_ai_enable
+    libbytenn.so
+    network_smart_slice_model
+    optimize_downgrade_client_ai_4170
+    pipo_client_ai_ocr
+    quick_external_share_use_client_ai
+    search_desc_client_ai_translation_strategy
+    search_smart_dynamic_tab_opt_model
+    search_smart_dynamic_tab_preload_model
+    smart_compile_model
+    smart_protocol_model_url
+    tt_shared_feed_client_ai_refresh_throttle
+    tt_shared_feed_client_ai_score
+    tt_shared_feed_exit_strategy_client_ai
+    tt_shared_feed_invitation_freq_client_ai
+  [classes6.dex] 45 hits
+     createEngine bytenn initCode:
+    , bytenn_forward_type=
+    BYTENN.API
+    INVOKESTATIC_com_ss_bytenn_API_com_ss_android_ugc_aweme_lancet_LoadSoLancet_loadLibrary
+    Lcom/bytedance/ies/ugc/aweme/commercialize/intelligence/feed/expirement/AdPitayaReRankClientAbModel;
+    Lcom/bytedance/ies/ugc/aweme/commercialize/intelligence/pitaya/model/BaseRankModel;
+    Lcom/bytedance/ies/ugc/aweme/commercialize/intelligence/pitaya/model/CandidateAdData;
+    Lcom/bytedance/ies/ugc/aweme/commercialize/intelligence/pitaya/model/CorrespondPostRollAdData;
+    Lcom/bytedance/ies/ugc/aweme/commercialize/intelligence/pitaya/model/FeedActionData;
+    Lcom/ss/bytenn/API;
+    Lcom/ss/bytenn/ByteNNConfig;
+    Lcom/ss/bytenn/LossInfo;
+    Lcom/ss/bytenn/Tensor$DataFormat;
+    Lcom/ss/bytenn/Tensor$DataType;
+    Lcom/ss/bytenn/Tensor;
+    [Lcom/ss/bytenn/ByteNNConfig;
+    [Lcom/ss/bytenn/LossInfo;
+    [Lcom/ss/bytenn/Tensor$DataFormat;
+    [Lcom/ss/bytenn/Tensor$DataType;
+    [Lcom/ss/bytenn/Tensor;
+    byteNN create engine failed with code 
+    byteNN get engine input failed with code 
+    byteNN inference get output failed with code 
+    byteNN init engine failed with code 
+    bytenn
+    bytenn holder output 
+    bytenn inference error, outBuffer.size != resultBuffer.size, result.size:
+    bytenn_forward_type
+    bytennwrapper
+    client_ai_backup_prefetch
+    client_ai_crash
+    client_ai_data_enable
+    client_ai_deadline
+    client_ai_idle_detection_config
+    client_ai_idle_detection_track
+    client_ai_model_inference_configs
+    client_ai_sample_collect_configs
+    client_ai_upload_json_str
+    com.ss.android.ugc.aweme.utils.ParamsBundle:
+    enable_smart_model
+  [classes7.dex] 7 hits
+    Lcom/bytedance/pitaya/api/feature/store/PTYModelInstance;
+    bytenn
+    client_ai_data_collection_downgrade_opt
+    client_ai_predict_value
+    client_ai_triggered
+    client_ai_upload_json_str
+    f_client_ai
+  [classes8.dex] 7 hits
+    LMixMallPitayaFetchByLynxExperiment$MixMallPitayaFetchByLynxModel;
+    client_ai_threshold
+    com.hihonor.hardware.sensor.posture
+    com.huawei.hardware.sensor.posture
+    com.ss.android.ugc.aweme.story.model.StoryBulletListResponse
+    device_posture
+    tt_shared_feed_invitation_freq_client_ai
+  [classes9.dex] 26 hits
+    Lcom/bytedance/pitaya/api/bean/PTYModelInfo;
+    Lcom/ss/android/ugc/aweme/ad/comment/pitaya/M18nClientAiPitayaDownloadSettings$PitayaKeyNameModel;
+    Lcom/ss/android/ugc/aweme/ml/infra/pitayaml/SmartPitayaMLEngineRunner$downloadModel$hostSetupListener$1;
+    Lcom/ss/android/ugc/aweme/ml/infra/pitayaml/SmartPitayaMLEngineRunner$releaseModel$2;
+    Lcom/ss/bytenn/Tensor$DataFormat;
+    Lcom/ss/bytenn/Tensor$DataType;
+    Lcom/ss/bytenn/Tensor;
+    SMART_MODEL_RETURN
+    [Lcom/ss/bytenn/Tensor$DataFormat;
+    [Lcom/ss/bytenn/Tensor$DataType;
+    [Lcom/ss/bytenn/Tensor;
+    client_ai_batch_feature_config
+    client_ai_crash
+    client_ai_download_json_str
+    client_ai_offloading
+    client_ai_offloading_decision
+    client_ai_result
+    com.huawei.hardware.sensor.posture
+    com.ss.android.ugc.aweme.search.performance.core.model.ABPreloadHelper
+    com.ss.android.ugc.aweme.search.performance.core.model.ABPreloadHelper$preloadForSearchLaunch$1
+    com.ss.android.ugc.aweme.search.performance.core.model.ABPreloadHelper$preloadForSearchLaunch$1$jobs$1$1
+    enable_client_ai_realtime_feature_reading
+    events(ttp.orbu.sdk.repository.model.DBEvent).
+ Expected:
+
+    f_client_ai
+    sent_event(ttp.orbu.sdk.repository.model.DBEventSent).
+ Expected:
+
+    users(ttp.orbu.sdk.repository.model.DBUser).
+ Expected:
+
+=== Scanning df_a_dex.apk ===
+  [classes.dex] 7 hits
+    com.bytedance.im.core.model.DefaultConversationPrefetchIdModel$fetchConvIds$1
+    com.ss.android.ugc.aweme.search.pages.result.core.model.SearchDislikeAdLogRequest$sendRequest$1
+    com.ss.android.ugc.aweme.story.userpanel.model.DmDelegate$sendVideoOrPhotoMsg$1
+    com.ss.android.ugc.aweme.story.userpanel.model.DmDelegate$sendVideoOrPhotoMsg$3
+    com.ss.android.ugc.aweme.tako.base.model.conversation.ConversationModel
+    com.ss.android.ugc.gamora.editor.helper.ModelValidChecker$checkFileExist$1$1
+    im_message_request_priority_client_ai_enable
+  [classes10.dex] 10 hits
+    com.ss.android.ugc.aweme.draft.model.DuetExtraInfo
+    com.ss.android.ugc.aweme.shortvideo.model.PhotoModeExposureData
+    com.ss.android.ugc.aweme.tako.aivideo.rtc.model.TakoRTCDataParserKt$fetchClientEnv$2
+    time_align_44k.model
+    tt_face
+    tt_face_attribute_age
+    tt_face_attribute_exp
+    tt_face_extra
+    {"version":"1.0","mode":2,"name":"AlgorithmGraph_XycsbOBc","model_names":{"alg_model":["tt_face","tt_face_attribute_age","tt_face_extra","tt_face_attribute_exp"]},"nodes":[{"name":
+    {"version":"1.0","mode":2,"name":"Seedance2AgeDetect","model_names":{"alg_model":["tt_face","tt_face_attribute_age","tt_face_extra","tt_face_attribute_exp"]},"nodes":[{"name":"blit
+  [classes11.dex] 5 hits
+    .params
+    tt_shared_feed_client_ai_refresh_throttle
+    tt_shared_feed_client_ai_score
+    tt_shared_feed_exit_strategy_client_ai
+    tt_shared_feed_invitation_freq_client_ai
+  [classes12.dex] 11 hits
+    EditorProDataCopyTask: tempNLEEditor.model null after initWithoutConcatFile / canvasRatio
+    com.ss.android.ugc.aweme.ecommerce.search.vision.record.model.EcPhotoSearchAlbumVM
+    com.ss.android.ugc.aweme.ecommerce.search.vision.record.model.EcPhotoSearchAlbumVM$exposureReport$1
+    com.ss.android.ugc.aweme.ecommerce.search.vision.record.model.EcPhotoSearchAlbumVM$fetchAlbum$1
+    com.ss.android.ugc.aweme.ecommerce.search.vision.record.model.EcPhotoSearchAlbumVM$fetchAlbum$1$1
+    com.ss.android.ugc.aweme.ecommerce.search.vision.record.model.EcPhotoSearchAlbumVM$fetchSysRecommendProducts$1
+    com.ss.android.ugc.aweme.ecommerce.search.vision.record.model.EcPhotoSearchAlbumVM$fetchSysRecommendProducts$1$1
+    null cannot be cast to non-null type com.ss.android.ugc.aweme.wavepublish.model.EditModelContainer
+    tt_face
+    tt_face_extra
+    {
+  "version": "1.0",
+  "mode": 2,
+  "name": "AlgorithmGraph_XycsbOBcxcvn",
+  "model_names": {
+    "alg_model": [
+      "tt_face",
+      "tt_face_extra"
+    ]
+  },
+  "nodes": [
+   
+  [classes13.dex] 21 hits
+    client_ai
+    client_ai_features
+    client_ai_opt_enable
+    client_ai_predict_duration
+    client_ai_predict_start_timestamp
+    client_ai_task_timeout
+    com.ss.android.ugc.aweme.notification.model.BioMentionListViewModel
+    comment.model.download
+    comment.model.download.result
+    comment.model.download.skip
+    f_client_ai
+    generate: Tars instance null (scene unresolved or client_ai absent)
+    gift_guide_client_ai_settings
+    is_update_by_client_ai
+    jsEvent.params?.optString("goalAmount"): 
+    live_client_ai_preload_config
+    live_fans_club_guide_client_ai_settings
+    live_pcs_run_pin_card_client_ai_strategy2
+    livesdk_gift_guide_client_ai_predict
+    null cannot be cast to non-null type com.bytedance.android.livesdk.comp.api.pcs.infra.payment.model.IapFetchParamContainer
+    null cannot be cast to non-null type com.bytedance.android.livesdk.comp.api.pcs.infra.payment.model.PaymentGlobalDataContainer
+  [classes14.dex] 12 hits
+    Expected non-null com.ss.android.ugc.aweme.feed.model.Aweme, but it was null.
+    Expected non-null com.ss.android.ugc.aweme.profile.model.User, but it was null.
+    com.ss.android.ugc.aweme.commercialize.chatagent.msg.base.model.conversation.ConversationModel
+    com.ss.android.ugc.aweme.commercialize.chatagent.msg.base.model.conversation.ConversationModel$updateMessageLocal$1
+    com.ss.android.ugc.aweme.ecommerce.search.detail.productscard.model.EcomSearchInflowModel$loadInflow$1
+    com.ss.android.ugc.aweme.search.pages.result.topsearch.cs.core.model.ClickSearchViewModel$insertCSCard$1$1
+    com.ss.android.ugc.aweme.search.pages.result.topsearch.cs.core.model.ClickSearchViewModel$insertCSCardSafe$1$1
+    com.ss.android.ugc.aweme.search.pages.result.topsearch.cs.core.model.ClickSearchViewModel$insertClickRecommendProductsCard$1$1
+    com.ss.android.ugc.aweme.tako.aivideo.rtc.model.TakoRTCDataParserKt
+    com.ss.android.ugc.aweme.tako.base.model.conversation.ConversationModel
+    com.ss.android.ugc.aweme.tako.base.model.conversation.ConversationModel$updateMessageLocal$1
+    optin_popup_record(com.ss.android.ugc.aweme.unifiedauthapi.push.tracking.model.OptInPopupRecord).
+ Expected:
+
+  [classes15.dex] 18 hits
+    !function(){var e,t="TTLSThirdPartyClickPathHandler",n=["submit","login","logout","register","signin","signup","user","profile","menu","nav","header","footer","button","btn","input
+    "use strict";function e(e,t){(null==t||t>e.length)&&(t=e.length);for(var r=0,n=new Array(t);r<t;r++)n[r]=e[r];return n}function t(e,r,o){return t=function(){if("undefined"===typeof
+    GEMINI_NANO
+    Lcom/bytedance/ies/ugc/aweme/commercialize/intelligence/pitaya/model/ResultItem;
+    client_ai_dm_sort_strategy
+    client_ai_monitor
+    client_ai_request_bg_retry_opt
+    com.ss.android.ugc.aweme.ecommerce.ug.trending.list.model.ECTrendingRepo$operator$1$writeImpression$1
+    com.ss.android.ugc.aweme.ecommerce.ug.trending.list.model.ECTrendingRepo$operator$1$writeImpression$1$resp$1
+    com.ss.android.ugc.aweme.partnership.model.GameMixHomeViewModel
+    com.ss.android.ugc.aweme.partnership.model.GameMixHomeViewModel$prefetchFirstPage$1
+    com.ss.android.ugc.aweme.partnership.model.GameMixHomeViewModel$prefetchFirstPage$2
+    com.ss.android.ugc.aweme.partnership.model.GameMixVideosViewModel
+    gemini_nano
+    live_match_client_ai_setting
+    search_smart_dynamic_tab_opt_model
+    search_smart_dynamic_tab_preload_model
+    var e,s=getClientContext(),n=window[s.objName]&&window[s.objName][s.objFunc]&&window[s.objName][s.objFunc](s.params);try{var i=s.params&&s.params.__callback_id||-1;i>0&&(e={method:
+  [classes16.dex] 9 hits
+    /tiktok_client_ai/inference/callback/v1
+    /tiktok_client_ai/inference/report/v1
+    com.ss.android.ugc.aweme.offlinemode.midinsert.ModelOfflineInsertController$debugRunInput$1$2
+    com.ss.android.ugc.aweme.offlinemode.midinsert.ModelOfflineInsertController$onForwardSwipeFeatures$1
+    com.ss.android.ugc.aweme.offlinemode.midinsert.ModelOfflineInsertController$onForwardSwipeFeatures$1$output$1
+    ec_preview_enable_client_ai
+    rd_tiktokec_shopping_bag_prerender_client_ai
+    tiktokec_rd_client_ai
+    ttec_content_client_ai_switch_config
+  [classes17.dex] 2 hits
+    com.ss.android.ugc.aweme.model.DanmakuListViewModel
+    com.ss.android.ugc.aweme.story.model.StoryBulletListResponse
+  [classes18.dex] 8 hits
+    , callbackEngine.model=
+    , mainEngine.model=
+    , rematchEngine.model = 
+    com.ss.android.ugc.aweme.hangout.container.model.MultiTopLiveDataCacheManager$initSkylightDataObserver$1$onResult$3$1
+    com.ss.android.ugc.aweme.hangout.container.model.MultiTopLiveDataCacheManager$preloadMultiTopLiveData$1
+    com.ss.android.ugc.aweme.hangout.container.model.MultiTopLiveDataCacheManager$preloadMultiTopLiveData$1$feedJob$1
+    com.ss.android.ugc.aweme.hangout.container.model.MultiTopLiveDataCacheManager$preloadMultiTopLiveData$1$interactJob$1
+    com.ss.android.ugc.aweme.hangout.container.model.MultiTopLiveDataManagerV2$preLoadFeedItems$1
+  [classes19.dex] 21 hits
+    PENDING_CLIENT_AI_INIT
+    com.bef.effectsdk.ModelsList
+    com.ss.android.ugc.aweme.addyours.model.AddYourRecordParam
+    com.ss.android.ugc.aweme.comment.model.CommentVideoModel
+    com.ss.android.ugc.aweme.creative.model.AnchorTransData
+    com.ss.android.ugc.aweme.creative.model.LiveModel
+    com.ss.android.ugc.aweme.creative.model.MicroAppModel
+    com.ss.android.ugc.aweme.creative.model.stickers.MentionStickerParam
+    com.ss.android.ugc.aweme.music.model.MusicBeanUtilKt
+    com.ss.android.ugc.aweme.secretreplies.model.SecretRepliesRecordParam
+    com.ss.android.ugc.aweme.shortvideo.model.DuetAndStitchRouterConfig
+    com.ss.android.ugc.aweme.shortvideo.model.ExtractFramesModel
+    com.ss.android.ugc.aweme.shortvideo.model.GameDuetResource
+    com.ss.android.ugc.aweme.shortvideo.model.RecordPresetResource
+    com.ss.android.ugc.aweme.shortvideo.model.ShootExtraData
+    com.ss.android.ugc.aweme.sticker.model.FaceStickerBean
+    com.ss.android.ugc.gamora.recorder.sticker.templateeffect.models.MobileEffect
+    dm_sort_tflite_batch
+    message_request_pending_client_ai_init
+    priority_display_min_score_for_client_ai
+    {"version":"1.0","mode":2,"name":"AlgorithmGraph_XycsbOBc","model_names":{"alg_model":["tt_face","tt_face_attribute_age","tt_face_extra","tt_face_attribute_exp"]},"nodes":[{"name":
+  [classes2.dex] 6 hits
+    com.ss.android.ugc.aweme.ecommerce.base.pdp.us.business.modelcard.PdpSizeGuideStyle1Module
+    com.ss.android.ugc.aweme.ecommerce.model.EcomSnapBoostResultEvent$Companion$sendEcomSnapBoostResultEvent$1
+    com.ss.android.ugc.aweme.ecommerce.ug.mixfeed.model.ECMixFeedAwemeListModel$refreshList$1$firstAweme$1
+    com.ss.android.ugc.aweme.pipo.cashier.common.model.CashierRiskLocationCollector$preload$1
+    getFlItemLeftFromXml
+    setFlItemLeftFromXml
+  [classes20.dex] 3 hits
+    com.ss.android.ugc.aweme.ecommerce.ug.trending.list.model.ECTrendingRepo$operator$1
+    com.ss.android.ugc.aweme.im.streak.impl.pet.fe.protocol.model.ConversationSettingInfoModel$Companion
+    quick_share_client_ai_request
+  [classes21.dex] 32 hits
+    BYTENN
+    BYTENNLLM
+    GEMINI_NANO
+    Lcom/bytedance/pitaya/api/bean/PTYModelInfo;
+    PitayaResourceHelper@631d.queryLatestModelPath$1
+    bytenn
+    bytennllm
+    client_ai
+    com.bytedance.applog.params.extract.JsonUtils$keysOf$1
+    com.ss.android.ugc.aweme.biz.bnpl.biz.bill.repayment.model.RepaymentArg
+    com.ss.android.ugc.aweme.challenge.model.ChallengeDetailParam
+    com.ss.android.ugc.aweme.component.verify.pin.model.PinSetRouteArg
+    com.ss.android.ugc.aweme.creative.model.CreativeInfo
+    com.ss.android.ugc.aweme.feed.param.DetailNavArgModel
+    com.ss.android.ugc.aweme.im.creative.common.api.model.data.IMCreativeModel
+    com.ss.android.ugc.aweme.rss.feed.models.RssFeedParam
+    com.ss.android.ugc.aweme.rss.link.models.RssLinkParam
+    com.ss.android.ugc.aweme.video.model.SubOnlyVideoViewModel
+    com.ss.android.ugc.aweme.video.model.SubOnlyVideoWarmCache$1
+    com.ss.android.ugc.aweme.video.model.SubOnlyVideoWarmCache$1$invokeSuspend$$inlined$filterIsInstance$1$2
+    com.ss.android.ugc.aweme.video.model.SubOnlyVideoWarmCache$preloadFirstPage$2
+    gemini_nano
+    null cannot be cast to non-null type com.ss.android.ugc.aweme.creative.model.CreativeInfo
+    null cannot be cast to non-null type com.ss.android.ugc.aweme.wavepublish.model.EditModelContainer
+    null cannot be cast to non-null type com.ss.android.ugc.aweme.wavepublish.model.PublishId
+    null cannot be cast to non-null type com.ss.android.ugc.aweme.wavepublish.model.PublishModelContainer
+    null cannot be cast to non-null type com.ss.android.ugc.aweme.wavepublish.model.SmartSliceConfig
+    shared_feed_client_ai
+    shared_feed_guide_client_ai_task_result
+    tt_shared_feed_client_ai_refresh_throttle
+    tt_shared_feed_client_ai_score
+    vibe_client_ai_score
+  [classes22.dex] 8 hits
+    client_ai_offloading
+    com.ss.android.ugc.aweme.ecommerce.ug.mixfeed.model.ECMixFeedAwemeListModel$refreshList$1
+    com.ss.android.ugc.aweme.ecommerce.ug.mixfeed.model.ECMixFeedAwemeListModel$requestFeedList$1
+    com.ss.android.ugc.aweme.hangout.container.model.MultiTopLiveDataManager
+    com.ss.android.ugc.aweme.live.mix.game.model.GameCommonMixViewModel
+    com.ss.android.ugc.aweme.notification.model.SocialAvatarLikeListViewModel
+    f_client_ai
+    posture
+  [classes23.dex] 34 hits
+    ActivityRecognitionResult [probableActivities=
+    DetectedActivity [type=
+    Lcom/google/android/gms/location/ActivityRecognitionResult;
+    Lcom/google/android/gms/location/DetectedActivity;
+    Lcom/ss/ugc/tiktok/mobile_arch/client_ai/sync/proto/cai_sync_all_response;
+    [Lcom/google/android/gms/location/ActivityRecognitionResult;
+    [Lcom/google/android/gms/location/DetectedActivity;
+    com.google.android.gms.maps.model.internal.IBitmapDescriptorFactoryDelegate
+    com.google.android.gms.maps.model.internal.ICircleDelegate
+    com.google.android.gms.maps.model.internal.IMarkerDelegate
+    com.google.android.gms.maps.model.internal.IPolylineDelegate
+    com.google.android.gms.maps.model.internal.ITileProviderDelegate
+    com.ss.android.ugc.effectmanager.common.model.BaseInfo
+    com.ss.android.ugc.effectmanager.common.model.MaterialResource
+    com.ss.android.ugc.effectmanager.common.model.UrlModel
+    com.ss.android.ugc.effectmanager.effect.model.CategoryEffectModel
+    com.ss.android.ugc.effectmanager.effect.model.CategoryPageModel
+    com.ss.android.ugc.effectmanager.effect.model.CategoryPageModel.Extra
+    com.ss.android.ugc.effectmanager.effect.model.CategoryPageModel.FilterEffect
+    com.ss.android.ugc.effectmanager.effect.model.Effect
+    com.ss.android.ugc.effectmanager.effect.model.EffectCategoryModel
+    com.ss.android.ugc.effectmanager.effect.model.EffectPanelModel
+    com.ss.android.ugc.effectmanager.effect.model.EffectPublishAttribution
+    com.ss.android.ugc.effectmanager.effect.model.HorizontalEffectsModel
+    com.ss.android.ugc.effectmanager.effect.model.PanelInfoModel
+    com.ss.android.ugc.effectmanager.effect.model.PanelInfoModel.Extra
+    com.ss.android.ugc.effectmanager.effect.model.PanelInfoModel.FilterEffect
+    com.ss.ugc.effectplatform.model.DiffEffect
+    com.ss.ugc.effectplatform.model.PerfMetricEntry
+    com.ss.ugc.effectplatform.model.stream.HorizontalEffectsResponseV2
+    com.ss.ugc.effectplatform.model.stream.PanelInfoResponseV2
+    com.tiktok.kmp.live.hangout.component.skylight.model.HangoutSkylightRecommendRoomsResp
+    com.tiktok.kmp.live.hangout.component.skylight.model._HangoutSkylightApiImpl
+    measurement.service.consent.params_on_fx
+  [classes24.dex] 10 hits
+    client_ai_memory_cache_get_feature_result
+    client_ai_memory_cache_get_feature_time
+    com.ss.android.ugc.aweme.aigc.adaptation.creation.model.CreationAsyncTaskInfoAdapterFlowExtKt$preventProgressRegression$$inlined$map$1$2
+    com.ss.android.ugc.aweme.choosemusic.model.CollectUnlimitedMusicDataRepo$loadMoreCollectUnlimitedMusic$1$1
+    com.ss.android.ugc.aweme.choosemusic.model.CollectUnlimitedMusicDataRepo$loadMoreCollectUnlimitedMusic$1$3
+    com.ss.android.ugc.aweme.choosemusic.model.CollectUnlimitedMusicDataRepo$loadMoreCollectUnlimitedMusic$1$4
+    com.ss.android.ugc.aweme.choosemusic.model.CollectUnlimitedMusicDataRepo$refreshCollectUnlimitedMusic$1$1
+    com.ss.android.ugc.aweme.choosemusic.model.CollectUnlimitedMusicDataRepo$refreshCollectUnlimitedMusic$1$2
+    com.ss.android.ugc.aweme.choosemusic.model.CollectUnlimitedMusicDataRepo$refreshCollectUnlimitedMusic$1$3
+    com.ss.android.ugc.aweme.draft.model.DuetExtraInfo
+  [classes25.dex] 4 hits
+    Lcom/ss/android/ugc/aweme/ad/comment/pitaya/M18nClientAiPitayaDownloadSettings$PitayaKeyNameModel;
+    PitayaKeyNameModel
+    app_m10n_client_ai_pitaya_download_settings
+    client_ai_download_names
+  [classes26.dex] 38 hits
+    BYTENN
+    Lcom/ss/android/ugc/aweme/ad/comment/pitaya/M18nClientAiPitayaDownloadSettings$PitayaKeyNameModel;
+    Lcom/ss/android/ugc/aweme/ml/infra/pitayaml/SmartPitayaMLEngineRunner$downloadModel$hostSetupListener$1$onHostSetup$1$onResult$1;
+    Lcom/ss/android/ugc/aweme/ml/infra/pitayaml/SmartPitayaMLEngineRunner$downloadModel$hostSetupListener$1$onHostSetup$1;
+    Lcom/ss/android/ugc/aweme/ml/infra/pitayaml/SmartPitayaMLEngineRunner$downloadModel$hostSetupListener$1;
+    Lcom/ss/android/ugc/aweme/ml/infra/pitayaml/SmartPitayaMLEngineRunner$releaseModel$2;
+    Lcom/ss/bytenn/LossInfo;
+    [Lcom/ss/bytenn/LossInfo;
+    bytenn
+    client_ai_download_json_str
+    client_ai_upload_json_str
+    com.ss.android.ugc.aweme.challenge.recommend.model.RecommendHashTagResponse
+    com.ss.android.ugc.aweme.creative.model.album.LivePhotoPreviewMode$a
+    com.ss.android.ugc.aweme.creative.model.edit.CameraPhotoInfo
+    com.ss.android.ugc.aweme.creative.model.edit.EditImageInfo
+    com.ss.android.ugc.aweme.creative.model.edit.EditImageInfo$b
+    com.ss.android.ugc.aweme.creative.model.edit.ImageFilterInfo
+    com.ss.android.ugc.aweme.creative.model.edit.ImageFilterInfo$a
+    com.ss.android.ugc.aweme.creative.model.edit.ImageQualityInfo
+    com.ss.android.ugc.aweme.creative.model.edit.ImageStickerInfo
+    com.ss.android.ugc.aweme.creative.model.edit.ImageStickerInfo$a
+    com.ss.android.ugc.aweme.creative.model.edit.ImageTransformParams
+    com.ss.android.ugc.aweme.creative.model.edit.SingleImageData
+    com.ss.android.ugc.aweme.creative.model.edit.SingleImageData$a
+    com.ss.android.ugc.aweme.creative.model.edit.SrcImageInfo$a
+    com.ss.android.ugc.aweme.creative.model.editorpro.aigc.AIGCGenerationParamType
+    com.ss.android.ugc.aweme.creative.model.editorpro.aigc.AIGCGenerationParamType$a
+    com.ss.android.ugc.aweme.creative.model.photomode.airewrite.RequestContent$a
+    com.ss.android.ugc.aweme.creative.model.poi.PoiPublishInfoModel$a
+    com.ss.android.ugc.aweme.ecommerce.anchor.model.ECAvMusic
+    com.ss.android.ugc.aweme.ecommerce.anchor.showcase.models.PublishDraftInfo
+    com.ss.android.ugc.aweme.feed.model.DeclarationOption
+    com.ss.android.ugc.aweme.shortvideo.edit.model.SimpleTextStickerData
+    f_client_ai
+    live_client_ai_code
+    livesdk_client_ai_algorithm_monitor
+    null cannot be cast to non-null type com.ss.android.ugc.aweme.wavepublish.model.EditModelContainer
+    ttlive_client_ai_frequent_control_performance_data
+  [classes27.dex] 22 hits
+    Lcom/bytedance/ies/ugc/aweme/commercialize/intelligence/pitaya/model/CandidateAdData;
+    Lcom/bytedance/ies/ugc/aweme/commercialize/intelligence/pitaya/model/CorrespondPostRollAdData;
+    Lcom/bytedance/ies/ugc/aweme/commercialize/intelligence/pitaya/model/FeedActionData;
+    Lcom/bytedance/ies/ugc/aweme/commercialize/intelligence/pitaya/model/PostRollAdData;
+    Lcom/example/bytennandroidaar/R$drawable;
+    Lcom/ss/android/ugc/tiktok/bytenn_api/R$drawable;
+    Lcom/ss/bytenn/R$drawable;
+    bytenn
+    com.ss.android.ugc.aweme.choosemusic.model.CollectUnlimitedMusicDataRepo$loadMoreCollectUnlimitedMusic$1
+    com.ss.android.ugc.aweme.choosemusic.model.CollectUnlimitedMusicDataRepo$refreshCollectUnlimitedMusic$1
+    com.ss.android.ugc.aweme.choosemusic.model.UnlimitedMusicDataRepo$initUnlimitedMusic$1
+    com.ss.android.ugc.aweme.choosemusic.model.UnlimitedMusicDataRepo$initUnlimitedMusic$1$1
+    com.ss.android.ugc.aweme.choosemusic.model.UnlimitedMusicDataRepo$initUnlimitedMusic$1$2
+    com.ss.android.ugc.aweme.choosemusic.model.UnlimitedMusicDataRepo$initUnlimitedMusic$1$3
+    com.ss.android.ugc.aweme.choosemusic.model.UnlimitedMusicDataRepo$loadMoreUnlimitedMusic$1
+    com.ss.android.ugc.aweme.choosemusic.model.UnlimitedMusicDataRepo$loadMoreUnlimitedMusic$1$1
+    com.ss.android.ugc.aweme.choosemusic.model.UnlimitedMusicDataRepo$loadMoreUnlimitedMusic$1$3
+    com.ss.android.ugc.aweme.choosemusic.model.UnlimitedMusicDataRepo$loadMoreUnlimitedMusic$1$4
+    network_smart_slice_model
+    smart_compile_model
+    studio_smart_synthesis_model_path
+    tflite
+  [classes28.dex] 87 hits
+    -----TFEngine created.---TFLiteEnable: 
+    Lcom/ss/ugc/tiktok/mobile_arch/client_ai/proto/CaiAction;
+    Lcom/ss/ugc/tiktok/mobile_arch/client_ai/proto/CaiActionEmitEventToAppLog;
+    Lcom/ss/ugc/tiktok/mobile_arch/client_ai/proto/CaiActions;
+    Lcom/ss/ugc/tiktok/mobile_arch/client_ai/proto/CaiAppVersion;
+    Lcom/ss/ugc/tiktok/mobile_arch/client_ai/proto/CaiBaseResp;
+    Lcom/ss/ugc/tiktok/mobile_arch/client_ai/proto/CaiConsoleBaseReq;
+    Lcom/ss/ugc/tiktok/mobile_arch/client_ai/proto/CaiEventStream;
+    Lcom/ss/ugc/tiktok/mobile_arch/client_ai/proto/CaiFeature;
+    Lcom/ss/ugc/tiktok/mobile_arch/client_ai/proto/CaiFeatureItem;
+    Lcom/ss/ugc/tiktok/mobile_arch/client_ai/proto/CaiFeatureTTMDerivedRule;
+    Lcom/ss/ugc/tiktok/mobile_arch/client_ai/proto/CaiFeatureTTMRule;
+    Lcom/ss/ugc/tiktok/mobile_arch/client_ai/proto/CaiFeatureTTMTable;
+    Lcom/ss/ugc/tiktok/mobile_arch/client_ai/proto/CaiFeatureTTMTableColumn;
+    Lcom/ss/ugc/tiktok/mobile_arch/client_ai/proto/CaiFeatureTTMTableIndex;
+    Lcom/ss/ugc/tiktok/mobile_arch/client_ai/proto/CaiFeatureTemplate;
+    Lcom/ss/ugc/tiktok/mobile_arch/client_ai/proto/CaiFeatureTemplateItem;
+    Lcom/ss/ugc/tiktok/mobile_arch/client_ai/proto/CaiHippoFeature;
+    Lcom/ss/ugc/tiktok/mobile_arch/client_ai/proto/CaiManager;
+    Lcom/ss/ugc/tiktok/mobile_arch/client_ai/proto/CaiModelRawContent;
+    Lcom/ss/ugc/tiktok/mobile_arch/client_ai/proto/CaiModelRawInput;
+    Lcom/ss/ugc/tiktok/mobile_arch/client_ai/proto/CaiPackageFeature;
+    Lcom/ss/ugc/tiktok/mobile_arch/client_ai/proto/CaiProducer;
+    Lcom/ss/ugc/tiktok/mobile_arch/client_ai/proto/CaiProducerItem;
+    Lcom/ss/ugc/tiktok/mobile_arch/client_ai/proto/CaiRawContent;
+    Lcom/ss/ugc/tiktok/mobile_arch/client_ai/proto/CaiRawInput;
+    Lcom/ss/ugc/tiktok/mobile_arch/client_ai/proto/CaiStrategyMeta;
+    Lcom/ss/ugc/tiktok/mobile_arch/client_ai/proto/CaiStrategyPackageBind;
+    Lcom/ss/ugc/tiktok/mobile_arch/client_ai/proto/CaiStrategyPackageCondition;
+    Lcom/ss/ugc/tiktok/mobile_arch/client_ai/proto/CaiStrategyPackageConditionGroup;
+    Lcom/ss/ugc/tiktok/mobile_arch/client_ai/proto/CaiStrategyPackageMeta;
+    Lcom/ss/ugc/tiktok/mobile_arch/client_ai/proto/CaiStrategyVersion;
+    Lcom/ss/ugc/tiktok/mobile_arch/client_ai/proto/CaiTTMCompileDiagnostic$Range;
+    Lcom/ss/ugc/tiktok/mobile_arch/client_ai/proto/CaiTTMCompileDiagnostic$RangeDiscriptor;
+    Lcom/ss/ugc/tiktok/mobile_arch/client_ai/proto/CaiTTMCompileDiagnostic;
+    Lcom/ss/ugc/tiktok/mobile_arch/client_ai/proto/CaiTag;
+    Lcom/ss/ugc/tiktok/mobile_arch/client_ai/sync/proto/CaiFeatureReq;
+    Lcom/ss/ugc/tiktok/mobile_arch/client_ai/sync/proto/CaiFeatureResp;
+    Lcom/ss/ugc/tiktok/mobile_arch/client_ai/sync/proto/CaiStrategyReq;
+    Lcom/ss/ugc/tiktok/mobile_arch/client_ai/sync/proto/CaiStrategyResp;
+  [classes29.dex] 24 hits
+    LMixMallPitayaFetchByLynxExperiment$MixMallPitayaFetchByLynxModel;
+    Lcom/bytedance/ies/ugc/aweme/commercialize/intelligence/feed/expirement/AdPitayaReRankClientAbModel;
+    Lcom/bytedance/ies/ugc/aweme/commercialize/intelligence/pitaya/model/AdRerankInput;
+    Lcom/bytedance/ies/ugc/aweme/commercialize/intelligence/pitaya/model/AdRerankOutput;
+    Lcom/bytedance/ies/ugc/aweme/commercialize/intelligence/pitaya/model/BaseRankModel;
+    Lcom/bytedance/ies/ugc/aweme/commercialize/intelligence/pitaya/model/CandidateAdData;
+    Lcom/bytedance/ies/ugc/aweme/commercialize/intelligence/pitaya/model/ExtraAdRequestJson;
+    Lcom/bytedance/ies/ugc/aweme/commercialize/intelligence/pitaya/model/ExtraLastState;
+    Lcom/bytedance/ies/ugc/aweme/commercialize/intelligence/pitaya/model/FeedActionData;
+    Lcom/bytedance/ies/ugc/aweme/commercialize/intelligence/pitaya/model/ParamJson;
+    Lcom/bytedance/ies/ugc/aweme/commercialize/intelligence/pitaya/model/PostRollAdData;
+    Lcom/bytedance/ies/ugc/aweme/commercialize/intelligence/pitaya/model/PostRollAdRequestJson;
+    Lcom/bytedance/ies/ugc/aweme/commercialize/intelligence/pitaya/model/ResultItem;
+    Lcom/bytedance/ies/ugc/aweme/commercialize/intelligence/pitaya/model/StepItem;
+    Lcom/example/bytennandroidaar/R$id;
+    Lcom/example/bytennandroidaar/R$string;
+    Lcom/ss/android/ugc/aweme/offline/client_ai/ILangChatUISpi;
+    Lcom/ss/android/ugc/aweme/offline/client_ai/TarsProcessorDebugUtilsInterface;
+    Lcom/ss/android/ugc/tiktok/bytenn_api/R$id;
+    Lcom/ss/android/ugc/tiktok/bytenn_api/R$string;
+    Lcom/ss/bytenn/R$id;
+    Lcom/ss/bytenn/R$string;
+    MixMallPitayaFetchByLynxModel
+    com.ss.android.socialbase.downloader.model.DownloadAidlTask
+  [classes3.dex] 7 hits
+    bytenn
+    com.bytedance.android.live.usermanage.model.AdminUser
+    f_client_ai
+    game_live_client_ai_simple_model
+    live_broadcast_har_model_for_driving_setting
+    livesdk_client_ai_illegal_stream_detect
+    metrics.model
+  [classes4.dex] 21 hits
+    .bytenn
+    .bytennllm
+    .model
+    Lcom/tiktok/android/bytenn/llm/IByteNNSpi;
+    \.model|_model|\.dat
+    bytenn
+    com.bytedance.android.live.base.model.proto.ProtocolBuffersCollector
+    com.bytedance.jedi.model.guava.base.Strings
+    com.ss.android.ugc.aweme.feed.model.Aweme
+    f_client_ai
+    libbytenn.so
+    live_client_ai_init_task
+    live_pcs_client_ai_anchor_opt_in
+    rd_tiktokec_video_alp_prerequest_client_ai
+    rtc.parameters
+    sami.model
+    scene_bytenn
+    sun.arch.data.model
+    tiktokec_rd_client_ai
+    tt_face_extra
+    tt_face_extra_multiguest
+  [classes5.dex] 2 hits
+    com.ss.android.ugc.aweme.tako.base.model.conversation.ConversationModel$handleSug$1
+    com.ss.android.ugc.aweme.tako.base.model.conversation.ConversationModel$persistMessageWithoutUiRefresh$1
+  [classes6.dex] 8 hits
+    /tiktok_client_ai/sync/all/v1
+    Lcom/ss/ugc/tiktok/mobile_arch/client_ai/sync/proto/cai_sync_all_response;
+    com.ss.android.ugc.aweme.featureeffectvideo.model.FeatureVideoViewModel
+    com.ss.android.ugc.aweme.featureeffectvideo.model.FeatureVideoViewModel$getVideoUploadStatus$2
+    com.ss.android.ugc.aweme.notification.model.EffectUseListModel$fetchEffectUseList$1
+    com.ss.android.ugc.aweme.notification.model.EffectUseListModel$fetchEffectUseList$1$1
+    com.ss.android.ugc.aweme.notification.model.EffectUseListModel$fetchEffectUseList$1$2
+    com.ss.android.ugc.gamora.editor.helper.ModelValidChecker$checkFileExist$1
+  [classes7.dex] 24 hits
+    
+            {
+              "version": "1.0",
+              "mode": 2,
+              "name": "AlgorithmGraph_XycsbOBcxcvn",
+              "model_names": {
+                "alg_mod
+    client_ai
+    com.ss.android.ugc.aweme.aigc.adaptation.creation.model.AsyncTaskInfoResultReaderKt
+    com.ss.android.ugc.aweme.aigc.adaptation.creation.model.CreationArtifactsKt
+    com.ss.android.ugc.aweme.aigc.adaptation.creation.model.CreationAsyncTaskInfoAdapterFlowExtKt$preventProgressRegression$1
+    com.ss.android.ugc.aweme.aigc.adaptation.creation.model.CreationAsyncTaskInfoAdapterModel
+    com.ss.android.ugc.aweme.aigc.adaptation.creation.model.CreationAsyncTaskInfoWorkflowStateTransform
+    com.ss.android.ugc.aweme.aigc.adaptation.creation.model.CreationAsyncTaskInfoWorkflowStateTransformKt
+    com.ss.android.ugc.aweme.aigc.adaptation.creation.model.DraftCreationWorkflowStateTransform
+    com.ss.android.ugc.aweme.aigc.adaptation.creation.model.SourceCreationAsyncTaskInfoWorkflowStateTransform$DefaultImpls
+    com.ss.android.ugc.aweme.persistence.model.AIGCWorkflowMapper
+    com.ss.android.ugc.aweme.story.model.StoryBulletListResponse
+    com.ss.android.ugc.aweme.story.model.StoryViewerListResponse
+    null cannot be cast to non-null type com.ss.android.ugc.aweme.wavepublish.model.EditModelContainer
+    null cannot be cast to non-null type com.ss.android.ugc.aweme.wavepublish.model.PublishId
+    null cannot be cast to non-null type com.ss.android.ugc.aweme.wavepublish.model.PublishModelContainer
+    null cannot be cast to non-null type com.ss.android.ugc.aweme.wavepublish.model.SmartSliceConfig
+    tt_face
+    tt_face_attribute_age
+    tt_face_attribute_exp
+    tt_face_extra
+    tt_face_extra,tt_face,nodehub_image_saliency,tt_c3_cls,nodehub_c3_300
+    {
+    "version":"1.0",
+    "mode":2,
+    "nodes":[
+        {
+            "name":"input_0",
+            "type":"imageProducer"
+        },
+        {
+            "name":"face_0",
+    
+    {"version":"1.0","mode":2,"name":"AlgorithmGraph_XycsbOBc","model_names":{"alg_model":["tt_face"]},"nodes":[{"name":"blit_0","type":"blit","config":{"size":{"width":360,"height":64
+  [classes8.dex] 28 hits
+    CLIENT_AI
+    com.ss.android.ugc.effectmanager.effect.model.EffectLabel
+    com.ss.ugc.effectplatform.model.TemplateEffectExtra
+    com.tiktok.kmp.live.hangout.component.skylight.model.HangoutSkylightApi_androidKt
+    com.tiktok.kmp.live.hangout.component.skylight.model.HangoutSkylightGuestApplyInfo
+    com.tiktok.kmp.live.hangout.component.skylight.model.HangoutSkylightRecommendItem
+    com.tiktok.kmp.live.hangout.component.skylight.model.HangoutSkylightRecommendRoomsData
+    com.tiktok.kmp.live.hangout.component.skylight.model.HangoutSkylightRecommendRoomsReq
+    com.tiktok.kmp.live.hangout.component.skylight.model.HangoutSkylightRecommendRoomsResp
+    com.tiktok.kmp.live.hangout.component.skylight.model.HangoutSkylightShowUser
+    com.tiktok.kmp.live.hangout.model.HangoutBannerConfig
+    com.tiktok.kmp.live.hangout.model.HangoutBannerConfigCarousel
+    com.tiktok.kmp.live.hangout.model.HangoutBannerConfigItem
+    com.tiktok.kmp.live.hangout.model.HangoutBannerWireImage
+    com.tiktok.kmp.live.hangout.model.HangoutConfig
+    com.tiktok.kmp.live.hangout.model.HangoutEdgeInset
+    com.tiktok.kmp.live.hangout.model.HangoutImage
+    com.tiktok.kmp.live.hangout.model.HangoutItemLayout
+    com.tiktok.kmp.live.hangout.model.HangoutItemLayoutStyle
+    com.tiktok.kmp.live.hangout.model.HangoutItemLocation
+    com.tiktok.kmp.live.hangout.model.HangoutPlayModuleAction
+    com.tiktok.kmp.live.hangout.model.HangoutSection
+    com.tiktok.kmp.live.hangout.model.HangoutSectionItem
+    com.tiktok.kmp.live.hangout.model.HangoutSectionLayout
+    com.tiktok.kmp.live.hangout.model.HangoutSectionLayoutInfo
+    com.tiktok.kmp.live.hangout.model.HangoutSectionLayoutMode
+    com.tiktok.kmp.live.hangout.model.HangoutSectionType
+    com.tiktok.kmp.live.hangout.model.HangoutTimeRange
+  [classes9.dex] 11 hits
+    client_ai
+    client_ai_available_time
+    client_ai_intent_score
+    client_ai_intent_type
+    client_ai_unknown_error
+    com.ss.android.ugc.aweme.aime.model.AIMEAwemeModel$fetchList$1
+    com.ss.android.ugc.aweme.aiportrait.detail.model.AIPortraitDetailAwemeModel$fetchList$1
+    com.ss.android.ugc.aweme.aiportrait.detail.model.AIPortraitDetailViewModel$fetchTemplateDetail$2
+    quick_external_share_use_client_ai
+    tt_shared_feed_client_ai_score
+    tt_shared_feed_exit_strategy_client_ai

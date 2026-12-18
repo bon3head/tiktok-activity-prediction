@@ -1,0 +1,1592 @@
+sha256 36d59cd3010df0eb76f85dc901ba0b08a230addd2354889f97088c9ec5349c48
+{
+ "pin": "36d59cd3010df0eb76f85dc901ba0b08a230addd2354889f97088c9ec5349c48",
+ "outer_apks": 280,
+ "inner_entries": 29599,
+ "inner_bytes": 1163100320,
+ "ext_counts": {
+  ".xml": 19012,
+  ".png": 7512,
+  ".so": 598,
+  ".json": 569,
+  "(none)": 304,
+  ".mf": 280,
+  ".sf": 279,
+  ".rsa": 279,
+  ".arsc": 183,
+  ".version": 115,
+  ".xrsc": 99,
+  ".dex": 62,
+  ".properties": 62,
+  ".webp": 57,
+  ".ttf": 47,
+  ".txt": 26,
+  ".glsl": 14,
+  ".js": 12,
+  ".zip": 12,
+  ".proto": 12,
+  ".rtttl": 11,
+  ".otf": 7,
+  ".aac": 4,
+  ".sh": 4,
+  ".b": 3,
+  ".mp3": 3,
+  ".model": 2,
+  ".p12": 2,
+  ".m4a": 2,
+  ".bin": 1,
+  ".0": 1,
+  ".1": 1,
+  ".icomponentprovider": 1,
+  ".isamplingengine": 1,
+  ".iautoregisteranimaxservice": 1,
+  ".iserviceprovider": 1,
+  ".ilynxsecurityservice": 1,
+  ".isocialsearchservice": 1,
+  ".kmpspiprovider": 1,
+  ".provider": 1,
+  ".coroutineexceptionhandler": 1,
+  ".maindispatcherfactory": 1,
+  ".a": 1,
+  ".g": 1,
+  ".cvr": 1,
+  ".prof": 1,
+  ".profm": 1,
+  ".pem": 1,
+  ".czl": 1,
+  ".2_3107db81_060826": 1,
+  ".mp4": 1,
+  ".css": 1,
+  ".jpg": 1,
+  ".": 1,
+  ".epmock": 1,
+  ".key": 1
+ },
+ "disguised": 3298,
+ "asset_entropy_flags": 60,
+ "asset_entropy_hist": {
+  "4.5-5.0": 433,
+  "4.0-4.5": 76,
+  "7.5-8.0": 60,
+  "5.0-5.5": 52,
+  "6.0-6.5": 29,
+  "0.0-0.5": 28,
+  "5.5-6.0": 23,
+  "0.5-1.0": 21,
+  "6.5-7.0": 16,
+  "1.0-1.5": 10,
+  "3.5-4.0": 7,
+  "7.0-7.5": 4,
+  "3.0-3.5": 3
+ },
+ "assets_total": 762,
+ "assets_bytes": 112560338,
+ "config_assets": 509,
+ "dex_anchors": 38,
+ "so_total": 598,
+ "so_not_elf": 64,
+ "noext_assets": 10,
+ "double_ext": 0
+}
+disguised sample [
+ {
+  "apk": "df_pns_biz.config.arm64_v8a.apk",
+  "entry": "lib/arm64-v8a/libdex_df_pns_biz.so",
+  "size": 2371,
+  "ext": ".so",
+  "magic": "ZIP",
+  "why": "ext expects ELF, magic ZIP",
+  "head_hex": "504b03040a0000080000d763735db25d"
+ },
+ {
+  "apk": "com.zhiliaoapp.musically.apk",
+  "entry": "assets/nd",
+  "size": 5424,
+  "ext": "(none)",
+  "magic": "ELF",
+  "why": "magic ELF under ext (none)",
+  "head_hex": "7f454c46010101000000000000000000"
+ },
+ {
+  "apk": "com.zhiliaoapp.musically.apk",
+  "entry": "res/c/a00.png",
+  "size": 0,
+  "ext": ".png",
+  "magic": "UNKNOWN/binary",
+  "why": "ext expects PNG, magic UNKNOWN/binary",
+  "head_hex": ""
+ },
+ {
+  "apk": "com.zhiliaoapp.musically.apk",
+  "entry": "res/c/a01.png",
+  "size": 0,
+  "ext": ".png",
+  "magic": "UNKNOWN/binary",
+  "why": "ext expects PNG, magic UNKNOWN/binary",
+  "head_hex": ""
+ },
+ {
+  "apk": "com.zhiliaoapp.musically.apk",
+  "entry": "res/c/a02.png",
+  "size": 0,
+  "ext": ".png",
+  "magic": "UNKNOWN/binary",
+  "why": "ext expects PNG, magic UNKNOWN/binary",
+  "head_hex": ""
+ },
+ {
+  "apk": "com.zhiliaoapp.musically.apk",
+  "entry": "res/c/a03.png",
+  "size": 0,
+  "ext": ".png",
+  "magic": "UNKNOWN/binary",
+  "why": "ext expects PNG, magic UNKNOWN/binary",
+  "head_hex": ""
+ },
+ {
+  "apk": "com.zhiliaoapp.musically.apk",
+  "entry": "res/c/a04.png",
+  "size": 0,
+  "ext": ".png",
+  "magic": "UNKNOWN/binary",
+  "why": "ext expects PNG, magic UNKNOWN/binary",
+  "head_hex": ""
+ },
+ {
+  "apk": "com.zhiliaoapp.musically.apk",
+  "entry": "res/c/a05.png",
+  "size": 0,
+  "ext": ".png",
+  "magic": "UNKNOWN/binary",
+  "why": "ext expects PNG, magic UNKNOWN/binary",
+  "head_hex": ""
+ },
+ {
+  "apk": "com.zhiliaoapp.musically.apk",
+  "entry": "res/c/a06.png",
+  "size": 0,
+  "ext": ".png",
+  "magic": "UNKNOWN/binary",
+  "why": "ext expects PNG, magic UNKNOWN/binary",
+  "head_hex": ""
+ },
+ {
+  "apk": "com.zhiliaoapp.musically.apk",
+  "entry": "res/c/a07.png",
+  "size": 0,
+  "ext": ".png",
+  "magic": "UNKNOWN/binary",
+  "why": "ext expects PNG, magic UNKNOWN/binary",
+  "head_hex": ""
+ },
+ {
+  "apk": "com.zhiliaoapp.musically.apk",
+  "entry": "res/c/a08.png",
+  "size": 0,
+  "ext": ".png",
+  "magic": "UNKNOWN/binary",
+  "why": "ext expects PNG, magic UNKNOWN/binary",
+  "head_hex": ""
+ },
+ {
+  "apk": "com.zhiliaoapp.musically.apk",
+  "entry": "res/c/a09.png",
+  "size": 0,
+  "ext": ".png",
+  "magic": "UNKNOWN/binary",
+  "why": "ext expects PNG, magic UNKNOWN/binary",
+  "head_hex": ""
+ },
+ {
+  "apk": "com.zhiliaoapp.musically.apk",
+  "entry": "res/c/a0_.png",
+  "size": 0,
+  "ext": ".png",
+  "magic": "UNKNOWN/binary",
+  "why": "ext expects PNG, magic UNKNOWN/binary",
+  "head_hex": ""
+ },
+ {
+  "apk": "com.zhiliaoapp.musically.apk",
+  "entry": "res/c/a0a.png",
+  "size": 0,
+  "ext": ".png",
+  "magic": "UNKNOWN/binary",
+  "why": "ext expects PNG, magic UNKNOWN/binary",
+  "head_hex": ""
+ },
+ {
+  "apk": "com.zhiliaoapp.musically.apk",
+  "entry": "res/c/a0b.png",
+  "size": 0,
+  "ext": ".png",
+  "magic": "UNKNOWN/binary",
+  "why": "ext expects PNG, magic UNKNOWN/binary",
+  "head_hex": ""
+ },
+ {
+  "apk": "com.zhiliaoapp.musically.apk",
+  "entry": "res/c/a0c.png",
+  "size": 0,
+  "ext": ".png",
+  "magic": "UNKNOWN/binary",
+  "why": "ext expects PNG, magic UNKNOWN/binary",
+  "head_hex": ""
+ },
+ {
+  "apk": "com.zhiliaoapp.musically.apk",
+  "entry": "res/c/a0d.png",
+  "size": 0,
+  "ext": ".png",
+  "magic": "UNKNOWN/binary",
+  "why": "ext expects PNG, magic UNKNOWN/binary",
+  "head_hex": ""
+ },
+ {
+  "apk": "com.zhiliaoapp.musically.apk",
+  "entry": "res/c/a0e.png",
+  "size": 0,
+  "ext": ".png",
+  "magic": "UNKNOWN/binary",
+  "why": "ext expects PNG, magic UNKNOWN/binary",
+  "head_hex": ""
+ },
+ {
+  "apk": "com.zhiliaoapp.musically.apk",
+  "entry": "res/c/a0f.png",
+  "size": 0,
+  "ext": ".png",
+  "magic": "UNKNOWN/binary",
+  "why": "ext expects PNG, magic UNKNOWN/binary",
+  "head_hex": ""
+ },
+ {
+  "apk": "com.zhiliaoapp.musically.apk",
+  "entry": "res/c/a0g.png",
+  "size": 0,
+  "ext": ".png",
+  "magic": "UNKNOWN/binary",
+  "why": "ext expects PNG, magic UNKNOWN/binary",
+  "head_hex": ""
+ },
+ {
+  "apk": "com.zhiliaoapp.musically.apk",
+  "entry": "res/c/a0h.png",
+  "size": 0,
+  "ext": ".png",
+  "magic": "UNKNOWN/binary",
+  "why": "ext expects PNG, magic UNKNOWN/binary",
+  "head_hex": ""
+ },
+ {
+  "apk": "com.zhiliaoapp.musically.apk",
+  "entry": "res/c/a0i.png",
+  "size": 0,
+  "ext": ".png",
+  "magic": "UNKNOWN/binary",
+  "why": "ext expects PNG, magic UNKNOWN/binary",
+  "head_hex": ""
+ },
+ {
+  "apk": "com.zhiliaoapp.musically.apk",
+  "entry": "res/c/a0j.png",
+  "size": 0,
+  "ext": ".png",
+  "magic": "UNKNOWN/binary",
+  "why": "ext expects PNG, magic UNKNOWN/binary",
+  "head_hex": ""
+ },
+ {
+  "apk": "com.zhiliaoapp.musically.apk",
+  "entry": "res/c/a0k.png",
+  "size": 0,
+  "ext": ".png",
+  "magic": "UNKNOWN/binary",
+  "why": "ext expects PNG, magic UNKNOWN/binary",
+  "head_hex": ""
+ },
+ {
+  "apk": "com.zhiliaoapp.musically.apk",
+  "entry": "res/c/a0l.png",
+  "size": 0,
+  "ext": ".png",
+  "magic": "UNKNOWN/binary",
+  "why": "ext expects PNG, magic UNKNOWN/binary",
+  "head_hex": ""
+ },
+ {
+  "apk": "com.zhiliaoapp.musically.apk",
+  "entry": "res/c/a0m.png",
+  "size": 0,
+  "ext": ".png",
+  "magic": "UNKNOWN/binary",
+  "why": "ext expects PNG, magic UNKNOWN/binary",
+  "head_hex": ""
+ },
+ {
+  "apk": "com.zhiliaoapp.musically.apk",
+  "entry": "res/c/a0n.png",
+  "size": 0,
+  "ext": ".png",
+  "magic": "UNKNOWN/binary",
+  "why": "ext expects PNG, magic UNKNOWN/binary",
+  "head_hex": ""
+ },
+ {
+  "apk": "com.zhiliaoapp.musically.apk",
+  "entry": "res/c/a0o.png",
+  "size": 0,
+  "ext": ".png",
+  "magic": "UNKNOWN/binary",
+  "why": "ext expects PNG, magic UNKNOWN/binary",
+  "head_hex": ""
+ },
+ {
+  "apk": "com.zhiliaoapp.musically.apk",
+  "entry": "res/c/a0p.png",
+  "size": 0,
+  "ext": ".png",
+  "magic": "UNKNOWN/binary",
+  "why": "ext expects PNG, magic UNKNOWN/binary",
+  "head_hex": ""
+ },
+ {
+  "apk": "com.zhiliaoapp.musically.apk",
+  "entry": "res/c/a0q.png",
+  "size": 0,
+  "ext": ".png",
+  "magic": "UNKNOWN/binary",
+  "why": "ext expects PNG, magic UNKNOWN/binary",
+  "head_hex": ""
+ },
+ {
+  "apk": "com.zhiliaoapp.musically.apk",
+  "entry": "res/c/a0r.png",
+  "size": 0,
+  "ext": ".png",
+  "magic": "UNKNOWN/binary",
+  "why": "ext expects PNG, magic UNKNOWN/binary",
+  "head_hex": ""
+ },
+ {
+  "apk": "com.zhiliaoapp.musically.apk",
+  "entry": "res/c/a0s.png",
+  "size": 0,
+  "ext": ".png",
+  "magic": "UNKNOWN/binary",
+  "why": "ext expects PNG, magic UNKNOWN/binary",
+  "head_hex": ""
+ },
+ {
+  "apk": "com.zhiliaoapp.musically.apk",
+  "entry": "res/c/a0t.png",
+  "size": 0,
+  "ext": ".png",
+  "magic": "UNKNOWN/binary",
+  "why": "ext expects PNG, magic UNKNOWN/binary",
+  "head_hex": ""
+ },
+ {
+  "apk": "com.zhiliaoapp.musically.apk",
+  "entry": "res/c/a0u.png",
+  "size": 0,
+  "ext": ".png",
+  "magic": "UNKNOWN/binary",
+  "why": "ext expects PNG, magic UNKNOWN/binary",
+  "head_hex": ""
+ },
+ {
+  "apk": "com.zhiliaoapp.musically.apk",
+  "entry": "res/c/a0v.png",
+  "size": 0,
+  "ext": ".png",
+  "magic": "UNKNOWN/binary",
+  "why": "ext expects PNG, magic UNKNOWN/binary",
+  "head_hex": ""
+ },
+ {
+  "apk": "com.zhiliaoapp.musically.apk",
+  "entry": "res/c/a0w.png",
+  "size": 0,
+  "ext": ".png",
+  "magic": "UNKNOWN/binary",
+  "why": "ext expects PNG, magic UNKNOWN/binary",
+  "head_hex": ""
+ },
+ {
+  "apk": "com.zhiliaoapp.musically.apk",
+  "entry": "res/c/a0x.png",
+  "size": 0,
+  "ext": ".png",
+  "magic": "UNKNOWN/binary",
+  "why": "ext expects PNG, magic UNKNOWN/binary",
+  "head_hex": ""
+ },
+ {
+  "apk": "com.zhiliaoapp.musically.apk",
+  "entry": "res/c/a0y.png",
+  "size": 0,
+  "ext": ".png",
+  "magic": "UNKNOWN/binary",
+  "why": "ext expects PNG, magic UNKNOWN/binary",
+  "head_hex": ""
+ },
+ {
+  "apk": "com.zhiliaoapp.musically.apk",
+  "entry": "res/c/a0z.png",
+  "size": 0,
+  "ext": ".png",
+  "magic": "UNKNOWN/binary",
+  "why": "ext expects PNG, magic UNKNOWN/binary",
+  "head_hex": ""
+ },
+ {
+  "apk": "com.zhiliaoapp.musically.apk",
+  "entry": "res/c/a10.png",
+  "size": 0,
+  "ext": ".png",
+  "magic": "UNKNOWN/binary",
+  "why": "ext expects PNG, magic UNKNOWN/binary",
+  "head_hex": ""
+ }
+]
+so_not_elf [
+ {
+  "apk": "df_pns_biz.config.arm64_v8a.apk",
+  "entry": "lib/arm64-v8a/libdex_df_pns_biz.so",
+  "size": 2371,
+  "magic": "ZIP",
+  "head_hex": "504b03040a0000080000d763735db25d"
+ },
+ {
+  "apk": "df_location.config.arm64_v8a.apk",
+  "entry": "lib/arm64-v8a/libdex_df_location.so",
+  "size": 177639,
+  "magic": "ZIP",
+  "head_hex": "504b03040a0000080000d763735de5bf"
+ },
+ {
+  "apk": "df_line.config.arm64_v8a.apk",
+  "entry": "lib/arm64-v8a/libdex_df_line.so",
+  "size": 59319,
+  "magic": "ZIP",
+  "head_hex": "504b03040a0000080000d763735d2ea8"
+ },
+ {
+  "apk": "df_kakao.config.arm64_v8a.apk",
+  "entry": "lib/arm64-v8a/libdex_df_kakao.so",
+  "size": 172439,
+  "magic": "ZIP",
+  "head_hex": "504b03040a0000080000d763735dda50"
+ },
+ {
+  "apk": "config.arm64_v8a.apk",
+  "entry": "lib/arm64-v8a/libdex_df_im_enterchat.so",
+  "size": 1327,
+  "magic": "ZIP",
+  "head_hex": "504b03040a0000080000d763735d91bf"
+ },
+ {
+  "apk": "config.arm64_v8a.apk",
+  "entry": "lib/arm64-v8a/libdex_df_livesdk_module.so",
+  "size": 1335,
+  "magic": "ZIP",
+  "head_hex": "504b03040a0000080000d763735d7219"
+ },
+ {
+  "apk": "config.arm64_v8a.apk",
+  "entry": "lib/arm64-v8a/libdex_df_social_fi.so",
+  "size": 1311,
+  "magic": "ZIP",
+  "head_hex": "504b03040a0000080000d763735d176c"
+ },
+ {
+  "apk": "config.arm64_v8a.apk",
+  "entry": "lib/arm64-v8a/liblynxsuit.so",
+  "size": 2260992,
+  "magic": "UNKNOWN/binary",
+  "head_hex": "7f4b4f4d0100000079b8f899a8d8bf03"
+ },
+ {
+  "apk": "config.arm64_v8a.apk",
+  "entry": "lib/arm64-v8a/liblynxsuit2.so",
+  "size": 294912,
+  "magic": "UNKNOWN/binary",
+  "head_hex": "7f4b4f4d0100000079b8f899c8c13d00"
+ },
+ {
+  "apk": "config.arm64_v8a.apk",
+  "entry": "lib/arm64-v8a/liblynxsuit3.so",
+  "size": 180224,
+  "magic": "UNKNOWN/binary",
+  "head_hex": "7f4b4f4d0100000079b8f89980ab2500"
+ },
+ {
+  "apk": "config.arm64_v8a.apk",
+  "entry": "lib/arm64-v8a/liblynxsuit4.so",
+  "size": 507904,
+  "magic": "UNKNOWN/binary",
+  "head_hex": "7f4b4f4d0100000079b8f899f0a17800"
+ },
+ {
+  "apk": "config.arm64_v8a.apk",
+  "entry": "lib/arm64-v8a/libmedia.so",
+  "size": 10944512,
+  "magic": "UNKNOWN/binary",
+  "head_hex": "7f4b4f4d0100000079b8f899f0d5c616"
+ },
+ {
+  "apk": "df_kids_mode.config.arm64_v8a.apk",
+  "entry": "lib/arm64-v8a/libdex_df_kids_mode.so",
+  "size": 549407,
+  "magic": "ZIP",
+  "head_hex": "504b03040a0000080000d763735d6ff7"
+ },
+ {
+  "apk": "df_oppo_hyperboost.config.arm64_v8a.apk",
+  "entry": "lib/arm64-v8a/libdex_df_oppo_hyperboost.so",
+  "size": 99831,
+  "magic": "ZIP",
+  "head_hex": "504b03040a0000080000d763735de0e1"
+ },
+ {
+  "apk": "df_music_dsp.config.arm64_v8a.apk",
+  "entry": "lib/arm64-v8a/libdex_df_music_dsp.so",
+  "size": 1345751,
+  "magic": "ZIP",
+  "head_hex": "504b03040a0000080000d663735d7265"
+ },
+ {
+  "apk": "df_ship.config.arm64_v8a.apk",
+  "entry": "lib/arm64-v8a/libdex_df_ship.so",
+  "size": 14040349,
+  "magic": "ZIP",
+  "head_hex": "504b03040a0000080000d763735d530b"
+ },
+ {
+  "apk": "df_ship.config.arm64_v8a.apk",
+  "entry": "lib/arm64-v8a/libnterp_blacklist.so",
+  "size": 383484,
+  "magic": "UNKNOWN/binary",
+  "head_hex": "4e424c3102000000020000005e000000"
+ },
+ {
+  "apk": "df_pns_biz.config.armeabi_v7a.apk",
+  "entry": "lib/armeabi-v7a/libdex_df_pns_biz.so",
+  "size": 2371,
+  "magic": "ZIP",
+  "head_hex": "504b03040a0000080000d763735db25d"
+ },
+ {
+  "apk": "df_live_cast.config.arm64_v8a.apk",
+  "entry": "lib/arm64-v8a/libdex_df_live_cast.so",
+  "size": 2153503,
+  "magic": "ZIP",
+  "head_hex": "504b03040a0000080000d763735d7dad"
+ },
+ {
+  "apk": "df_camera_biz.config.arm64_v8a.apk",
+  "entry": "lib/arm64-v8a/libdex_df_camera_biz.so",
+  "size": 13975953,
+  "magic": "ZIP",
+  "head_hex": "504b03040a0000080000d763735d4c8f"
+ },
+ {
+  "apk": "df_pipo_bnpl.config.arm64_v8a.apk",
+  "entry": "lib/arm64-v8a/libdex_df_pipo_bnpl.so",
+  "size": 2913175,
+  "magic": "ZIP",
+  "head_hex": "504b03040a0000080000d763735db56c"
+ },
+ {
+  "apk": "df_ccdc_impl_ocr.config.arm64_v8a.apk",
+  "entry": "lib/arm64-v8a/libdex_df_ccdc_impl_ocr.so",
+  "size": 455591,
+  "magic": "ZIP",
+  "head_hex": "504b03040a0000080000d763735da772"
+ },
+ {
+  "apk": "df_search_biz.config.arm64_v8a.apk",
+  "entry": "lib/arm64-v8a/libdex_df_search_biz.so",
+  "size": 4584791,
+  "magic": "ZIP",
+  "head_hex": "504b03040a0000080000d763735d08df"
+ },
+ {
+  "apk": "df_camera_biz.config.armeabi_v7a.apk",
+  "entry": "lib/armeabi-v7a/libdex_df_camera_biz.so",
+  "size": 13975953,
+  "magic": "ZIP",
+  "head_hex": "504b03040a0000080000d663735d4c8f"
+ },
+ {
+  "apk": "df_pipo_external_payments.config.arm64_v8a.apk",
+  "entry": "lib/arm64-v8a/libdex_df_pipo_external_payments.so",
+  "size": 285319,
+  "magic": "ZIP",
+  "head_hex": "504b03040a0000080000d763735d498d"
+ },
+ {
+  "apk": "df_wallpaper_main.config.arm64_v8a.apk",
+  "entry": "lib/arm64-v8a/libdex_df_wallpaper_main.so",
+  "size": 93347,
+  "magic": "ZIP",
+  "head_hex": "504b03040a0000080000d763735d714e"
+ },
+ {
+  "apk": "df_kakao.config.armeabi_v7a.apk",
+  "entry": "lib/armeabi-v7a/libdex_df_kakao.so",
+  "size": 172439,
+  "magic": "ZIP",
+  "head_hex": "504b03040a0000080000d763735dda50"
+ },
+ {
+  "apk": "df_kids_mode.config.armeabi_v7a.apk",
+  "entry": "lib/armeabi-v7a/libdex_df_kids_mode.so",
+  "size": 549407,
+  "magic": "ZIP",
+  "head_hex": "504b03040a0000080000d763735d6ff7"
+ },
+ {
+  "apk": "df_im_bootfinish.config.arm64_v8a.apk",
+  "entry": "lib/arm64-v8a/libdex_df_im_bootfinish.so",
+  "size": 5993479,
+  "magic": "ZIP",
+  "head_hex": "504b03040a0000080000d763735d22b8"
+ },
+ {
+  "apk": "df_wallpaper_main.config.armeabi_v7a.apk",
+  "entry": "lib/armeabi-v7a/libdex_df_wallpaper_main.so",
+  "size": 93347,
+  "magic": "ZIP",
+  "head_hex": "504b03040a0000080000d763735d714e"
+ },
+ {
+  "apk": "df_pipo_bnpl.config.armeabi_v7a.apk",
+  "entry": "lib/armeabi-v7a/libdex_df_pipo_bnpl.so",
+  "size": 2913175,
+  "magic": "ZIP",
+  "head_hex": "504b03040a0000080000d763735db56c"
+ },
+ {
+  "apk": "df_camera.config.arm64_v8a.apk",
+  "entry": "lib/arm64-v8a/libdex_df_camera.so",
+  "size": 2671,
+  "magic": "ZIP",
+  "head_hex": "504b03040a0000080000d763735d7800"
+ },
+ {
+  "apk": "df_pitaya.config.arm64_v8a.apk",
+  "entry": "lib/arm64-v8a/libdex_df_pitaya.so",
+  "size": 247747,
+  "magic": "ZIP",
+  "head_hex": "504b03040a0000080000d763735d9236"
+ },
+ {
+  "apk": "df_live_cast.config.armeabi_v7a.apk",
+  "entry": "lib/armeabi-v7a/libdex_df_live_cast.so",
+  "size": 2153503,
+  "magic": "ZIP",
+  "head_hex": "504b03040a0000080000d763735d7dad"
+ },
+ {
+  "apk": "df_gemini_nano.config.arm64_v8a.apk",
+  "entry": "lib/arm64-v8a/libdex_df_gemini_nano.so",
+  "size": 492087,
+  "magic": "ZIP",
+  "head_hex": "504b03040a0000080000d763735dd57f"
+ },
+ {
+  "apk": "config.armeabi_v7a.apk",
+  "entry": "lib/armeabi-v7a/libdex_df_im_enterchat.so",
+  "size": 1327,
+  "magic": "ZIP",
+  "head_hex": "504b03040a0000080000d763735d91bf"
+ },
+ {
+  "apk": "config.armeabi_v7a.apk",
+  "entry": "lib/armeabi-v7a/libdex_df_livesdk_module.so",
+  "size": 1335,
+  "magic": "ZIP",
+  "head_hex": "504b03040a0000080000d763735d7219"
+ },
+ {
+  "apk": "config.armeabi_v7a.apk",
+  "entry": "lib/armeabi-v7a/libdex_df_social_fi.so",
+  "size": 1311,
+  "magic": "ZIP",
+  "head_hex": "504b03040a0000080000d763735d176c"
+ },
+ {
+  "apk": "config.armeabi_v7a.apk",
+  "entry": "lib/armeabi-v7a/liblynxsuit.so",
+  "size": 2326528,
+  "magic": "UNKNOWN/binary",
+  "head_hex": "7f4b4f4d0100000079b8f899ccdee502"
+ },
+ {
+  "apk": "config.armeabi_v7a.apk",
+  "entry": "lib/armeabi-v7a/liblynxsuit2.so",
+  "size": 278528,
+  "magic": "UNKNOWN/binary",
+  "head_hex": "7f4b4f4d0100000079b8f899f48e2900"
+ },
+ {
+  "apk": "config.armeabi_v7a.apk",
+  "entry": "lib/armeabi-v7a/liblynxsuit3.so",
+  "size": 180224,
+  "magic": "UNKNOWN/binary",
+  "head_hex": "7f4b4f4d0100000079b8f8998cdf1a00"
+ },
+ {
+  "apk": "config.armeabi_v7a.apk",
+  "entry": "lib/armeabi-v7a/liblynxsuit4.so",
+  "size": 475136,
+  "magic": "UNKNOWN/binary",
+  "head_hex": "7f4b4f4d0100000079b8f899acbc4a00"
+ },
+ {
+  "apk": "config.armeabi_v7a.apk",
+  "entry": "lib/armeabi-v7a/libmedia.so",
+  "size": 11829248,
+  "magic": "UNKNOWN/binary",
+  "head_hex": "7f4b4f4d0100000079b8f899ecfccd10"
+ },
+ {
+  "apk": "df_transsion.config.arm64_v8a.apk",
+  "entry": "lib/arm64-v8a/libdex_df_transsion.so",
+  "size": 2619,
+  "magic": "ZIP",
+  "head_hex": "504b03040a0000080000d763735d4447"
+ },
+ {
+  "apk": "df_player.config.arm64_v8a.apk",
+  "entry": "lib/arm64-v8a/libdex_df_player.so",
+  "size": 1799,
+  "magic": "ZIP",
+  "head_hex": "504b03040a0000080000d663735d0c78"
+ },
+ {
+  "apk": "df_gemini_nano.config.armeabi_v7a.apk",
+  "entry": "lib/armeabi-v7a/libdex_df_gemini_nano.so",
+  "size": 492087,
+  "magic": "ZIP",
+  "head_hex": "504b03040a0000080000d763735dd57f"
+ },
+ {
+  "apk": "df_search_biz.config.armeabi_v7a.apk",
+  "entry": "lib/armeabi-v7a/libdex_df_search_biz.so",
+  "size": 4584791,
+  "magic": "ZIP",
+  "head_hex": "504b03040a0000080000d763735d08df"
+ },
+ {
+  "apk": "df_ccdc_impl_ocr.config.armeabi_v7a.apk",
+  "entry": "lib/armeabi-v7a/libdex_df_ccdc_impl_ocr.so",
+  "size": 455591,
+  "magic": "ZIP",
+  "head_hex": "504b03040a0000080000d763735da772"
+ },
+ {
+  "apk": "df_im_bootfinish.config.armeabi_v7a.apk",
+  "entry": "lib/armeabi-v7a/libdex_df_im_bootfinish.so",
+  "size": 5993479,
+  "magic": "ZIP",
+  "head_hex": "504b03040a0000080000d763735d22b8"
+ },
+ {
+  "apk": "df_line.config.armeabi_v7a.apk",
+  "entry": "lib/armeabi-v7a/libdex_df_line.so",
+  "size": 59319,
+  "magic": "ZIP",
+  "head_hex": "504b03040a0000080000d763735d2ea8"
+ },
+ {
+  "apk": "df_location.config.armeabi_v7a.apk",
+  "entry": "lib/armeabi-v7a/libdex_df_location.so",
+  "size": 177639,
+  "magic": "ZIP",
+  "head_hex": "504b03040a0000080000d763735de5bf"
+ },
+ {
+  "apk": "df_music_dsp.config.armeabi_v7a.apk",
+  "entry": "lib/armeabi-v7a/libdex_df_music_dsp.so",
+  "size": 1345751,
+  "magic": "ZIP",
+  "head_hex": "504b03040a0000080000d663735d7265"
+ },
+ {
+  "apk": "df_ttwebview.config.arm64_v8a.apk",
+  "entry": "lib/arm64-v8a/libdex_df_ttwebview.so",
+  "size": 73499,
+  "magic": "ZIP",
+  "head_hex": "504b03040a0000080000d763735df787"
+ },
+ {
+  "apk": "df_pitaya.config.armeabi_v7a.apk",
+  "entry": "lib/armeabi-v7a/libdex_df_pitaya.so",
+  "size": 247747,
+  "magic": "ZIP",
+  "head_hex": "504b03040a0000080000d763735d9236"
+ },
+ {
+  "apk": "df_player.config.armeabi_v7a.apk",
+  "entry": "lib/armeabi-v7a/libdex_df_player.so",
+  "size": 1799,
+  "magic": "ZIP",
+  "head_hex": "504b03040a0000080000d663735d0c78"
+ },
+ {
+  "apk": "df_ship.config.armeabi_v7a.apk",
+  "entry": "lib/armeabi-v7a/libdex_df_ship.so",
+  "size": 14040349,
+  "magic": "ZIP",
+  "head_hex": "504b03040a0000080000d763735d530b"
+ },
+ {
+  "apk": "df_ship.config.armeabi_v7a.apk",
+  "entry": "lib/armeabi-v7a/libnterp_blacklist.so",
+  "size": 383484,
+  "magic": "UNKNOWN/binary",
+  "head_hex": "4e424c3102000000010000005e000000"
+ },
+ {
+  "apk": "df_camera.config.armeabi_v7a.apk",
+  "entry": "lib/armeabi-v7a/libdex_df_camera.so",
+  "size": 2671,
+  "magic": "ZIP",
+  "head_hex": "504b03040a0000080000d763735d7800"
+ },
+ {
+  "apk": "df_oppo_hyperboost.config.armeabi_v7a.apk",
+  "entry": "lib/armeabi-v7a/libdex_df_oppo_hyperboost.so",
+  "size": 99831,
+  "magic": "ZIP",
+  "head_hex": "504b03040a0000080000d763735de0e1"
+ },
+ {
+  "apk": "df_transsion.config.armeabi_v7a.apk",
+  "entry": "lib/armeabi-v7a/libdex_df_transsion.so",
+  "size": 2619,
+  "magic": "ZIP",
+  "head_hex": "504b03040a0000080000d763735d4447"
+ },
+ {
+  "apk": "df_pipo_external_payments.config.armeabi_v7a.apk",
+  "entry": "lib/armeabi-v7a/libdex_df_pipo_external_payments.so",
+  "size": 285319,
+  "magic": "ZIP",
+  "head_hex": "504b03040a0000080000d763735d498d"
+ },
+ {
+  "apk": "df_c2pa_fake.config.armeabi_v7a.apk",
+  "entry": "lib/armeabi-v7a/libdex_df_c2pa_fake.so",
+  "size": 54307,
+  "magic": "ZIP",
+  "head_hex": "504b03040a0000080000d763735d027b"
+ },
+ {
+  "apk": "df_ttwebview.config.armeabi_v7a.apk",
+  "entry": "lib/armeabi-v7a/libdex_df_ttwebview.so",
+  "size": 73499,
+  "magic": "ZIP",
+  "head_hex": "504b03040a0000080000d763735df787"
+ },
+ {
+  "apk": "df_c2pa_fake.config.arm64_v8a.apk",
+  "entry": "lib/arm64-v8a/libdex_df_c2pa_fake.so",
+  "size": 54307,
+  "magic": "ZIP",
+  "head_hex": "504b03040a0000080000d763735d027b"
+ }
+]
+entropy top [
+ {
+  "apk": "df_camera_biz.apk",
+  "entry": "assets/ep_plugin_mock.epmock",
+  "size": 2621440,
+  "entropy": 7.9999,
+  "magic": "UNKNOWN/binary",
+  "head_hex": "1679cd92b900fe8c93c08bdb2e65bd1a"
+ },
+ {
+  "apk": "com.zhiliaoapp.musically.apk",
+  "entry": "assets/s-google/google.p12",
+  "size": 76476,
+  "entropy": 7.9977,
+  "magic": "UNKNOWN/binary",
+  "head_hex": "3083012ab70201033083012a6f06092a"
+ },
+ {
+  "apk": "df_ccdc_impl_ocr.apk",
+  "entry": "assets/microblink/blinkcard/Model_e946dc0b1d15d7dd6ab8b936593bd77a07a9d8a5fa7a803e531713a6f5d2eab6.rtttl",
+  "size": 1028079,
+  "entropy": 7.9966,
+  "magic": "UNKNOWN/binary",
+  "head_hex": "3317803bb8973b2b1d96efc3e4ba6c62"
+ },
+ {
+  "apk": "df_ccdc_impl_ocr.apk",
+  "entry": "assets/microblink/blinkcard/Model_f132d1bd7614b1274fafb8a41ec6c047b84b2a43654ae2da5ddd78a2765601c6.rtttl",
+  "size": 834809,
+  "entropy": 7.9964,
+  "magic": "UNKNOWN/binary",
+  "head_hex": "5e5f119f30cd10bb149638c2f72bb043"
+ },
+ {
+  "apk": "com.zhiliaoapp.musically.apk",
+  "entry": "assets/native_runtime_server/game/scripts/ttmg-core.js.zip",
+  "size": 69007,
+  "entropy": 7.9958,
+  "magic": "ZIP",
+  "head_hex": "504b03041400000008000000215079df"
+ },
+ {
+  "apk": "df_ccdc_impl_ocr.apk",
+  "entry": "assets/microblink/blinkcard/Model_3b11c3ffacbbf390b932fb9a7024f1a0016f66281ea8c790f8b5903374ad89c2.rtttl",
+  "size": 268709,
+  "entropy": 7.9956,
+  "magic": "UNKNOWN/binary",
+  "head_hex": "683935f4175f602b6ed2dbe763a122b0"
+ },
+ {
+  "apk": "df_ccdc_impl_ocr.apk",
+  "entry": "assets/microblink/blinkcard/Model_47a2b4fe3503a673b9119db53c50711a9f9ae9b3ada515a534fdbd8013623d43.rtttl",
+  "size": 336957,
+  "entropy": 7.9955,
+  "magic": "UNKNOWN/binary",
+  "head_hex": "710b65ee97ffaf4742b647ba5a1e0de5"
+ },
+ {
+  "apk": "df_ccdc_impl_ocr.apk",
+  "entry": "assets/microblink/blinkcard/Model_b9263312a9b623d1a3b75b643ccdcbc36aae52c278d721443468147c50e44583.rtttl",
+  "size": 268261,
+  "entropy": 7.9954,
+  "magic": "UNKNOWN/binary",
+  "head_hex": "5679e669fe69b3bd58d197b06e006ea8"
+ },
+ {
+  "apk": "df_ccdc_impl_ocr.apk",
+  "entry": "assets/microblink/blinkcard/Model_ee471cb6e7b68287281f761c2b05221043b9b059c6cea9132523ab2981f9a7ca.rtttl",
+  "size": 2245025,
+  "entropy": 7.9954,
+  "magic": "UNKNOWN/binary",
+  "head_hex": "f74aa6e1bb2c7f03bcda26a24710f6ac"
+ },
+ {
+  "apk": "com.zhiliaoapp.musically.apk",
+  "entry": "assets/ph_raw",
+  "size": 42967,
+  "entropy": 7.994,
+  "magic": "ZSTD",
+  "head_hex": "28b52ffda4ca390300d45a032ae94551"
+ },
+ {
+  "apk": "df_ccdc_impl_ocr.apk",
+  "entry": "assets/microblink/blinkcard/Model_9f6734be0f5c1e4f3c6c621f4a72db8241feaf7c8705dc68a9cc07a7b634ee85.rtttl",
+  "size": 83628,
+  "entropy": 7.994,
+  "magic": "UNKNOWN/binary",
+  "head_hex": "ed6e709e79fa0b5faad9146d8db7115e"
+ },
+ {
+  "apk": "df_ccdc_impl_ocr.apk",
+  "entry": "assets/microblink/blinkcard/Model_830c13896f96c1cb6d5cad725f44e6aae470f8672d640d20b3272ed4bb839699.rtttl",
+  "size": 257023,
+  "entropy": 7.9939,
+  "magic": "UNKNOWN/binary",
+  "head_hex": "f417f61d545b209fb9e0dd69ab34f470"
+ },
+ {
+  "apk": "df_ccdc_impl_ocr.apk",
+  "entry": "assets/microblink/blinkcard/Model_349432d66ef2b216155673b634f7d5c47795bed35719b954f726b5f0856740f3.rtttl",
+  "size": 48315,
+  "entropy": 7.9916,
+  "magic": "UNKNOWN/binary",
+  "head_hex": "674d5ce4db73ec23d1d2370b416a0beb"
+ },
+ {
+  "apk": "df_ccdc_impl_ocr.apk",
+  "entry": "assets/microblink/blinkcard/Model_1118d9d674e23996f70c6416b2bf5a6ce6ef24a6ad2c92f0ddd1e198e5f05305.rtttl",
+  "size": 19100,
+  "entropy": 7.9853,
+  "magic": "UNKNOWN/binary",
+  "head_hex": "2fe5893b8ba2e0bba0c3f3e1d75c65a7"
+ },
+ {
+  "apk": "com.zhiliaoapp.musically.apk",
+  "entry": "assets/s-appsflyer/b-",
+  "size": 11764,
+  "entropy": 7.9848,
+  "magic": "UNKNOWN/binary",
+  "head_hex": "6a6176612f696f2f53657269616c697a"
+ },
+ {
+  "apk": "com.zhiliaoapp.musically.apk",
+  "entry": "assets/jsb_whitelist.zip",
+  "size": 10198,
+  "entropy": 7.9793,
+  "magic": "ZIP",
+  "head_hex": "504b03041400000808000330635dd6be"
+ },
+ {
+  "apk": "df_camera_biz.apk",
+  "entry": "assets/picking_background/pick-9.png",
+  "size": 141430,
+  "entropy": 7.9769,
+  "magic": "PNG",
+  "head_hex": "89504e470d0a1a0a0000000d49484452"
+ },
+ {
+  "apk": "com.zhiliaoapp.musically.apk",
+  "entry": "assets/s-appsflyer/a-",
+  "size": 7796,
+  "entropy": 7.9764,
+  "magic": "UNKNOWN/binary",
+  "head_hex": "6a6176612f696f2f53657269616c697a"
+ },
+ {
+  "apk": "com.zhiliaoapp.musically.apk",
+  "entry": "assets/s-appsflyer/d-",
+  "size": 7110,
+  "entropy": 7.9736,
+  "magic": "UNKNOWN/binary",
+  "head_hex": "6a6176612f6c616e672f537472696e67"
+ },
+ {
+  "apk": "com.zhiliaoapp.musically.apk",
+  "entry": "assets/s-appsflyer/c-",
+  "size": 6918,
+  "entropy": 7.9725,
+  "magic": "UNKNOWN/binary",
+  "head_hex": "6a6176612f6c616e672f537472696e67"
+ },
+ {
+  "apk": "df_camera_biz.apk",
+  "entry": "assets/picking_background/pick-6.png",
+  "size": 128612,
+  "entropy": 7.9716,
+  "magic": "PNG",
+  "head_hex": "89504e470d0a1a0a0000000d49484452"
+ },
+ {
+  "apk": "df_camera_biz.apk",
+  "entry": "assets/picking_background/pick-7.png",
+  "size": 141557,
+  "entropy": 7.9617,
+  "magic": "PNG",
+  "head_hex": "89504e470d0a1a0a0000000d49484452"
+ },
+ {
+  "apk": "df_camera_biz.apk",
+  "entry": "assets/picking_background/pick-4.png",
+  "size": 161558,
+  "entropy": 7.9595,
+  "magic": "PNG",
+  "head_hex": "89504e470d0a1a0a0000000d49484452"
+ },
+ {
+  "apk": "df_camera_biz.apk",
+  "entry": "assets/picking_background/pick-0.png",
+  "size": 149804,
+  "entropy": 7.9581,
+  "magic": "PNG",
+  "head_hex": "89504e470d0a1a0a0000000d49484452"
+ },
+ {
+  "apk": "df_camera_biz.apk",
+  "entry": "assets/picking_background/pick-5.png",
+  "size": 152737,
+  "entropy": 7.9556,
+  "magic": "PNG",
+  "head_hex": "89504e470d0a1a0a0000000d49484452"
+ },
+ {
+  "apk": "com.zhiliaoapp.musically.apk",
+  "entry": "assets/dexopt/baseline.prof",
+  "size": 123384,
+  "entropy": 7.9552,
+  "magic": "UNKNOWN/binary",
+  "head_hex": "70726f00303130000fdbfc0900e7e101"
+ },
+ {
+  "apk": "df_ccdc_impl_ocr.apk",
+  "entry": "assets/microblink/blinkcard/Model_cc1fab8df49d9a21de6c7b76ccf0dac40b17fcfb7073cc520eca073cbf8e33e9.rtttl",
+  "size": 3733,
+  "entropy": 7.949,
+  "magic": "UNKNOWN/binary",
+  "head_hex": "e500289ef6314be567a3adb2e591321a"
+ },
+ {
+  "apk": "df_camera_biz.apk",
+  "entry": "assets/picking_background/pick-3.png",
+  "size": 162304,
+  "entropy": 7.9467,
+  "magic": "PNG",
+  "head_hex": "89504e470d0a1a0a0000000d49484452"
+ },
+ {
+  "apk": "df_camera_biz.apk",
+  "entry": "assets/picking_background/pick-2.png",
+  "size": 183054,
+  "entropy": 7.9433,
+  "magic": "PNG",
+  "head_hex": "89504e470d0a1a0a0000000d49484452"
+ },
+ {
+  "apk": "df_camera_biz.apk",
+  "entry": "assets/picking_background/pick-1.png",
+  "size": 153468,
+  "entropy": 7.9384,
+  "magic": "PNG",
+  "head_hex": "89504e470d0a1a0a0000000d49484452"
+ },
+ {
+  "apk": "df_camera_biz.apk",
+  "entry": "assets/picking_background/pick-8.png",
+  "size": 170515,
+  "entropy": 7.938,
+  "magic": "PNG",
+  "head_hex": "89504e470d0a1a0a0000000d49484452"
+ },
+ {
+  "apk": "com.zhiliaoapp.musically.apk",
+  "entry": "assets/ph_index",
+  "size": 1756,
+  "entropy": 7.8629,
+  "magic": "ZSTD",
+  "head_hex": "28b52ffd643a29753600aa9694152530"
+ },
+ {
+  "apk": "com.zhiliaoapp.musically.apk",
+  "entry": "assets/images/ic_like_fill_2_new.png",
+  "size": 1736,
+  "entropy": 7.857,
+  "magic": "PNG",
+  "head_hex": "89504e470d0a1a0a0000000d49484452"
+ },
+ {
+  "apk": "com.zhiliaoapp.musically.apk",
+  "entry": "assets/images/ic_like_fill_1_new.png",
+  "size": 1776,
+  "entropy": 7.8497,
+  "magic": "PNG",
+  "head_hex": "89504e470d0a1a0a0000000d49484452"
+ },
+ {
+  "apk": "com.zhiliaoapp.musically.apk",
+  "entry": "assets/images/dislike_new.png",
+  "size": 2188,
+  "entropy": 7.8461,
+  "magic": "PNG",
+  "head_hex": "89504e470d0a1a0a0000000d49484452"
+ },
+ {
+  "apk": "com.zhiliaoapp.musically.apk",
+  "entry": "assets/ending_watermark_sonic_audio.aac",
+  "size": 9679,
+  "entropy": 7.8441,
+  "magic": "UNKNOWN/binary",
+  "head_hex": "fff958601a600000d04006ddfb011410"
+ },
+ {
+  "apk": "com.zhiliaoapp.musically.apk",
+  "entry": "assets/images/heart_broken.png",
+  "size": 2291,
+  "entropy": 7.8392,
+  "magic": "PNG",
+  "head_hex": "89504e470d0a1a0a0000000d49484452"
+ },
+ {
+  "apk": "com.zhiliaoapp.musically.apk",
+  "entry": "assets/images/icon_exp_exp_01_icon_media_repost_active.png",
+  "size": 2520,
+  "entropy": 7.8367,
+  "magic": "PNG",
+  "head_hex": "89504e470d0a1a0a0000000d49484452"
+ },
+ {
+  "apk": "com.zhiliaoapp.musically.apk",
+  "entry": "assets/images/icon_media_repost_active.png",
+  "size": 2520,
+  "entropy": 7.8367,
+  "magic": "PNG",
+  "head_hex": "89504e470d0a1a0a0000000d49484452"
+ },
+ {
+  "apk": "com.zhiliaoapp.musically.apk",
+  "entry": "assets/images/dislike_undo_new.png",
+  "size": 2347,
+  "entropy": 7.8262,
+  "magic": "PNG",
+  "head_hex": "89504e470d0a1a0a0000000d49484452"
+ }
+]
+dex_anchors [
+ {
+  "apk": "com.zhiliaoapp.musically.apk",
+  "entry": "classes.dex",
+  "size": 9578844,
+  "hits": {
+   "bytenn": 5,
+   "lying": 4
+  }
+ },
+ {
+  "apk": "com.zhiliaoapp.musically.apk",
+  "entry": "classes10.dex",
+  "size": 9523960,
+  "hits": {
+   "SmartHAR": 2,
+   "lying": 13,
+   "ci:smarthar": 6
+  }
+ },
+ {
+  "apk": "com.zhiliaoapp.musically.apk",
+  "entry": "classes11.dex",
+  "size": 9641616,
+  "hits": {
+   "lying": 11
+  }
+ },
+ {
+  "apk": "com.zhiliaoapp.musically.apk",
+  "entry": "classes12.dex",
+  "size": 8057512,
+  "hits": {
+   "lying": 6
+  }
+ },
+ {
+  "apk": "com.zhiliaoapp.musically.apk",
+  "entry": "classes13.dex",
+  "size": 9119712,
+  "hits": {
+   "SmartHAR": 2,
+   "lying": 9,
+   "ci:smarthar": 2
+  }
+ },
+ {
+  "apk": "com.zhiliaoapp.musically.apk",
+  "entry": "classes14.dex",
+  "size": 9602096,
+  "hits": {
+   "bytenn": 2,
+   "lying": 10,
+   "IdleDetect": 1
+  }
+ },
+ {
+  "apk": "com.zhiliaoapp.musically.apk",
+  "entry": "classes15.dex",
+  "size": 9801916,
+  "hits": {
+   "bytenn": 3,
+   "lying": 1
+  }
+ },
+ {
+  "apk": "com.zhiliaoapp.musically.apk",
+  "entry": "classes2.dex",
+  "size": 7973628,
+  "hits": {
+   "SmartHAR": 4,
+   "IByteNNSpi": 2,
+   "bytenn": 7,
+   "ByteNN": 4,
+   "lying": 4,
+   "ml/impl/har": 1,
+   "IdleDetect": 4,
+   "ci:smarthar": 4
+  }
+ },
+ {
+  "apk": "com.zhiliaoapp.musically.apk",
+  "entry": "classes3.dex",
+  "size": 8145276,
+  "hits": {
+   "SmartHAR": 2,
+   "lying": 1,
+   "ci:smarthar": 2
+  }
+ },
+ {
+  "apk": "com.zhiliaoapp.musically.apk",
+  "entry": "classes4.dex",
+  "size": 7964548,
+  "hits": {
+   "SmartHAR": 5,
+   "lie_down": 1,
+   "lying": 1,
+   "ml/impl/har": 1,
+   "idle_detect": 1,
+   "IdleDetect": 2,
+   "ci:smart_har": 1,
+   "ci:smarthar": 8,
+   "ci:lie_down": 1
+  }
+ },
+ {
+  "apk": "com.zhiliaoapp.musically.apk",
+  "entry": "classes5.dex",
+  "size": 9506204,
+  "hits": {
+   "SmartHAR": 6,
+   "bytenn": 2,
+   "lying": 3,
+   "ml/impl/har": 1,
+   "idle_detect": 2,
+   "IdleDetect": 2,
+   "ci:smart_har": 1,
+   "ci:smarthar": 9
+  }
+ },
+ {
+  "apk": "com.zhiliaoapp.musically.apk",
+  "entry": "classes6.dex",
+  "size": 7761940,
+  "hits": {
+   "SmartHAR": 4,
+   "bytenn": 19,
+   "ByteNN": 2,
+   "drowsy": 2,
+   "Drowsy": 4,
+   "lying": 5,
+   "idle_detect": 14,
+   "IdleDetect": 10,
+   "ci:drowsy": 6,
+   "ci:smarthar": 7
+  }
+ },
+ {
+  "apk": "com.zhiliaoapp.musically.apk",
+  "entry": "classes7.dex",
+  "size": 7892284,
+  "hits": {
+   "bytenn": 1,
+   "lying": 5,
+   "idle_detect": 1,
+   "IdleDetect": 1
+  }
+ },
+ {
+  "apk": "com.zhiliaoapp.musically.apk",
+  "entry": "classes8.dex",
+  "size": 7768952,
+  "hits": {
+   "lying": 4
+  }
+ },
+ {
+  "apk": "com.zhiliaoapp.musically.apk",
+  "entry": "classes9.dex",
+  "size": 7864568,
+  "hits": {
+   "bytenn": 6
+  }
+ },
+ {
+  "apk": "df_a_dex.apk",
+  "entry": "classes.dex",
+  "size": 8360544,
+  "hits": {
+   "lying": 2
+  }
+ },
+ {
+  "apk": "df_a_dex.apk",
+  "entry": "classes10.dex",
+  "size": 7537688,
+  "hits": {
+   "lying": 1
+  }
+ },
+ {
+  "apk": "df_a_dex.apk",
+  "entry": "classes12.dex",
+  "size": 8519192,
+  "hits": {
+   "lying": 2
+  }
+ },
+ {
+  "apk": "df_a_dex.apk",
+  "entry": "classes13.dex",
+  "size": 9405372,
+  "hits": {
+   "lying": 2
+  }
+ },
+ {
+  "apk": "df_a_dex.apk",
+  "entry": "classes14.dex",
+  "size": 8817944,
+  "hits": {
+   "lying": 1,
+   "idle_detect": 1
+  }
+ },
+ {
+  "apk": "df_a_dex.apk",
+  "entry": "classes15.dex",
+  "size": 8783916,
+  "hits": {
+   "lying": 13
+  }
+ },
+ {
+  "apk": "df_a_dex.apk",
+  "entry": "classes16.dex",
+  "size": 9158108,
+  "hits": {
+   "lying": 11
+  }
+ },
+ {
+  "apk": "df_a_dex.apk",
+  "entry": "classes17.dex",
+  "size": 8370296,
+  "hits": {
+   "lying": 4
+  }
+ },
+ {
+  "apk": "df_a_dex.apk",
+  "entry": "classes18.dex",
+  "size": 9826292,
+  "hits": {
+   "lying": 22
+  }
+ },
+ {
+  "apk": "df_a_dex.apk",
+  "entry": "classes19.dex",
+  "size": 8516044,
+  "hits": {
+   "lying": 1
+  }
+ },
+ {
+  "apk": "df_a_dex.apk",
+  "entry": "classes20.dex",
+  "size": 8723620,
+  "hits": {
+   "lying": 2
+  }
+ },
+ {
+  "apk": "df_a_dex.apk",
+  "entry": "classes21.dex",
+  "size": 8675968,
+  "hits": {
+   "SmartHAR": 2,
+   "bytenn": 2,
+   "lying": 2,
+   "IdleDetect": 1,
+   "ci:smarthar": 3
+  }
+ },
+ {
+  "apk": "df_a_dex.apk",
+  "entry": "classes24.dex",
+  "size": 8638284,
+  "hits": {
+   "lying": 3
+  }
+ },
+ {
+  "apk": "df_a_dex.apk",
+  "entry": "classes25.dex",
+  "size": 7366896,
+  "hits": {
+   "lying": 3
+  }
+ },
+ {
+  "apk": "df_a_dex.apk",
+  "entry": "classes26.dex",
+  "size": 8489292,
+  "hits": {
+   "bytenn": 3,
+   "lying": 17
+  }
+ },
+ {
+  "apk": "df_a_dex.apk",
+  "entry": "classes27.dex",
+  "size": 7735832,
+  "hits": {
+   "bytenn": 4
+  }
+ },
+ {
+  "apk": "df_a_dex.apk",
+  "entry": "classes28.dex",
+  "size": 14683940,
+  "hits": {
+   "bytenn": 3,
+   "lying": 1
+  }
+ },
+ {
+  "apk": "df_a_dex.apk",
+  "entry": "classes29.dex",
+  "size": 7871772,
+  "hits": {
+   "bytenn": 6,
+   "lying": 1,
+   "IdleDetect": 2
+  }
+ },
+ {
+  "apk": "df_a_dex.apk",
+  "entry": "classes3.dex",
+  "size": 9035392,
+  "hits": {
+   "SmartHAR": 1,
+   "bytenn": 1,
+   "lying": 1,
+   "ci:smarthar": 2
+  }
+ },
+ {
+  "apk": "df_a_dex.apk",
+  "entry": "classes4.dex",
+  "size": 8796840,
+  "hits": {
+   "SmartHAR": 3,
+   "IByteNNSpi": 1,
+   "bytenn": 6,
+   "ByteNN": 1,
+   "lying": 3,
+   "ci:smarthar": 4
+  }
+ },
+ {
+  "apk": "df_a_dex.apk",
+  "entry": "classes5.dex",
+  "size": 7698640,
+  "hits": {
+   "lying": 1
+  }
+ },
+ {
+  "apk": "df_a_dex.apk",
+  "entry": "classes6.dex",
+  "size": 9468312,
+  "hits": {
+   "lying": 3
+  }
+ },
+ {
+  "apk": "df_a_dex.apk",
+  "entry": "classes8.dex",
+  "size": 9968384,
+  "hits": {
+   "lying": 19,
+   "IdleDetect": 1
+  }
+ }
+]

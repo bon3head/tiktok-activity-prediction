@@ -1,0 +1,1 @@
+{"error":"Analysis failed","code":"cancelled","category":"cancelled","message":"Artifact operation was cancelled. Start it again when ready.","retryable":true,"remediation":{"action":"Artifact operation was cancelled. Start it again when ready."},"details":{"operation":"inspect_artifact","reason":"cancelled","detail":"ZIP operation cancelled"}}

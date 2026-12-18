@@ -1,0 +1,884 @@
+=== ML/ByteNN/Tars/LiteRT Classes (314) ===
+Lcom/google/ai/edge/litert/Accelerator;
+Lcom/google/ai/edge/litert/BuiltinNpuAcceleratorProvider;
+Lcom/google/ai/edge/litert/CompiledModel;
+Lcom/google/ai/edge/litert/Environment;
+Lcom/google/ai/edge/litert/JniHandle;
+Lcom/google/ai/edge/litert/LiteRtException;
+Lcom/google/ai/edge/litert/ModelProvider;
+Lcom/google/ai/edge/litert/ModelSelector;
+Lcom/google/ai/edge/litert/NpuAcceleratorProvider;
+Lcom/google/ai/edge/litert/NpuCompatibilityChecker;
+Lcom/google/ai/edge/litert/Status;
+Lcom/google/ai/edge/litert/TensorBuffer;
+Lcom/google/ai/edge/litert/TensorBufferRequirements;
+Lcom/google/ai/edge/litert/TensorBufferType;
+Lcom/google/ai/edge/litert/TensorType;
+Lcom/google/ai/edge/litert/deployment/AiPackModelProvider;
+Lcom/ss/android/ugc/aweme/ml/ab/ClientAIBatchFeatureConfigMap;
+Lcom/ss/android/ugc/aweme/ml/ab/ClientAiBatchFeatureConfig;
+Lcom/ss/android/ugc/aweme/ml/ab/CommerceSmartUIModelV2;
+Lcom/ss/android/ugc/aweme/ml/ab/DurationConfig;
+Lcom/ss/android/ugc/aweme/ml/ab/ExitReasonScoreCacheConfig;
+Lcom/ss/android/ugc/aweme/ml/ab/ExpandSmartCommentConfig;
+Lcom/ss/android/ugc/aweme/ml/ab/FeedLoadMorePlan;
+Lcom/ss/android/ugc/aweme/ml/ab/GameKeytimeRecognitionExperiment;
+Lcom/ss/android/ugc/aweme/ml/ab/OnePlaytimePredictConfig;
+Lcom/ss/android/ugc/aweme/ml/ab/OnePlaytimePredictRealConfig;
+Lcom/ss/android/ugc/aweme/ml/ab/OneSmartDataTrackConfig;
+Lcom/ss/android/ugc/aweme/ml/ab/PitayaFirstFlashFeedFeatureConfig;
+Lcom/ss/android/ugc/aweme/ml/ab/PythiaConfig;
+Lcom/ss/android/ugc/aweme/ml/ab/SmartCDNRankMLModel;
+Lcom/ss/android/ugc/aweme/ml/ab/SmartCDNStrategyConfig;
+Lcom/ss/android/ugc/aweme/ml/ab/SmartDataTrackConfig;
+Lcom/ss/android/ugc/aweme/ml/ab/SmartFeedLoadMoreStrategyConfig;
+Lcom/ss/android/ugc/aweme/ml/ab/SmartGameAnchorAIStrategyExperiment;
+Lcom/ss/android/ugc/aweme/ml/ab/SmartGameMLBBHeroRecognitionExperiment;
+Lcom/ss/android/ugc/aweme/ml/ab/SmartGameRestRecognitionExperiment;
+Lcom/ss/android/ugc/aweme/ml/ab/SmartHARExperiment;
+Lcom/ss/android/ugc/aweme/ml/ab/SmartIdleDetectionConfig;
+Lcom/ss/android/ugc/aweme/ml/ab/SmartLivePreviewStreamConfig;
+Lcom/ss/android/ugc/aweme/ml/ab/SmartLivePreviewStreamExperiment;
+Lcom/ss/android/ugc/aweme/ml/ab/SmartPlaytimePredictConfig;
+Lcom/ss/android/ugc/aweme/ml/ab/SmartPlaytimePredictExperiment;
+Lcom/ss/android/ugc/aweme/ml/ab/SmartPrerenderConfig;
+Lcom/ss/android/ugc/aweme/ml/ab/SmartPrerenderExperiment;
+Lcom/ss/android/ugc/aweme/ml/ab/SmartPreviewGameMomentAIStrategyExperiment;
+Lcom/ss/android/ugc/aweme/ml/ab/SmartSexualRecognitionExperiment;
+Lcom/ss/android/ugc/aweme/ml/ab/SmartSocialRecUserPopupConfig;
+Lcom/ss/android/ugc/aweme/ml/ab/TriggerEventInfo;
+Lcom/ss/android/ugc/aweme/ml/ab/WeakNetworkFeatureSampleConfig;
+Lcom/ss/android/ugc/aweme/ml/ab/WeakNetworkForceUpdateFeatureConfig;
+Lcom/ss/android/ugc/aweme/ml/ab/WeakNetworkPortraitConfig;
+Lcom/ss/android/ugc/aweme/ml/api/AwemeFeatureConfigBridge;
+Lcom/ss/android/ugc/aweme/ml/api/AwemeFeatureConfigBridgeDefault;
+Lcom/ss/android/ugc/aweme/ml/api/BertTokenizerService;
+Lcom/ss/android/ugc/aweme/ml/api/BoxRefinementTarsService;
+Lcom/ss/android/ugc/aweme/ml/api/ClientAIConfigCenter;
+Lcom/ss/android/ugc/aweme/ml/api/ClientAIConfigCenterDefault;
+Lcom/ss/android/ugc/aweme/ml/api/ClientAITranslationOwnerReleaseResult;
+Lcom/ss/android/ugc/aweme/ml/api/ClientAITranslationRequest;
+Lcom/ss/android/ugc/aweme/ml/api/ClientAITranslationResult;
+Lcom/ss/android/ugc/aweme/ml/api/CreationFeatureBridge;
+Lcom/ss/android/ugc/aweme/ml/api/CreationFeatureBridgeDefault;
+Lcom/ss/android/ugc/aweme/ml/api/DynamicTarsProcessorSpi;
+Lcom/ss/android/ugc/aweme/ml/api/FloatArrayInputSpi;
+Lcom/ss/android/ugc/aweme/ml/api/GeminiNanoOutputPostProcessorSpi;
+Lcom/ss/android/ugc/aweme/ml/api/IAwemeFeatureConfigBridge;
+Lcom/ss/android/ugc/aweme/ml/api/IClientAIStrategyCenterService;
+Lcom/ss/android/ugc/aweme/ml/api/IClientAITranslationService;
+Lcom/ss/android/ugc/aweme/ml/api/ICreationFeatureBridge;
+Lcom/ss/android/ugc/aweme/ml/api/IMLCommonService;
+Lcom/ss/android/ugc/aweme/ml/api/IMLDataCenterService;
+Lcom/ss/android/ugc/aweme/ml/api/IPitayaFeatureCenterService;
+Lcom/ss/android/ugc/aweme/ml/api/ISmartDataTrackerService;
+Lcom/ss/android/ugc/aweme/ml/api/ISmartFeedAdUIService;
+Lcom/ss/android/ugc/aweme/ml/api/ISmartFeedLoadMoreService;
+Lcom/ss/android/ugc/aweme/ml/api/ISmartFeedPreloadResultListener;
+Lcom/ss/android/ugc/aweme/ml/api/ISmartFeedPreloadService;
+Lcom/ss/android/ugc/aweme/ml/api/ISmartHARService;
+Lcom/ss/android/ugc/aweme/ml/api/ISmartIdleDetectionService;
+Lcom/ss/android/ugc/aweme/ml/api/ISmartPreloadCommentV2Service;
+Lcom/ss/android/ugc/aweme/ml/api/ISmartPreloadCommentV3Service;
+Lcom/ss/android/ugc/aweme/ml/api/ISmartPreloadProfileV2Service;
+Lcom/ss/android/ugc/aweme/ml/api/IWeakNetworkPortraitService;
+Lcom/ss/android/ugc/aweme/ml/api/MLCommonService;
+Lcom/ss/android/ugc/aweme/ml/api/MLCommonServiceDefault;
+Lcom/ss/android/ugc/aweme/ml/api/MLDataCenterService;
+Lcom/ss/android/ugc/aweme/ml/api/MLDataCenterServiceDefault;
+Lcom/ss/android/ugc/aweme/ml/api/PitayaFeatureCenterService;
+Lcom/ss/android/ugc/aweme/ml/api/PitayaFeatureCenterServiceDefault;
+Lcom/ss/android/ugc/aweme/ml/api/SearchDescClientAITranslationConfig;
+Lcom/ss/android/ugc/aweme/ml/api/SearchDescClientAITranslationContext;
+Lcom/ss/android/ugc/aweme/ml/api/SearchDescClientAITranslationDecision;
+Lcom/ss/android/ugc/aweme/ml/api/SearchDescClientAITranslationResult;
+Lcom/ss/android/ugc/aweme/ml/api/SearchDescClientAITranslationSession;
+Lcom/ss/android/ugc/aweme/ml/api/SearchDescClientAITranslationSpi;
+Lcom/ss/android/ugc/aweme/ml/api/SmartCDNRankService;
+Lcom/ss/android/ugc/aweme/ml/api/SmartCDNRankServiceDefault;
+Lcom/ss/android/ugc/aweme/ml/api/SmartCommentConfig;
+Lcom/ss/android/ugc/aweme/ml/api/SmartDataCollectorService;
+Lcom/ss/android/ugc/aweme/ml/api/SmartDataCollectorServiceDefault;
+Lcom/ss/android/ugc/aweme/ml/api/SmartDataTrackerService;
+Lcom/ss/android/ugc/aweme/ml/api/SmartDataTrackerServiceDefault;
+Lcom/ss/android/ugc/aweme/ml/api/SmartFeedAdUIService;
+Lcom/ss/android/ugc/aweme/ml/api/SmartFeedAdUIServiceDefault;
+Lcom/ss/android/ugc/aweme/ml/api/SmartFeedLoadMoreService;
+Lcom/ss/android/ugc/aweme/ml/api/SmartFeedLoadMoreServiceDefault;
+Lcom/ss/android/ugc/aweme/ml/api/SmartFeedPreloadService;
+Lcom/ss/android/ugc/aweme/ml/api/SmartFeedPreloadServiceDefault;
+Lcom/ss/android/ugc/aweme/ml/api/SmartHARService;
+Lcom/ss/android/ugc/aweme/ml/api/SmartIdleDetectionService;
+Lcom/ss/android/ugc/aweme/ml/api/SmartIdleDetectionServiceDefault;
+Lcom/ss/android/ugc/aweme/ml/api/SmartOHRService;
+Lcom/ss/android/ugc/aweme/ml/api/SmartOHRServiceDefault;
+Lcom/ss/android/ugc/aweme/ml/api/SmartPreloadCommentV2Service;
+Lcom/ss/android/ugc/aweme/ml/api/SmartPreloadCommentV2ServiceDefault;
+Lcom/ss/android/ugc/aweme/ml/api/SmartPreloadProfileV2Service;
+Lcom/ss/android/ugc/aweme/ml/api/SmartPreloadProfileV2ServiceDefault;
+Lcom/ss/android/ugc/aweme/ml/api/TarsInferenceQueueConfig;
+Lcom/ss/android/ugc/aweme/ml/api/TarsInferenceQueueSpi;
+Lcom/ss/android/ugc/aweme/ml/api/TarsInferenceQueueState;
+Lcom/ss/android/ugc/aweme/ml/api/TranslationOutputPostProcessorSpi;
+Lcom/ss/android/ugc/aweme/ml/api/WeakNetworkBucketValue;
+Lcom/ss/android/ugc/aweme/ml/api/WeakNetworkPortraitService;
+Lcom/ss/android/ugc/aweme/ml/api/WeakNetworkPortraitServiceDefault;
+Lcom/ss/android/ugc/aweme/ml/api/WeakNetworkTimedValue;
+Lcom/ss/android/ugc/aweme/ml/common/ClientAIFeatureHelper;
+Lcom/ss/android/ugc/aweme/ml/common/ClientAiInitServiceImpl;
+Lcom/ss/android/ugc/aweme/ml/common/HistorySaveContent;
+Lcom/ss/android/ugc/aweme/ml/common/HistorySaveListItem;
+Lcom/ss/android/ugc/aweme/ml/common/MLCommonServiceImpl;
+Lcom/ss/android/ugc/aweme/ml/feature/ClientAIConfigCenterImpl;
+Lcom/ss/android/ugc/aweme/ml/feature/FeatureServiceManagerImpl;
+Lcom/ss/android/ugc/aweme/ml/feature/MLDataCenterServiceImpl;
+Lcom/ss/android/ugc/aweme/ml/feature/SmartDataCollectorServiceImpl;
+Lcom/ss/android/ugc/aweme/ml/feature/SmartDataTrackerServiceImpl;
+Lcom/ss/android/ugc/aweme/ml/feature/contentscore/ScoreData;
+Lcom/ss/android/ugc/aweme/ml/feature/events/EventWithPortraitsConfig;
+Lcom/ss/android/ugc/aweme/ml/feature/events/EventWithPortraitsOneItem;
+Lcom/ss/android/ugc/aweme/ml/feature/expriment/AwemeFeatureConfig;
+Lcom/ss/android/ugc/aweme/ml/feature/expriment/CompensationMap;
+Lcom/ss/android/ugc/aweme/ml/feature/expriment/ContentScoreConfig;
+Lcom/ss/android/ugc/aweme/ml/feature/expriment/EventDetail;
+Lcom/ss/android/ugc/aweme/ml/feature/expriment/FeatureCheckConfig;
+Lcom/ss/android/ugc/aweme/ml/feature/expriment/ForceUploadConfig;
+Lcom/ss/android/ugc/aweme/ml/feature/expriment/HomepageHotBacktrackPredictConfig;
+Lcom/ss/android/ugc/aweme/ml/feature/expriment/HomepageHotBacktrackReportConfig;
+Lcom/ss/android/ugc/aweme/ml/feature/expriment/HomepageHotPredictProtectionConfig;
+Lcom/ss/android/ugc/aweme/ml/feature/expriment/OverAllScoreConfig;
+Lcom/ss/android/ugc/aweme/ml/feature/expriment/PathAiTabCleanupConfig;
+Lcom/ss/android/ugc/aweme/ml/feature/expriment/PrefLevelConfig;
+Lcom/ss/android/ugc/aweme/ml/feature/expriment/StrategyEventConfig;
+Lcom/ss/android/ugc/aweme/ml/feature/expriment/TTMFeatureMonitorConfig;
+Lcom/ss/android/ugc/aweme/ml/feature/expriment/TTMFeatureRegisterBatchConfig;
+Lcom/ss/android/ugc/aweme/ml/feature/flash/CustomFreeRideFilter;
+Lcom/ss/android/ugc/aweme/ml/feature/flash/FeatureInsertHandler;
+Lcom/ss/android/ugc/aweme/ml/feature/flash/FilterConfig;
+Lcom/ss/android/ugc/aweme/ml/feature/flash/FirstFeedPbFeatureConfig;
+Lcom/ss/android/ugc/aweme/ml/feature/flash/FirstFlashFeedPbFeatureConfigs;
+Lcom/ss/android/ugc/aweme/ml/feature/flash/FlashApplogConfig;
+Lcom/ss/android/ugc/aweme/ml/feature/flash/FlashApplogConfigs;
+Lcom/ss/android/ugc/aweme/ml/feature/flash/FlashCommonFreeRideApiConfig;
+Lcom/ss/android/ugc/aweme/ml/feature/flash/FlashCommonFreeRideApiConfigs;
+Lcom/ss/android/ugc/aweme/ml/feature/flash/FlashFeatureSetConfig;
+Lcom/ss/android/ugc/aweme/ml/feature/flash/FlashFeatureSetConfigs;
+Lcom/ss/android/ugc/aweme/ml/feature/flash/FlashFeedPBMonitor;
+Lcom/ss/android/ugc/aweme/ml/feature/flash/FlashFeedPbFeatureConfig;
+Lcom/ss/android/ugc/aweme/ml/feature/flash/FlashFeedPbFeatureConfigs;
+Lcom/ss/android/ugc/aweme/ml/feature/flash/FlashFreeRideConfig;
+Lcom/ss/android/ugc/aweme/ml/feature/flash/FlashFreeRideConfigs;
+Lcom/ss/android/ugc/aweme/ml/feature/flash/FlashFreeRideFeatureConfig;
+Lcom/ss/android/ugc/aweme/ml/feature/flash/SequenceFilterConfig;
+Lcom/ss/android/ugc/aweme/ml/feature/meta/FeatureGroupCheck;
+Lcom/ss/android/ugc/aweme/ml/feature/pitaya/PitayaFeatureCenterServiceImpl;
+Lcom/ss/android/ugc/aweme/ml/feature/pitaya/group/AWEFeaturePTYGroup;
+Lcom/ss/android/ugc/aweme/ml/feature/pitaya/producer/IESBasicFeaturePTYProducer;
+Lcom/ss/android/ugc/aweme/ml/feature/pitaya/producer/PortraitFeaturePTYProducer;
+Lcom/ss/android/ugc/aweme/ml/feature/pspfeature/PSPFeatureAction;
+Lcom/ss/android/ugc/aweme/ml/feature/pspfeature/PSPFeatureDataService;
+Lcom/ss/android/ugc/aweme/ml/impl/CaiStrategyCenterServiceImpl;
+Lcom/ss/android/ugc/aweme/ml/impl/SmartCDNRankServiceImpl;
+Lcom/ss/android/ugc/aweme/ml/impl/SmartFeedAdUIServiceImpl;
+Lcom/ss/android/ugc/aweme/ml/impl/SmartFeedLoadMoreServiceImpl;
+Lcom/ss/android/ugc/aweme/ml/impl/SmartFeedPreloadServiceImpl;
+Lcom/ss/android/ugc/aweme/ml/impl/SmartPreloadCommentV2ServiceImpl;
+Lcom/ss/android/ugc/aweme/ml/impl/SmartPreloadProfileV2ServiceImpl;
+Lcom/ss/android/ugc/aweme/ml/impl/SmartServiceBaseImpl;
+Lcom/ss/android/ugc/aweme/ml/impl/har/SmartHARServiceImpl;
+Lcom/ss/android/ugc/aweme/ml/impl/idle/IdleDetectionTrackConfig;
+Lcom/ss/android/ugc/aweme/ml/impl/idle/SmartIdleDetectionServiceImpl;
+Lcom/ss/android/ugc/aweme/ml/impl/kairos/KairosExperimentConfig;
+Lcom/ss/android/ugc/aweme/ml/impl/kairos/KairosNextOpenPredictConfig;
+Lcom/ss/android/ugc/aweme/ml/impl/ohr/SmartOHRServiceImpl;
+Lcom/ss/android/ugc/aweme/ml/impl/v3/SmartPreloadCommentV3Service;
+Lcom/ss/android/ugc/aweme/ml/impl/weaknetwork/WeakNetworkConfigurationIdentityDto;
+Lcom/ss/android/ugc/aweme/ml/impl/weaknetwork/WeakNetworkPitayaAdapter;
+Lcom/ss/android/ugc/aweme/ml/impl/weaknetwork/WeakNetworkPortraitEnvelopeDto;
+Lcom/ss/android/ugc/aweme/ml/impl/weaknetwork/WeakNetworkPortraitRuntime;
+Lcom/ss/android/ugc/aweme/ml/impl/weaknetwork/WeakNetworkPortraitServiceImpl;
+Lcom/ss/android/ugc/aweme/ml/impl/weaknetwork/WeakNetworkStoredAttemptDto;
+Lcom/ss/android/ugc/aweme/ml/impl/weaknetwork/WeakNetworkStoredSampleDto;
+Lcom/ss/android/ugc/aweme/ml/infra/CollectingTimingConfig;
+Lcom/ss/android/ugc/aweme/ml/infra/FeatureAdPlayTypeConfig;
+Lcom/ss/android/ugc/aweme/ml/infra/FeatureByteBenchTypeConfig;
+Lcom/ss/android/ugc/aweme/ml/infra/FeatureClientAiTypeConfig;
+Lcom/ss/android/ugc/aweme/ml/infra/FeatureFeedTypeConfig;
+Lcom/ss/android/ugc/aweme/ml/infra/FeatureLiveGameConfig;
+Lcom/ss/android/ugc/aweme/ml/infra/FeatureNegFeedBackConfig;
+Lcom/ss/android/ugc/aweme/ml/infra/FeaturePerformaceTypeConfig;
+Lcom/ss/android/ugc/aweme/ml/infra/FeaturePhoneTypeConfig;
+Lcom/ss/android/ugc/aweme/ml/infra/FeaturePitayaConfig;
+Lcom/ss/android/ugc/aweme/ml/infra/FeaturePlayTypeConfig;
+Lcom/ss/android/ugc/aweme/ml/infra/FeatureRecommendScoreTypeConfig;
+Lcom/ss/android/ugc/aweme/ml/infra/FeatureSceneTypeConfig;
+Lcom/ss/android/ugc/aweme/ml/infra/FeatureSequenceTypeConfig;
+Lcom/ss/android/ugc/aweme/ml/infra/FeatureSessionTypeConfig;
+Lcom/ss/android/ugc/aweme/ml/infra/FeatureTypeConfig;
+Lcom/ss/android/ugc/aweme/ml/infra/FeatureUserTypeConfig;
+Lcom/ss/android/ugc/aweme/ml/infra/FeatureVodConfig;
+Lcom/ss/android/ugc/aweme/ml/infra/ISmartClassifyService;
+Lcom/ss/android/ugc/aweme/ml/infra/ISmartCommonPreloadService;
+Lcom/ss/android/ugc/aweme/ml/infra/ISmartMLSceneService;
+Lcom/ss/android/ugc/aweme/ml/infra/ISmartPlaytimePredictService;
+Lcom/ss/android/ugc/aweme/ml/infra/InferenceConfig;
+Lcom/ss/android/ugc/aweme/ml/infra/InputFeaturesConfig;
+Lcom/ss/android/ugc/aweme/ml/infra/MLSdkConfig;
+Lcom/ss/android/ugc/aweme/ml/infra/PitayaMLConfig;
+Lcom/ss/android/ugc/aweme/ml/infra/SmartClassifySceneConfig;
+Lcom/ss/android/ugc/aweme/ml/infra/SmartClassifyService;
+Lcom/ss/android/ugc/aweme/ml/infra/SmartClassifyServiceDefault;
+Lcom/ss/android/ugc/aweme/ml/infra/SmartClassifyServiceImpl;
+Lcom/ss/android/ugc/aweme/ml/infra/SmartCommonPreloadService;
+Lcom/ss/android/ugc/aweme/ml/infra/SmartCommonPreloadServiceDefault;
+Lcom/ss/android/ugc/aweme/ml/infra/SmartCommonPreloadServiceImpl;
+Lcom/ss/android/ugc/aweme/ml/infra/SmartMLSceneService;
+Lcom/ss/android/ugc/aweme/ml/infra/SmartMLSceneServiceDefault;
+Lcom/ss/android/ugc/aweme/ml/infra/SmartMLSceneServiceImpl;
+Lcom/ss/android/ugc/aweme/ml/infra/SmartOffloadingConfig;
+Lcom/ss/android/ugc/aweme/ml/infra/SmartPlaytimePredictService;
+Lcom/ss/android/ugc/aweme/ml/infra/SmartPlaytimePredictServiceDefault;
+Lcom/ss/android/ugc/aweme/ml/infra/SmartPlaytimePredictServiceImpl;
+Lcom/ss/android/ugc/aweme/ml/infra/SmartRegressionSceneConfig;
+Lcom/ss/android/ugc/aweme/ml/infra/SmartSceneConfig;
+Lcom/ss/android/ugc/aweme/ml/infra/SmartSceneMonitorConfig;
+Lcom/ss/android/ugc/aweme/ml/infra/SmartSdkConfig;
+Lcom/ss/android/ugc/aweme/ml/infra/SolariaPortraitTypeConfig;
+Lcom/ss/android/ugc/aweme/ml/infra/TTMFeatureConfig;
+Lcom/ss/android/ugc/aweme/ml/infra/TruthConfig;
+Lcom/ss/android/ugc/aweme/ml/infra/pitayaml/SmartPitayaMLEngineRunner;
+Lcom/ss/android/ugc/aweme/ml/infra/synergy/CallBackRequestParams;
+Lcom/ss/android/ugc/aweme/ml/infra/synergy/ClientAISynergyApi;
+Lcom/ss/android/ugc/aweme/ml/infra/synergy/CloudInferenceCallBackData;
+Lcom/ss/android/ugc/aweme/ml/infra/synergy/CloudInferenceStateData;
+Lcom/ss/android/ugc/aweme/ml/infra/synergy/ReportAndCallbackResponse;
+Lcom/ss/android/ugc/aweme/ml/infra/synergy/ReportRequestParams;
+Lcom/ss/android/ugc/aweme/ml/model/PreloadCommentMLModel;
+Lcom/ss/android/ugc/aweme/ml/model/PreloadStrategyV2Config;
+Lcom/ss/android/ugc/aweme/ml/request/CAIRequestManager;
+Lcom/ss/android/ugc/aweme/ml/request/meta/ApplogConfig;
+Lcom/ss/android/ugc/aweme/ml/request/meta/FeatureSetInfo;
+Lcom/ss/android/ugc/aweme/ml/request/meta/FeatureSetRawInfo;
+Lcom/ss/android/ugc/aweme/ml/request/meta/FilterConfig;
+Lcom/ss/android/ugc/aweme/ml/request/meta/FlashCommonConfig;
+Lcom/ss/android/ugc/aweme/ml/request/meta/FlashFeatureSetConfig;
+Lcom/ss/android/ugc/aweme/ml/request/meta/UrlConfig;
+Lcom/ss/android/ugc/aweme/ml/resource/PitayaResourceSpi;
+Lcom/ss/android/ugc/aweme/ml/strategycenter/services/PSPAccountServiceImpl;
+Lcom/ss/android/ugc/aweme/ml/strategycenter/stream/CaiSlardarEventBlackList;
+Lcom/ss/android/ugc/aweme/ml/tars/core/TarsSharedInterfaceImpl;
+Lcom/ss/android/ugc/aweme/ml/tars/download/TarsResourceDownloadNewImpl;
+Lcom/ss/android/ugc/aweme/ml/tars/execution/GeminiNanoExecution;
+Lcom/ss/android/ugc/aweme/ml/tars/impl/TarsPipeExecutionCreatorImpl;
+Lcom/ss/android/ugc/aweme/ml/tars/impl/TarsTaskNodeCreatorImpl;
+Lcom/ss/android/ugc/aweme/ml/tars/processor/DynamicTarsProcessorProvider;
+Lcom/ss/android/ugc/aweme/ml/tars/processor/GeminiNanoOutputPostProcessorProvider;
+Lcom/ss/android/ugc/aweme/ml/tars/processor/TarsProcessorImpl;
+Lcom/ss/android/ugc/aweme/ml/tars/processor/TranslationOutputPostProcessorProvider;
+Lcom/ss/android/ugc/aweme/ml/tars/queue/TarsInferenceQueueFactoryImpl;
+Lcom/ss/android/ugc/aweme/ml/tars/refinement/BoxRefinementTarsServiceImpl;
+Lcom/ss/android/ugc/aweme/ml/tars/settings/TarsConfigFetcherImpl;
+Lcom/ss/android/ugc/aweme/ml/tars/settings/TarsConfigTypeAdapterFactory;
+Lcom/ss/android/ugc/aweme/ml/tars/settings/TarsGeckoConfigSpiImpl;
+Lcom/ss/android/ugc/aweme/ml/tars/task/ASRResponse;
+Lcom/ss/android/ugc/aweme/ml/tars/task/Extra;
+Lcom/ss/android/ugc/aweme/ml/tars/task/Result;
+Lcom/ss/android/ugc/aweme/ml/tars/task/Utterance;
+Lcom/ss/android/ugc/aweme/ml/tars/task/Word;
+Lcom/ss/android/ugc/aweme/ml/tars/wrap/TarsWrapperInferenceHelperImpl;
+Lcom/ss/android/ugc/aweme/ml/timeline/TarsTimelineRuntime;
+Lcom/ss/android/ugc/aweme/ml/timeline/TarsTimelineSpi;
+Lcom/ss/android/ugc/aweme/ml/translation/ClientAITranslationServiceImpl;
+Lcom/ss/android/ugc/aweme/ml/translation/SearchDescClientAITranslationServiceImpl;
+Lcom/ss/android/ugc/aweme/ml/utils/BertTokenizerImpl;
+Lcom/ss/android/ugc/aweme/ml/utils/PitayaResourceHelper;
+Lcom/ss/android/ugc/aweme/tars/TarsInstConfig;
+Lcom/ss/android/ugc/aweme/tars/TarsSharedInterface;
+Lcom/ss/android/ugc/aweme/tars/business/ILiveAsrGiftExp;
+Lcom/ss/android/ugc/aweme/tars/business/TarsSceneConfig;
+Lcom/ss/android/ugc/aweme/tars/core/TarsProcessorSpi;
+Lcom/ss/android/ugc/aweme/tars/impl/TarsOutputStruct;
+Lcom/ss/android/ugc/aweme/tars/resource/TarsResourceDownloadSpi;
+Lcom/ss/android/ugc/aweme/tars/settings/ITarsConfigSpi;
+Lcom/ss/android/ugc/aweme/tars/settings/ITarsGeckoConfigSpi;
+Lcom/ss/android/ugc/aweme/tars/settings/TarsConfig;
+Lcom/ss/android/ugc/aweme/tars/spi/ITarsStreamPipelineCreator;
+Lcom/ss/android/ugc/aweme/tars/spi/ITarsTaskNodeCreator;
+Lcom/ss/android/ugc/aweme/tars/wrap/TarsWrapperInference;
+Lcom/ss/bytenn/API;
+Lcom/ss/bytenn/ByteNNConfig;
+Lcom/ss/bytenn/LossInfo;
+Lcom/ss/bytenn/Tensor;
+Lcom/tiktok/android/bytenn/llm/IByteNNSpi;
+Lcom/tiktok/android/bytenn/llm/IGeminiNanoSpi;
+Lcom/tiktok/android/bytenn/llm/jni/ByteNNSpiImpl;
+Lcom/tiktok/android/bytenn/llm/jni/LLMNative;
+
+=== ByteNN Strings (134) ===
+com.zhiliaoapp.musically.apk::classes.dex: "description": "bytenn ab test interface"
+com.zhiliaoapp.musically.apk::classes.dex: "description": "support bytenn recordableQueue device list"
+com.zhiliaoapp.musically.apk::classes.dex: "key": "bytenn_ab_test",
+com.zhiliaoapp.musically.apk::classes.dex: bytenn
+com.zhiliaoapp.musically.apk::classes.dex: bytenn_ab_test
+com.zhiliaoapp.musically.apk::classes14.dex: Lcom/ss/bytenn/API;
+com.zhiliaoapp.musically.apk::classes14.dex: Lcom/tiktok/android/bytenn/llm/IGeminiNanoSpi;
+com.zhiliaoapp.musically.apk::classes15.dex: Lcom/example/bytennandroidaar/R$styleable;
+com.zhiliaoapp.musically.apk::classes15.dex: Lcom/ss/android/ugc/tiktok/bytenn_api/R$styleable;
+com.zhiliaoapp.musically.apk::classes15.dex: Lcom/ss/bytenn/R$styleable;
+com.zhiliaoapp.musically.apk::classes2.dex: bytenn
+com.zhiliaoapp.musically.apk::classes2.dex: com.tiktok.android.bytenn.llm.IByteNNSpi
+com.zhiliaoapp.musically.apk::classes2.dex: com.tiktok.android.bytenn.llm.IByteNNSpi#com/tiktok/android/bytenn/llm/jni/ByteNNSpiImpl
+com.zhiliaoapp.musically.apk::classes2.dex: com.tiktok.android.bytenn.llm.IGeminiNanoSpi
+com.zhiliaoapp.musically.apk::classes2.dex: com.tiktok.android.bytenn.llm.IGeminiNanoSpi#com/ss/android/ugc/aweme/ml/tars/execution/GeminiNanoExecution
+com.zhiliaoapp.musically.apk::classes2.dex: com.tiktok.android.bytenn.llm.jni.ByteNNSpiImpl
+com.zhiliaoapp.musically.apk::classes5.dex: bytenn
+com.zhiliaoapp.musically.apk::classes5.dex: libbytenn.so
+com.zhiliaoapp.musically.apk::classes6.dex:  createEngine bytenn initCode:
+com.zhiliaoapp.musically.apk::classes6.dex: , bytenn_forward_type=
+com.zhiliaoapp.musically.apk::classes6.dex: BYTENN.API
+com.zhiliaoapp.musically.apk::classes6.dex: INVOKESTATIC_com_ss_bytenn_API_com_ss_android_ugc_aweme_lancet_LoadSoLancet_loadLibrary
+com.zhiliaoapp.musically.apk::classes6.dex: Lcom/ss/bytenn/API;
+com.zhiliaoapp.musically.apk::classes6.dex: Lcom/ss/bytenn/ByteNNConfig;
+com.zhiliaoapp.musically.apk::classes6.dex: Lcom/ss/bytenn/LossInfo;
+com.zhiliaoapp.musically.apk::classes6.dex: Lcom/ss/bytenn/Tensor$DataFormat;
+com.zhiliaoapp.musically.apk::classes6.dex: Lcom/ss/bytenn/Tensor$DataType;
+com.zhiliaoapp.musically.apk::classes6.dex: Lcom/ss/bytenn/Tensor;
+com.zhiliaoapp.musically.apk::classes6.dex: [Lcom/ss/bytenn/ByteNNConfig;
+com.zhiliaoapp.musically.apk::classes6.dex: [Lcom/ss/bytenn/LossInfo;
+com.zhiliaoapp.musically.apk::classes6.dex: [Lcom/ss/bytenn/Tensor$DataFormat;
+com.zhiliaoapp.musically.apk::classes6.dex: [Lcom/ss/bytenn/Tensor$DataType;
+com.zhiliaoapp.musically.apk::classes6.dex: [Lcom/ss/bytenn/Tensor;
+com.zhiliaoapp.musically.apk::classes6.dex: byteNN create engine failed with code 
+com.zhiliaoapp.musically.apk::classes6.dex: byteNN get engine input failed with code 
+com.zhiliaoapp.musically.apk::classes6.dex: byteNN inference get output failed with code 
+com.zhiliaoapp.musically.apk::classes6.dex: byteNN init engine failed with code 
+com.zhiliaoapp.musically.apk::classes6.dex: bytenn
+com.zhiliaoapp.musically.apk::classes6.dex: bytenn holder output 
+com.zhiliaoapp.musically.apk::classes6.dex: bytenn inference error, outBuffer.size != resultBuffer.size, result.size:
+com.zhiliaoapp.musically.apk::classes6.dex: bytenn_forward_type
+com.zhiliaoapp.musically.apk::classes6.dex: bytennwrapper
+com.zhiliaoapp.musically.apk::classes7.dex: bytenn
+com.zhiliaoapp.musically.apk::classes9.dex: Lcom/ss/bytenn/Tensor$DataFormat;
+com.zhiliaoapp.musically.apk::classes9.dex: Lcom/ss/bytenn/Tensor$DataType;
+com.zhiliaoapp.musically.apk::classes9.dex: Lcom/ss/bytenn/Tensor;
+com.zhiliaoapp.musically.apk::classes9.dex: [Lcom/ss/bytenn/Tensor$DataFormat;
+com.zhiliaoapp.musically.apk::classes9.dex: [Lcom/ss/bytenn/Tensor$DataType;
+com.zhiliaoapp.musically.apk::classes9.dex: [Lcom/ss/bytenn/Tensor;
+df_a_dex.apk::classes21.dex: BYTENN
+df_a_dex.apk::classes21.dex: BYTENNLLM
+df_a_dex.apk::classes21.dex: bytenn
+df_a_dex.apk::classes21.dex: bytennllm
+df_a_dex.apk::classes26.dex: BYTENN
+df_a_dex.apk::classes26.dex: Lcom/ss/bytenn/LossInfo;
+df_a_dex.apk::classes26.dex: [Lcom/ss/bytenn/LossInfo;
+df_a_dex.apk::classes26.dex: bytenn
+df_a_dex.apk::classes27.dex: Lcom/example/bytennandroidaar/R$drawable;
+df_a_dex.apk::classes27.dex: Lcom/ss/android/ugc/tiktok/bytenn_api/R$drawable;
+df_a_dex.apk::classes27.dex: Lcom/ss/bytenn/R$drawable;
+df_a_dex.apk::classes27.dex: bytenn
+df_a_dex.apk::classes28.dex: bytenn disabled, please config bytenn. model type: 
+df_a_dex.apk::classes28.dex: bytenn_output
+df_a_dex.apk::classes29.dex: Lcom/example/bytennandroidaar/R$id;
+df_a_dex.apk::classes29.dex: Lcom/example/bytennandroidaar/R$string;
+df_a_dex.apk::classes29.dex: Lcom/ss/android/ugc/tiktok/bytenn_api/R$id;
+df_a_dex.apk::classes29.dex: Lcom/ss/android/ugc/tiktok/bytenn_api/R$string;
+df_a_dex.apk::classes29.dex: Lcom/ss/bytenn/R$id;
+df_a_dex.apk::classes29.dex: Lcom/ss/bytenn/R$string;
+df_a_dex.apk::classes3.dex: bytenn
+df_a_dex.apk::classes4.dex: .bytenn
+df_a_dex.apk::classes4.dex: .bytennllm
+df_a_dex.apk::classes4.dex: Lcom/tiktok/android/bytenn/llm/IByteNNSpi;
+df_a_dex.apk::classes4.dex: bytenn
+df_a_dex.apk::classes4.dex: libbytenn.so
+df_a_dex.apk::classes4.dex: scene_bytenn
+df_gemini_nano.config.arm64_v8a.apk::classes.dex: Lcom/tiktok/android/bytenn/llm/IGeminiNanoSpi;
+df_ship.config.arm64_v8a.apk::classes.dex: BYTENN
+df_ship.config.arm64_v8a.apk::classes.dex: BYTENNLLM
+df_ship.config.arm64_v8a.apk::classes.dex: BYTENN_LLM
+df_ship.config.arm64_v8a.apk::classes.dex: ByteNN-LLM
+df_ship.config.arm64_v8a.apk::classes.dex: ByteNNNativeTask.kt
+df_ship.config.arm64_v8a.apk::classes.dex: ByteNNNativeTask@77bc.async$1
+df_ship.config.arm64_v8a.apk::classes.dex: ByteNNNativeTask@77bc.asyncBatch$1
+df_ship.config.arm64_v8a.apk::classes.dex: ByteNNNativeTask@77bc.asyncSingle$1
+df_ship.config.arm64_v8a.apk::classes.dex: ByteNNNativeTask@77bc.checkNodeResourceReady$1
+df_ship.config.arm64_v8a.apk::classes.dex: ByteNNNativeTask@77bc.downloadResource$1
+df_ship.config.arm64_v8a.apk::classes.dex: ByteNNNativeTask@77bc.getEngine$1
+df_ship.config.arm64_v8a.apk::classes.dex: ByteNNNativeTask@77bc.getModelPath$1
+df_ship.config.arm64_v8a.apk::classes.dex: ByteNNNativeTask@77bc.getModelPath$3
+df_ship.config.arm64_v8a.apk::classes.dex: ByteNNNativeTask@77bc.getModelPath$4
+df_ship.config.arm64_v8a.apk::classes.dex: ByteNNNativeTask@77bc.observableEnvReady$1
+df_ship.config.arm64_v8a.apk::classes.dex: ByteNNNativeTask@77bc.preloadIntoMemory$1
+df_ship.config.arm64_v8a.apk::classes.dex: Invalid local ByteNN model resource 
+df_ship.config.arm64_v8a.apk::classes.dex: LanguageModelTask@fc90.generateWithByteNN$1
+df_ship.config.arm64_v8a.apk::classes.dex: Lcom/example/bytennllmandroidaar/R$drawable;
+df_ship.config.arm64_v8a.apk::classes.dex: Lcom/example/bytennllmandroidaar/R$id;
+df_ship.config.arm64_v8a.apk::classes.dex: Lcom/example/bytennllmandroidaar/R$string;
+df_ship.config.arm64_v8a.apk::classes.dex: Lcom/tiktok/android/bytenn/llm/IByteNNSpi;
+df_ship.config.arm64_v8a.apk::classes.dex: Lcom/tiktok/android/bytenn/llm/IGeminiNanoSpi;
+df_ship.config.arm64_v8a.apk::classes.dex: Lcom/tiktok/android/bytenn/llm/jni/ByteNNSpiImpl;
+df_ship.config.arm64_v8a.apk::classes.dex: Lcom/tiktok/android/bytenn/llm/jni/LLMNative;
+df_ship.config.arm64_v8a.apk::classes.dex: Lcom/tiktok/clientai/android/bytenn/bridge/ByteNNNativeBridge;
+df_ship.config.arm64_v8a.apk::classes.dex: Lcom/tiktok/clientai/android/bytenn/bridge/ByteNNRet;
+df_ship.config.arm64_v8a.apk::classes.dex: Lcom/tiktok/clientai/android/bytenn/bridge/TarsOcrPostProcesserNative;
+df_ship.config.arm64_v8a.apk::classes.dex: Lcom/tiktok/clientai/android/bytenn/bridge/TarsPostProcesserNative;
+df_ship.config.arm64_v8a.apk::classes.dex: LiteRT output is missing bytenn_output
+df_ship.config.arm64_v8a.apk::classes.dex: Local ByteNN model file does not exist: 
+df_ship.config.arm64_v8a.apk::classes.dex: SharpPotential: byteNNForwardType is neither 0 nor 1
+df_ship.config.arm64_v8a.apk::classes.dex: bytenn
+df_ship.config.arm64_v8a.apk::classes.dex: bytenn_forward: error message=
+df_ship.config.arm64_v8a.apk::classes.dex: bytenn_generate: finish resultPresent=
+df_ship.config.arm64_v8a.apk::classes.dex: bytenn_generate: preload success=
+df_ship.config.arm64_v8a.apk::classes.dex: bytenn_generate: start resource=
+df_ship.config.arm64_v8a.apk::classes.dex: bytenn_model: error message=
+df_ship.config.arm64_v8a.apk::classes.dex: bytenn_model_path
+df_ship.config.arm64_v8a.apk::classes.dex: bytenn_output
+df_ship.config.arm64_v8a.apk::classes.dex: bytenn_resource: model=
+df_ship.config.arm64_v8a.apk::classes.dex: bytennllm
+df_ship.config.arm64_v8a.apk::classes.dex: bytennllm-jni
+df_ship.config.arm64_v8a.apk::classes.dex: com.ss.android.ugc.aweme.ml.tars.task.ByteNNNativeTask
+df_ship.config.arm64_v8a.apk::classes.dex: com.ss.android.ugc.aweme.ml.tars.task.ByteNNNativeTask$checkNodeResourceReady$1
+df_ship.config.arm64_v8a.apk::classes.dex: com.ss.android.ugc.aweme.ml.tars.task.ByteNNNativeTask$getModelPath$3
+df_ship.config.arm64_v8a.apk::classes.dex: com.ss.android.ugc.aweme.ml.tars.task.ByteNNNativeTask$getModelPath$4
+df_ship.config.arm64_v8a.apk::classes.dex: forward: bytenn_null_result modelError=
+df_ship.config.arm64_v8a.apk::classes.dex: generateWithByteNN
+df_ship.config.arm64_v8a.apk::classes.dex: processBytennOutput - batch: 
+df_ship.config.arm64_v8a.apk::classes.dex: runByteNN
+df_ship.config.arm64_v8a.apk::classes.dex: runByteNNWithPtr
+df_ship.config.arm64_v8a.apk::classes2.dex: NoiseDetect: byteNNForwardType is not 0 or 1
+df_ship.config.arm64_v8a.apk::classes2.dex: NoiseLive: byteNNForwardType is not 0 or 1
+df_ship.config.arm64_v8a.apk::classes2.dex: VqscoreLive: byteNNForwardType is not 0 or 1
+df_ship.config.arm64_v8a.apk::classes2.dex: byteNNForwardType
+df_ship.config.arm64_v8a.apk::classes2.dex: bytenn
+
+=== Model Extension Strings (191) ===
+com.zhiliaoapp.musically.apk::classes.dex: androidx.work.impl.model
+com.zhiliaoapp.musically.apk::classes.dex: com.appsflyer.internal.model
+com.zhiliaoapp.musically.apk::classes.dex: model/ttfaceattrmodel/tt_face_attribute_age_v2.0.model
+com.zhiliaoapp.musically.apk::classes.dex: model/ttfacemodel/tt_face_v11.1.model
+com.zhiliaoapp.musically.apk::classes.dex: result.model
+com.zhiliaoapp.musically.apk::classes10.dex: com.bytedance.android.live.base.model
+com.zhiliaoapp.musically.apk::classes10.dex: com.bytedance.android.livesdk.performancetune.pipeline.biz.taskschedule.PT
+com.zhiliaoapp.musically.apk::classes10.dex: com.ss.android.ugc.aweme.search.pages.result.autoplay.core.model
+com.zhiliaoapp.musically.apk::classes12.dex: com.bytedance.article.wschannel.model
+com.zhiliaoapp.musically.apk::classes13.dex: com.ss.android.ugc.aweme.aigc.adaptation.creation.model
+com.zhiliaoapp.musically.apk::classes13.dex: com.ss.android.ugc.aweme.feed.model
+com.zhiliaoapp.musically.apk::classes13.dex: com.ss.android.ugc.aweme.pipo.quality.Param
+com.zhiliaoapp.musically.apk::classes14.dex: com.bytedance.android.livesdk.comp.impl.pcs.business.foundation.serviceplus.calendlymeeting.model
+com.zhiliaoapp.musically.apk::classes14.dex: com.bytedance.android.livesdk.comp.impl.pcs.business.foundation.serviceplus.thirdpartylink.model
+com.zhiliaoapp.musically.apk::classes14.dex: com.bytedance.android.starship.strategy.model
+com.zhiliaoapp.musically.apk::classes14.dex: com.bytedance.im.core.model
+com.zhiliaoapp.musically.apk::classes14.dex: com.bytedance.lynx.hybrid.param
+com.zhiliaoapp.musically.apk::classes14.dex: com.ss.android.ugc.aweme.hangout.container.model
+com.zhiliaoapp.musically.apk::classes14.dex: com.ss.android.ugc.aweme.partnership.model
+com.zhiliaoapp.musically.apk::classes14.dex: com.ss.android.ugc.aweme.search.pages.result.autoplay.core.model
+com.zhiliaoapp.musically.apk::classes14.dex: com.ss.android.ugc.aweme.search.pages.result.topsearch.cs.core.model
+com.zhiliaoapp.musically.apk::classes15.dex: com.ss.android.ugc.aweme.aiportrait.detail.model
+com.zhiliaoapp.musically.apk::classes15.dex: com.ss.android.ugc.aweme.draft.model
+com.zhiliaoapp.musically.apk::classes15.dex: com.ss.android.ugc.aweme.im.chatlist.impl.model
+com.zhiliaoapp.musically.apk::classes15.dex: com.ss.android.ugc.aweme.search.model
+com.zhiliaoapp.musically.apk::classes15.dex: com.ss.android.ugc.gamora.editorpro.aiediting.aigc.panel.base.model
+com.zhiliaoapp.musically.apk::classes2.dex: com.bytedance.ies.ugc.aweme.rich.model
+com.zhiliaoapp.musically.apk::classes2.dex: com.bytedance.lynx.hybrid.param
+com.zhiliaoapp.musically.apk::classes2.dex: com.bytedance.lynx.spark.schema.model
+com.zhiliaoapp.musically.apk::classes2.dex: com.ss.android.ugc.aweme.aigc.adaptation.creation.model
+com.zhiliaoapp.musically.apk::classes2.dex: com.ss.android.ugc.aweme.aikit.api.create.model
+com.zhiliaoapp.musically.apk::classes2.dex: com.ss.android.ugc.aweme.commercialize.model
+com.zhiliaoapp.musically.apk::classes2.dex: com.ss.android.ugc.aweme.feed.model
+com.zhiliaoapp.musically.apk::classes2.dex: com.ss.android.ugc.playerkit.model
+com.zhiliaoapp.musically.apk::classes2.dex: com.tiktok.android.bytenn
+com.zhiliaoapp.musically.apk::classes2.dex: com.tiktok.android.bytenn.llm.jni.ByteNN
+com.zhiliaoapp.musically.apk::classes3.dex: android.os.Build.MODEL
+com.zhiliaoapp.musically.apk::classes3.dex: com.google.android.gms.maps.model
+com.zhiliaoapp.musically.apk::classes3.dex: com.ss.android.ugc.aweme.profile.model
+com.zhiliaoapp.musically.apk::classes4.dex: com.google.android.gms.maps.model
+com.zhiliaoapp.musically.apk::classes4.dex: com.ss.android.ugc.aweme.model
+com.zhiliaoapp.musically.apk::classes4.dex: com.ss.android.ugc.aweme.search.pages.result.topsearch.core.model
+com.zhiliaoapp.musically.apk::classes4.dex: com.ss.android.ugc.aweme.search.pages.sug.core.model
+com.zhiliaoapp.musically.apk::classes4.dex: com.ss.android.ugc.aweme.translation.model
+com.zhiliaoapp.musically.apk::classes5.dex: com.ss.android.ugc.aweme.comment.param
+com.zhiliaoapp.musically.apk::classes5.dex: com.ss.android.ugc.bytex.pt
+com.zhiliaoapp.musically.apk::classes6.dex: com.ss.android.ugc.aweme.utils.Param
+com.zhiliaoapp.musically.apk::classes8.dex: com.ss.android.ugc.aweme.story.model
+com.zhiliaoapp.musically.apk::classes9.dex: com.bytedance.pitaya.pt
+com.zhiliaoapp.musically.apk::classes9.dex: com.ss.android.ugc.aweme.search.performance.core.model
+com.zhiliaoapp.musically.apk::classes9.dex: ttp.orbu.sdk.repository.model
+df_a_dex.apk::classes.dex: com.bytedance.im.core.model
+df_a_dex.apk::classes.dex: com.ss.android.ugc.aweme.search.pages.result.core.model
+df_a_dex.apk::classes.dex: com.ss.android.ugc.aweme.story.userpanel.model
+df_a_dex.apk::classes.dex: com.ss.android.ugc.aweme.tako.base.model
+df_a_dex.apk::classes.dex: com.ss.android.ugc.gamora.editor.helper.Model
+df_a_dex.apk::classes10.dex: com.ss.android.ugc.aweme.draft.model
+df_a_dex.apk::classes10.dex: com.ss.android.ugc.aweme.shortvideo.model
+df_a_dex.apk::classes10.dex: com.ss.android.ugc.aweme.tako.aivideo.rtc.model
+df_a_dex.apk::classes10.dex: time_align_44k.model
+df_a_dex.apk::classes12.dex: com.ss.android.ugc.aweme.ecommerce.search.vision.record.model
+df_a_dex.apk::classes12.dex: com.ss.android.ugc.aweme.wavepublish.model
+df_a_dex.apk::classes12.dex: tempNLEEditor.model
+df_a_dex.apk::classes13.dex: com.bytedance.android.livesdk.comp.api.pcs.infra.payment.model
+df_a_dex.apk::classes13.dex: com.ss.android.ugc.aweme.notification.model
+df_a_dex.apk::classes13.dex: comment.model
+df_a_dex.apk::classes13.dex: jsEvent.param
+df_a_dex.apk::classes14.dex: com.ss.android.ugc.aweme.commercialize.chatagent.msg.base.model
+df_a_dex.apk::classes14.dex: com.ss.android.ugc.aweme.ecommerce.search.detail.productscard.model
+df_a_dex.apk::classes14.dex: com.ss.android.ugc.aweme.feed.model
+df_a_dex.apk::classes14.dex: com.ss.android.ugc.aweme.profile.model
+df_a_dex.apk::classes14.dex: com.ss.android.ugc.aweme.search.pages.result.topsearch.cs.core.model
+df_a_dex.apk::classes14.dex: com.ss.android.ugc.aweme.tako.aivideo.rtc.model
+df_a_dex.apk::classes14.dex: com.ss.android.ugc.aweme.tako.base.model
+df_a_dex.apk::classes14.dex: com.ss.android.ugc.aweme.unifiedauthapi.push.tracking.model
+df_a_dex.apk::classes15.dex: a.param
+df_a_dex.apk::classes15.dex: com.ss.android.ugc.aweme.ecommerce.ug.trending.list.model
+df_a_dex.apk::classes15.dex: com.ss.android.ugc.aweme.partnership.model
+df_a_dex.apk::classes15.dex: e.param
+df_a_dex.apk::classes15.dex: n.param
+df_a_dex.apk::classes15.dex: rule.param
+df_a_dex.apk::classes15.dex: s.param
+df_a_dex.apk::classes16.dex: com.ss.android.ugc.aweme.offlinemode.midinsert.Model
+df_a_dex.apk::classes16.dex: liuhan.pt
+df_a_dex.apk::classes17.dex: com.ss.android.ugc.aweme.model
+df_a_dex.apk::classes17.dex: com.ss.android.ugc.aweme.story.model
+df_a_dex.apk::classes18.dex: callbackEngine.model
+df_a_dex.apk::classes18.dex: com.ss.android.ugc.aweme.hangout.container.model
+df_a_dex.apk::classes18.dex: mainEngine.model
+df_a_dex.apk::classes18.dex: rematchEngine.model
+df_a_dex.apk::classes19.dex: com.bef.effectsdk.Model
+df_a_dex.apk::classes19.dex: com.ss.android.ugc.aweme.addyours.model
+df_a_dex.apk::classes19.dex: com.ss.android.ugc.aweme.comment.model
+df_a_dex.apk::classes19.dex: com.ss.android.ugc.aweme.creative.model
+df_a_dex.apk::classes19.dex: com.ss.android.ugc.aweme.music.model
+df_a_dex.apk::classes19.dex: com.ss.android.ugc.aweme.secretreplies.model
+df_a_dex.apk::classes19.dex: com.ss.android.ugc.aweme.shortvideo.model
+df_a_dex.apk::classes19.dex: com.ss.android.ugc.aweme.sticker.model
+df_a_dex.apk::classes19.dex: com.ss.android.ugc.gamora.recorder.sticker.templateeffect.model
+df_a_dex.apk::classes2.dex: com.ss.android.ugc.aweme.ecommerce.base.pdp.us.business.model
+df_a_dex.apk::classes2.dex: com.ss.android.ugc.aweme.ecommerce.model
+df_a_dex.apk::classes2.dex: com.ss.android.ugc.aweme.ecommerce.ug.mixfeed.model
+df_a_dex.apk::classes2.dex: com.ss.android.ugc.aweme.pipo.cashier.common.model
+df_a_dex.apk::classes20.dex: com.ss.android.ugc.aweme.ecommerce.ug.trending.list.model
+df_a_dex.apk::classes20.dex: com.ss.android.ugc.aweme.im.streak.impl.pet.fe.protocol.model
+df_a_dex.apk::classes21.dex: com.bytedance.applog.param
+df_a_dex.apk::classes21.dex: com.ss.android.ugc.aweme.biz.bnpl.biz.bill.repayment.model
+df_a_dex.apk::classes21.dex: com.ss.android.ugc.aweme.challenge.model
+df_a_dex.apk::classes21.dex: com.ss.android.ugc.aweme.component.verify.pin.model
+df_a_dex.apk::classes21.dex: com.ss.android.ugc.aweme.creative.model
+df_a_dex.apk::classes21.dex: com.ss.android.ugc.aweme.feed.param
+df_a_dex.apk::classes21.dex: com.ss.android.ugc.aweme.im.creative.common.api.model
+df_a_dex.apk::classes21.dex: com.ss.android.ugc.aweme.rss.feed.model
+df_a_dex.apk::classes21.dex: com.ss.android.ugc.aweme.rss.link.model
+df_a_dex.apk::classes21.dex: com.ss.android.ugc.aweme.video.model
+df_a_dex.apk::classes21.dex: com.ss.android.ugc.aweme.wavepublish.model
+df_a_dex.apk::classes22.dex: com.ss.android.ugc.aweme.ecommerce.ug.mixfeed.model
+df_a_dex.apk::classes22.dex: com.ss.android.ugc.aweme.hangout.container.model
+df_a_dex.apk::classes22.dex: com.ss.android.ugc.aweme.live.mix.game.model
+df_a_dex.apk::classes22.dex: com.ss.android.ugc.aweme.notification.model
+df_a_dex.apk::classes23.dex: com.google.android.gms.maps.model
+df_a_dex.apk::classes23.dex: com.ss.android.ugc.effectmanager.common.model
+df_a_dex.apk::classes23.dex: com.ss.android.ugc.effectmanager.effect.model
+df_a_dex.apk::classes23.dex: com.ss.ugc.effectplatform.model
+df_a_dex.apk::classes23.dex: com.tiktok.kmp.live.hangout.component.skylight.model
+df_a_dex.apk::classes23.dex: measurement.service.consent.param
+df_a_dex.apk::classes24.dex: com.ss.android.ugc.aweme.aigc.adaptation.creation.model
+df_a_dex.apk::classes24.dex: com.ss.android.ugc.aweme.choosemusic.model
+df_a_dex.apk::classes24.dex: com.ss.android.ugc.aweme.draft.model
+df_a_dex.apk::classes26.dex: com.ss.android.ugc.aweme.challenge.recommend.model
+df_a_dex.apk::classes26.dex: com.ss.android.ugc.aweme.creative.model
+df_a_dex.apk::classes26.dex: com.ss.android.ugc.aweme.ecommerce.anchor.model
+df_a_dex.apk::classes26.dex: com.ss.android.ugc.aweme.ecommerce.anchor.showcase.model
+df_a_dex.apk::classes26.dex: com.ss.android.ugc.aweme.feed.model
+df_a_dex.apk::classes26.dex: com.ss.android.ugc.aweme.shortvideo.edit.model
+df_a_dex.apk::classes26.dex: com.ss.android.ugc.aweme.wavepublish.model
+df_a_dex.apk::classes27.dex: com.ss.android.ugc.aweme.choosemusic.model
+df_a_dex.apk::classes28.dex: com.bytedance.common.meteor.render.newcache.model
+df_a_dex.apk::classes29.dex: com.ss.android.socialbase.downloader.model
+df_a_dex.apk::classes3.dex: com.bytedance.android.live.usermanage.model
+df_a_dex.apk::classes3.dex: metrics.model
+df_a_dex.apk::classes4.dex: com.bytedance.android.live.base.model
+df_a_dex.apk::classes4.dex: com.bytedance.jedi.model
+df_a_dex.apk::classes4.dex: com.ss.android.ugc.aweme.feed.model
+df_a_dex.apk::classes4.dex: com.ss.android.ugc.bytex.pt
+df_a_dex.apk::classes4.dex: rtc.param
+df_a_dex.apk::classes4.dex: sami.model
+df_a_dex.apk::classes4.dex: sun.arch.data.model
+df_a_dex.apk::classes5.dex: com.ss.android.ugc.aweme.tako.base.model
+df_a_dex.apk::classes6.dex: com.ss.android.ugc.aweme.featureeffectvideo.model
+df_a_dex.apk::classes6.dex: com.ss.android.ugc.aweme.notification.model
+df_a_dex.apk::classes6.dex: com.ss.android.ugc.gamora.editor.helper.Model
+df_a_dex.apk::classes7.dex: com.ss.android.ugc.aweme.aigc.adaptation.creation.model
+df_a_dex.apk::classes7.dex: com.ss.android.ugc.aweme.persistence.model
+df_a_dex.apk::classes7.dex: com.ss.android.ugc.aweme.story.model
+df_a_dex.apk::classes7.dex: com.ss.android.ugc.aweme.wavepublish.model
+df_a_dex.apk::classes8.dex: com.ss.android.ugc.effectmanager.effect.model
+df_a_dex.apk::classes8.dex: com.ss.ugc.effectplatform.model
+df_a_dex.apk::classes8.dex: com.tiktok.kmp.live.hangout.component.skylight.model
+df_a_dex.apk::classes8.dex: com.tiktok.kmp.live.hangout.model
+df_a_dex.apk::classes9.dex: com.ss.android.ugc.aweme.aime.model
+df_a_dex.apk::classes9.dex: com.ss.android.ugc.aweme.aiportrait.detail.model
+df_camera_biz.config.arm64_v8a.apk::classes.dex: card_resource_retry.model
+df_camera_biz.config.arm64_v8a.apk::classes.dex: com.ss.android.ugc.tools.chat.input.model
+df_camera_biz.config.arm64_v8a.apk::classes.dex: com.ss.android.ugc.tools.mdp.resource.param
+df_camera_biz.config.arm64_v8a.apk::classes.dex: face_scan.model
+df_camera_biz.config.arm64_v8a.apk::classes2.dex: com.ss.android.ugc.aweme.aigc.model
+df_camera_biz.config.arm64_v8a.apk::classes2.dex: d897.model
+df_gemini_nano.config.arm64_v8a.apk::classes.dex: s.model
+df_im_bootfinish.config.arm64_v8a.apk::classes.dex: com.ss.android.ugc.aweme.im.model
+df_im_bootfinish.config.arm64_v8a.apk::classes.dex: com.ss.android.ugc.aweme.im.model.inference.impl.Model
+df_im_bootfinish.config.arm64_v8a.apk::classes.dex: com.ss.android.ugc.aweme.im.sticker.df.giphy.model
+df_pitaya.config.arm64_v8a.apk::classes.dex: com.bytedance.pitaya.pt
+df_pitaya.config.arm64_v8a.apk::classes.dex: com.bytedance.pitaya.thirdcomponent.downloader.PT
+df_pitaya.config.arm64_v8a.apk::classes.dex: com.bytedance.pitaya.thirdcomponent.net.PT
+df_pitaya.config.arm64_v8a.apk::classes.dex: log.tag.PT
+df_ship.config.arm64_v8a.apk::classes.dex: com.google.ai.edge.litert.Model
+df_ship.config.arm64_v8a.apk::classes.dex: com.google.android.gms.tflite
+df_ship.config.arm64_v8a.apk::classes.dex: com.ss.android.ugc.aweme.effectcreator.music.model
+df_ship.config.arm64_v8a.apk::classes.dex: com.ss.android.ugc.aweme.ml.tars.task.ByteNN
+df_ship.config.arm64_v8a.apk::classes.dex: com.ss.android.ugc.aweme.ml.tars.task.TFLite
+df_ship.config.arm64_v8a.apk::classes2.dex: com.bytedance.effectcreatormobile.creatortiktok.aieffect.component.model
+df_ship.config.arm64_v8a.apk::classes2.dex: com.bytedance.effectcreatormobile.creatortiktok.launcher.param
+df_ship.config.arm64_v8a.apk::classes2.dex: com.bytedance.effectcreatormobile.creatortiktok.liquify.model
+df_ship.config.arm64_v8a.apk::classes2.dex: com.bytedance.effectcreatormobile.infrastructure.network.model
+df_ship.config.arm64_v8a.apk::classes2.dex: com.bytedance.effectcreatormobile.modelselect.impl.Model
+df_ship.config.arm64_v8a.apk::classes2.dex: com.bytedance.effectcreatormobile.modelselect.model
+df_ship.config.arm64_v8a.apk::classes2.dex: com.bytedance.effectcreatormobile.modelselect.model.Model
+df_ship.config.arm64_v8a.apk::classes2.dex: com.bytedance.ilasdk.material.internal.Model
+df_ship.config.arm64_v8a.apk::classes2.dex: com.ss.android.ugc.aweme.feed.model
+df_ship.config.arm64_v8a.apk::classes2.dex: f983.model
+
+=== Smart/ClientAI/Effect Scene Keys (236) ===
+app_m10n_client_ai_pitaya_download_settings
+comment_preload_client_ai_result
+ec_preview_enable_client_ai
+enable_client_ai_realtime_feature_reading
+f_client_ai
+flash_client_ai_feature_config
+game_live_client_ai_simple_model
+gift_guide_client_ai_settings
+har_age_sec
+har_android
+har_detect_interval_ms
+har_followup_count
+har_followup_interval_seconds
+har_lie_bias
+har_predict
+har_service_android
+har_status
+har_status_rate
+har_type
+im_message_request_priority_client_ai_enable
+is_update_by_client_ai
+keva_client_ai_inference
+keva_client_ai_sample_collect
+live_client_ai_algorithm_package_launch_filter
+live_client_ai_code
+live_client_ai_init_task
+live_client_ai_preload_config
+live_client_ai_preload_enable
+live_client_ai_settings
+live_fans_club_guide_client_ai_settings
+live_match_client_ai_setting
+live_pcs_client_ai_anchor_opt_in
+live_pcs_client_ai_anchor_opt_in_enable
+live_pcs_client_ai_event_driven_config
+live_pcs_run_pin_card_client_ai_strategy2
+livesdk_client_ai_algorithm_monitor
+livesdk_client_ai_cep_coverage_monitor
+livesdk_client_ai_illegal_stream_detect
+livesdk_gift_guide_client_ai_predict
+message_request_pending_client_ai_init
+nodehub_c1500
+nodehub_c3_300_ilasdk
+nodehub_clip_d128_ilasdk
+ohr_1day
+ohr_7day
+ohr_android
+ohr_hand
+ohr_predict
+ohr_predict_enable
+ohr_ptygroup_register_enable
+optimize_downgrade_client_ai_4170
+pipo_client_ai_ocr
+priority_display_min_score_for_client_ai
+quick_external_share_use_client_ai
+quick_share_client_ai_request
+rd_tiktokec_shopping_bag_prerender_client_ai
+rd_tiktokec_video_alp_prerequest_client_ai
+repo_client_ai_kv
+repost_client_ai_error
+sami.model
+search_desc_client_ai_translation_strategy
+shared_feed_client_ai
+shared_feed_guide_client_ai_task_result
+smart_avoid
+smart_backtrack_predict
+smart_cdn_rank_config
+smart_cdn_rank_result
+smart_check_rule
+smart_check_setting
+smart_check_setting_merge
+smart_client_plugin_pre_init
+smart_client_plugin_ready
+smart_compile_model
+smart_compile_result
+smart_config_center_switch
+smart_cover_begin_monitor
+smart_cover_count
+smart_cover_enabled
+smart_create
+smart_crop_handler
+smart_cropping_algo
+smart_data_collector_switch
+smart_data_track_config_v2
+smart_do_enter
+smart_do_enter_token
+smart_enter_scene
+smart_execute_count
+smart_extend_click
+smart_extend_halfsheet
+smart_extend_halfsheet_click
+smart_extend_halfsheet_show
+smart_extend_music_list
+smart_extend_musics
+smart_extend_show
+smart_feed_preload_comment_ml
+smart_feed_preload_profile_ml
+smart_followup_bubble_arrived
+smart_followup_bubble_showing
+smart_followup_contact_type
+smart_followup_enabled
+smart_forced_login
+smart_game_anchor_ai_strategy
+smart_game_anchor_ai_strategy_control_config
+smart_har_ml
+smart_image_jump_pdp_index
+smart_image_set_jump_pdp_cache
+smart_key_route_arg
+smart_lazy_load
+smart_level
+smart_live_preview_pre_stream
+smart_lock
+smart_login_bookmark_icon_url
+smart_login_menu_icon_url
+smart_login_result_expo
+smart_login_result_recv
+smart_login_type
+smart_lu_offset
+smart_model_play_selection
+smart_movie
+smart_movie_bach_count
+smart_movie_keep_zip
+smart_movie_skip_feature_extraction
+smart_ohr_service
+smart_panel_remove_leading_zero
+smart_panel_show_sound_usage_count
+smart_phone
+smart_pin
+smart_pin_suggestion
+smart_playtime_predict_config
+smart_pre_enter
+smart_predict_failed
+smart_prediction_empty
+smart_prediction_pending
+smart_preload_control_config
+smart_preload_report_config
+smart_preload_strategy
+smart_preload_strategy_v2
+smart_preload_v3_monitor
+smart_prerender_post_front_enable
+smart_preview_game_moment_ai_config
+smart_preview_game_moment_ai_strategy
+smart_protocol_model_url
+smart_push_data
+smart_push_pop_time
+smart_push_result_expo
+smart_push_result_recv
+smart_reply
+smart_reply_audience
+smart_reply_audience_setting
+smart_reply_bot
+smart_reply_bot_sync
+smart_reply_chatroom_creator
+smart_reply_creator
+smart_reply_custom_instructions_save
+smart_reply_debug_enable_setting
+smart_reply_fully_managed_mode
+smart_reply_inbox_creator
+smart_reply_intro_banner
+smart_reply_intro_request
+smart_reply_source_sheet
+smart_reply_streaming
+smart_router
+smart_router_long
+smart_router_roma
+smart_search
+smart_search_aio_prefetch_guard_config
+smart_search_cache_replay_first_non_empty_config
+smart_search_cache_tako_intent_aware_config
+smart_search_card_answer
+smart_search_card_query
+smart_search_click_prefetch_config
+smart_search_desc_saf_scope_fix
+smart_search_embedded_disable_related_videos
+smart_search_embedded_tako_image_isolation
+smart_search_entity_word_async_parse
+smart_search_entity_word_enable
+smart_search_info
+smart_search_info_card
+smart_search_input_entrance_switch_disabled
+smart_search_module_rank_by_video_intent
+smart_search_nimble_asset_fallback_config
+smart_search_nimble_prefetch_warmup_config
+smart_search_overview_tako_icon_enabled
+smart_search_overview_title_switch_key
+smart_search_panel_style_phase_3
+smart_search_prefetch_aio_only_config
+smart_search_response_cache_config
+smart_search_roma_schema_about_info_key
+smart_search_roma_schema_about_info_key_enabled
+smart_search_scene
+smart_search_show_visual_result
+smart_search_tako_carry_double_newline
+smart_search_tako_intent_direct_read_config
+smart_search_tako_panel_image_placement
+smart_search_tako_table_style_update
+smart_search_title
+smart_search_title_intent_track_enabled
+smart_search_title_related_load_more_enabled
+smart_server_downgrade
+smart_sexual_recognition
+smart_sort_duration
+smart_split_img_url
+smart_split_profile_banner_show_click
+smart_split_style
+smart_sync
+smart_sync_cancel
+smart_text_sticker_disabled_permanently
+smart_text_sticker_repo
+smart_text_sticker_total_count
+smart_toast_show
+smart_traffic
+smart_trim
+smart_trim_for_full_song
+smart_trim_point_click
+smart_trim_point_show
+smart_upload_protocol
+smart_upload_speed
+smart_upload_tcp_quic
+smart_video_prerender
+smart_volume_balance
+tiktokec_rd_client_ai
+tt_face
+tt_face_attribute_age
+tt_face_attribute_exp
+tt_face_attribute_extra
+tt_face_extra
+tt_face_extra_multiguest
+tt_faceverify
+tt_shared_feed_client_ai_refresh_throttle
+tt_shared_feed_client_ai_score
+tt_shared_feed_exit_strategy_client_ai
+tt_shared_feed_invitation_freq_client_ai
+ttec_content_client_ai_switch_config
+ttlive_client_ai_algorithm_output_monitor
+ttlive_client_ai_frequent_control_performance_data
+vibe_client_ai_score
+
+=== ep_plugin_mock hits (0) ===

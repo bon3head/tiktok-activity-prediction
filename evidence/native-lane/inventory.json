@@ -1,0 +1,4444 @@
+{
+ "splits": [
+  {
+   "name": "config.hi.apk",
+   "size": 1245850,
+   "compressed": 648811
+  },
+  {
+   "name": "config.ru.apk",
+   "size": 1225370,
+   "compressed": 642826
+  },
+  {
+   "name": "df_line_nonus.apk",
+   "size": 12694,
+   "compressed": 8233
+  },
+  {
+   "name": "config.tr.apk",
+   "size": 1102490,
+   "compressed": 532609
+  },
+  {
+   "name": "config.ar.apk",
+   "size": 1176394,
+   "compressed": 598263
+  },
+  {
+   "name": "df_pns_biz.config.arm64_v8a.apk",
+   "size": 12717,
+   "compressed": 7702
+  },
+  {
+   "name": "config.en.apk",
+   "size": 537774,
+   "compressed": 137518
+  },
+  {
+   "name": "com.zhiliaoapp.musically.apk",
+   "size": 71215216,
+   "compressed": 63530365
+  },
+  {
+   "name": "config.in.apk",
+   "size": 1053338,
+   "compressed": 484260
+  },
+  {
+   "name": "df_location.config.arm64_v8a.apk",
+   "size": 135671,
+   "compressed": 128691
+  },
+  {
+   "name": "df_kakao.apk",
+   "size": 16852,
+   "compressed": 8773
+  },
+  {
+   "name": "df_line.config.arm64_v8a.apk",
+   "size": 37290,
+   "compressed": 30760
+  },
+  {
+   "name": "df_line.apk",
+   "size": 16852,
+   "compressed": 8784
+  },
+  {
+   "name": "config.xxxhdpi.apk",
+   "size": 358299,
+   "compressed": 145375
+  },
+  {
+   "name": "config.de.apk",
+   "size": 1147721,
+   "compressed": 576523
+  },
+  {
+   "name": "config.fr.apk",
+   "size": 1856504,
+   "compressed": 1093697
+  },
+  {
+   "name": "df_kakao.config.arm64_v8a.apk",
+   "size": 74155,
+   "compressed": 67885
+  },
+  {
+   "name": "config.it.apk",
+   "size": 1102578,
+   "compressed": 531330
+  },
+  {
+   "name": "config.zh.apk",
+   "size": 1893283,
+   "compressed": 958281
+  },
+  {
+   "name": "df_location.apk",
+   "size": 12637,
+   "compressed": 7183
+  },
+  {
+   "name": "config.es.apk",
+   "size": 1995947,
+   "compressed": 1057724
+  },
+  {
+   "name": "config.id.apk",
+   "size": 463539,
+   "compressed": 457077
+  },
+  {
+   "name": "df_pns_biz.apk",
+   "size": 12637,
+   "compressed": 7076
+  },
+  {
+   "name": "config.vi.apk",
+   "size": 1098394,
+   "compressed": 523482
+  },
+  {
+   "name": "df_a_dex.apk",
+   "size": 91580418,
+   "compressed": 89766313
+  },
+  {
+   "name": "config.arm64_v8a.apk",
+   "size": 53177251,
+   "compressed": 52877776
+  },
+  {
+   "name": "config.my.apk",
+   "size": 1274610,
+   "compressed": 661613
+  },
+  {
+   "name": "config.th.apk",
+   "size": 1176218,
+   "compressed": 582343
+  },
+  {
+   "name": "config.ja.apk",
+   "size": 1118874,
+   "compressed": 541404
+  },
+  {
+   "name": "config.pt.apk",
+   "size": 1811273,
+   "compressed": 1043211
+  },
+  {
+   "name": "config.ko.apk",
+   "size": 1086106,
+   "compressed": 514412
+  },
+  {
+   "name": "df_kids_mode.config.arm64_v8a.apk",
+   "size": 217519,
+   "compressed": 208344
+  },
+  {
+   "name": "df_oppo_hyperboost.config.arm64_v8a.apk",
+   "size": 45493,
+   "compressed": 41066
+  },
+  {
+   "name": "df_live_cmaf.apk",
+   "size": 12694,
+   "compressed": 7876
+  },
+  {
+   "name": "df_pitaya.apk",
+   "size": 12709,
+   "compressed": 7202
+  },
+  {
+   "name": "df_music_dsp.config.arm64_v8a.apk",
+   "size": 491951,
+   "compressed": 477374
+  },
+  {
+   "name": "df_ship.config.arm64_v8a.apk",
+   "size": 21412854,
+   "compressed": 21104192
+  },
+  {
+   "name": "df_pns_biz.config.armeabi_v7a.apk",
+   "size": 12719,
+   "compressed": 7708
+  },
+  {
+   "name": "df_live_cast.config.arm64_v8a.apk",
+   "size": 1667716,
+   "compressed": 1649437
+  },
+  {
+   "name": "df_live_p2p.apk",
+   "size": 12694,
+   "compressed": 8043
+  },
+  {
+   "name": "df_camera_biz.config.arm64_v8a.apk",
+   "size": 5132720,
+   "compressed": 4996465
+  },
+  {
+   "name": "df_live_p2p.config.arm64_v8a.apk",
+   "size": 1323579,
+   "compressed": 1308888
+  },
+  {
+   "name": "df_live_quic.config.arm64_v8a.apk",
+   "size": 2843196,
+   "compressed": 2826011
+  },
+  {
+   "name": "df_wallpaper_main.apk",
+   "size": 21516,
+   "compressed": 13315
+  },
+  {
+   "name": "df_pipo_bnpl.config.arm64_v8a.apk",
+   "size": 1077679,
+   "compressed": 1054516
+  },
+  {
+   "name": "df_live_cmaf.config.arm64_v8a.apk",
+   "size": 512502,
+   "compressed": 505876
+  },
+  {
+   "name": "config.xhdpi.apk",
+   "size": 272276,
+   "compressed": 95572
+  },
+  {
+   "name": "df_ccdc_impl_ocr.config.arm64_v8a.apk",
+   "size": 1221118,
+   "compressed": 1212510
+  },
+  {
+   "name": "df_vmsdk.apk",
+   "size": 12694,
+   "compressed": 7872
+  },
+  {
+   "name": "df_live_quic.apk",
+   "size": 12694,
+   "compressed": 7961
+  },
+  {
+   "name": "df_live_rtmglobal.config.arm64_v8a.apk",
+   "size": 1216936,
+   "compressed": 1203401
+  },
+  {
+   "name": "df_search_biz.apk",
+   "size": 110194,
+   "compressed": 81966
+  },
+  {
+   "name": "df_live_rtmglobal.apk",
+   "size": 12694,
+   "compressed": 7896
+  },
+  {
+   "name": "df_player_optional.apk",
+   "size": 12694,
+   "compressed": 8191
+  },
+  {
+   "name": "df_music_dsp.config.xxhdpi.apk",
+   "size": 29317,
+   "compressed": 20770
+  },
+  {
+   "name": "df_music_dsp.config.en.apk",
+   "size": 12697,
+   "compressed": 7053
+  },
+  {
+   "name": "df_transsion.apk",
+   "size": 12637,
+   "compressed": 7495
+  },
+  {
+   "name": "df_m2_player_combo.apk",
+   "size": 12694,
+   "compressed": 8287
+  },
+  {
+   "name": "df_search_biz.config.arm64_v8a.apk",
+   "size": 1704368,
+   "compressed": 1661468
+  },
+  {
+   "name": "df_tiktok_font.apk",
+   "size": 750049,
+   "compressed": 442112
+  },
+  {
+   "name": "df_live_cast.config.xxhdpi.apk",
+   "size": 150437,
+   "compressed": 88173
+  },
+  {
+   "name": "df_pipo_external_payments.apk",
+   "size": 16793,
+   "compressed": 8512
+  },
+  {
+   "name": "df_ship.apk",
+   "size": 1585465,
+   "compressed": 887371
+  },
+  {
+   "name": "df_kids_mode.apk",
+   "size": 99835,
+   "compressed": 78241
+  },
+  {
+   "name": "df_im_bootfinish.apk",
+   "size": 236600,
+   "compressed": 173251
+  },
+  {
+   "name": "df_live_cast.config.xhdpi.apk",
+   "size": 125857,
+   "compressed": 69130
+  },
+  {
+   "name": "df_vmsdk.config.arm64_v8a.apk",
+   "size": 6230517,
+   "compressed": 6164418
+  },
+  {
+   "name": "df_camera_biz.config.armeabi_v7a.apk",
+   "size": 5132722,
+   "compressed": 4996528
+  },
+  {
+   "name": "df_pipo_bnpl.config.xxhdpi.apk",
+   "size": 96647,
+   "compressed": 82460
+  },
+  {
+   "name": "df_pipo_external_payments.config.arm64_v8a.apk",
+   "size": 127420,
+   "compressed": 122699
+  },
+  {
+   "name": "df_ship.config.pt.apk",
+   "size": 16793,
+   "compressed": 7192
+  },
+  {
+   "name": "df_player_optional.config.arm64_v8a.apk",
+   "size": 405926,
+   "compressed": 400597
+  },
+  {
+   "name": "df_wallpaper_main.config.arm64_v8a.apk",
+   "size": 49588,
+   "compressed": 43701
+  },
+  {
+   "name": "df_kakao.config.armeabi_v7a.apk",
+   "size": 74157,
+   "compressed": 67884
+  },
+  {
+   "name": "df_kids_mode.config.armeabi_v7a.apk",
+   "size": 217521,
+   "compressed": 208357
+  },
+  {
+   "name": "df_music_dsp.config.ar.apk",
+   "size": 12697,
+   "compressed": 7104
+  },
+  {
+   "name": "df_camera.apk",
+   "size": 12637,
+   "compressed": 7029
+  },
+  {
+   "name": "config.tvdpi.apk",
+   "size": 445447,
+   "compressed": 129498
+  },
+  {
+   "name": "df_oppo_hyperboost.apk",
+   "size": 12637,
+   "compressed": 8027
+  },
+  {
+   "name": "df_ccdc_impl_ocr.config.xhdpi.apk",
+   "size": 78990,
+   "compressed": 67658
+  },
+  {
+   "name": "df_im_bootfinish.config.arm64_v8a.apk",
+   "size": 2118067,
+   "compressed": 2058137
+  },
+  {
+   "name": "df_music_dsp.config.xhdpi.apk",
+   "size": 21121,
+   "compressed": 15235
+  },
+  {
+   "name": "df_music_dsp.config.pt.apk",
+   "size": 12697,
+   "compressed": 7202
+  },
+  {
+   "name": "df_camera_biz.apk",
+   "size": 4422122,
+   "compressed": 4350018
+  },
+  {
+   "name": "df_wallpaper_main.config.armeabi_v7a.apk",
+   "size": 49590,
+   "compressed": 43717
+  },
+  {
+   "name": "config.xxhdpi.apk",
+   "size": 309148,
+   "compressed": 129459
+  },
+  {
+   "name": "df_pipo_bnpl.config.armeabi_v7a.apk",
+   "size": 1077681,
+   "compressed": 1054524
+  },
+  {
+   "name": "df_ccdc_impl_ocr.apk",
+   "size": 5552402,
+   "compressed": 5523500
+  },
+  {
+   "name": "df_ship.config.es.apk",
+   "size": 16793,
+   "compressed": 7219
+  },
+  {
+   "name": "df_ccdc_impl_ocr.config.es.apk",
+   "size": 20889,
+   "compressed": 9540
+  },
+  {
+   "name": "df_pipo_bnpl.apk",
+   "size": 285332,
+   "compressed": 233185
+  },
+  {
+   "name": "df_music_dsp.apk",
+   "size": 70724,
+   "compressed": 48528
+  },
+  {
+   "name": "df_ccdc_impl_ocr.config.xxhdpi.apk",
+   "size": 124056,
+   "compressed": 109772
+  },
+  {
+   "name": "df_camera.config.arm64_v8a.apk",
+   "size": 19883180,
+   "compressed": 19657171
+  },
+  {
+   "name": "df_live_cast.apk",
+   "size": 101921,
+   "compressed": 60451
+  },
+  {
+   "name": "df_gemini_nano.apk",
+   "size": 12438,
+   "compressed": 5155
+  },
+  {
+   "name": "df_pitaya.config.arm64_v8a.apk",
+   "size": 7226850,
+   "compressed": 7191565
+  },
+  {
+   "name": "df_live_cast.config.armeabi_v7a.apk",
+   "size": 1618572,
+   "compressed": 1595859
+  },
+  {
+   "name": "df_gemini_nano.config.arm64_v8a.apk",
+   "size": 172465,
+   "compressed": 162376
+  },
+  {
+   "name": "config.armeabi_v7a.apk",
+   "size": 50023642,
+   "compressed": 49743757
+  },
+  {
+   "name": "df_transsion.config.arm64_v8a.apk",
+   "size": 12719,
+   "compressed": 7764
+  },
+  {
+   "name": "config.hdpi.apk",
+   "size": 288660,
+   "compressed": 83350
+  },
+  {
+   "name": "df_m2_player_combo.config.arm64_v8a.apk",
+   "size": 29269,
+   "compressed": 20632
+  },
+  {
+   "name": "df_live_cast.config.en.apk",
+   "size": 29081,
+   "compressed": 9288
+  },
+  {
+   "name": "df_ship.config.en.apk",
+   "size": 16793,
+   "compressed": 7342
+  },
+  {
+   "name": "df_ccdc_impl_ocr.config.ar.apk",
+   "size": 20889,
+   "compressed": 9707
+  },
+  {
+   "name": "df_player.apk",
+   "size": 12637,
+   "compressed": 7030
+  },
+  {
+   "name": "df_live_rtmglobal.config.armeabi_v7a.apk",
+   "size": 1003946,
+   "compressed": 989938
+  },
+  {
+   "name": "df_ccdc_impl_ocr.config.fr.apk",
+   "size": 20889,
+   "compressed": 9639
+  },
+  {
+   "name": "df_player.config.arm64_v8a.apk",
+   "size": 1118712,
+   "compressed": 1110372
+  },
+  {
+   "name": "df_gemini_nano.config.armeabi_v7a.apk",
+   "size": 172467,
+   "compressed": 162389
+  },
+  {
+   "name": "df_search_biz.config.armeabi_v7a.apk",
+   "size": 1704370,
+   "compressed": 1661472
+  },
+  {
+   "name": "df_player_optional.config.armeabi_v7a.apk",
+   "size": 381352,
+   "compressed": 375502
+  },
+  {
+   "name": "df_vmsdk.config.armeabi_v7a.apk",
+   "size": 5509625,
+   "compressed": 5451699
+  },
+  {
+   "name": "df_m2_player_combo.config.armeabi_v7a.apk",
+   "size": 37467,
+   "compressed": 29373
+  },
+  {
+   "name": "df_live_cast.config.es.apk",
+   "size": 20889,
+   "compressed": 8890
+  },
+  {
+   "name": "df_ccdc_impl_ocr.config.pt.apk",
+   "size": 20889,
+   "compressed": 9500
+  },
+  {
+   "name": "df_live_cast.config.ar.apk",
+   "size": 16793,
+   "compressed": 8447
+  },
+  {
+   "name": "df_music_dsp.config.es.apk",
+   "size": 12697,
+   "compressed": 7176
+  },
+  {
+   "name": "df_ccdc_impl_ocr.config.tvdpi.apk",
+   "size": 87939,
+   "compressed": 74556
+  },
+  {
+   "name": "df_ccdc_impl_ocr.config.armeabi_v7a.apk",
+   "size": 1184258,
+   "compressed": 1174202
+  },
+  {
+   "name": "df_live_cast.config.fr.apk",
+   "size": 20889,
+   "compressed": 8883
+  },
+  {
+   "name": "df_im_bootfinish.config.armeabi_v7a.apk",
+   "size": 2118069,
+   "compressed": 2058144
+  },
+  {
+   "name": "df_line.config.armeabi_v7a.apk",
+   "size": 37292,
+   "compressed": 30778
+  },
+  {
+   "name": "df_music_dsp.config.tvdpi.apk",
+   "size": 21179,
+   "compressed": 15132
+  },
+  {
+   "name": "df_pipo_bnpl.config.xhdpi.apk",
+   "size": 72071,
+   "compressed": 57528
+  },
+  {
+   "name": "df_music_dsp.config.fr.apk",
+   "size": 12697,
+   "compressed": 7203
+  },
+  {
+   "name": "df_ship.config.fr.apk",
+   "size": 16793,
+   "compressed": 7185
+  },
+  {
+   "name": "df_live_cmaf.config.armeabi_v7a.apk",
+   "size": 512506,
+   "compressed": 505400
+  },
+  {
+   "name": "df_ship.config.ar.apk",
+   "size": 12697,
+   "compressed": 7086
+  },
+  {
+   "name": "df_pipo_bnpl.config.tvdpi.apk",
+   "size": 94581,
+   "compressed": 74095
+  },
+  {
+   "name": "df_location.config.armeabi_v7a.apk",
+   "size": 135675,
+   "compressed": 128965
+  },
+  {
+   "name": "df_bytebench.apk",
+   "size": 12694,
+   "compressed": 7648
+  },
+  {
+   "name": "df_live_p2p.config.armeabi_v7a.apk",
+   "size": 1270337,
+   "compressed": 1255413
+  },
+  {
+   "name": "df_live_quic.config.armeabi_v7a.apk",
+   "size": 2576962,
+   "compressed": 2561248
+  },
+  {
+   "name": "df_ttwebview.apk",
+   "size": 12637,
+   "compressed": 7114
+  },
+  {
+   "name": "df_tiktok_font_fallback.apk",
+   "size": 656253,
+   "compressed": 422040
+  },
+  {
+   "name": "df_music_dsp.config.armeabi_v7a.apk",
+   "size": 491953,
+   "compressed": 477381
+  },
+  {
+   "name": "df_ccdc_impl_ocr.config.zh.apk",
+   "size": 20889,
+   "compressed": 10687
+  },
+  {
+   "name": "df_live_cast.config.pt.apk",
+   "size": 20889,
+   "compressed": 8954
+  },
+  {
+   "name": "df_ve_enc8.apk",
+   "size": 12694,
+   "compressed": 7803
+  },
+  {
+   "name": "df_ttwebview.config.arm64_v8a.apk",
+   "size": 41391,
+   "compressed": 33328
+  },
+  {
+   "name": "df_pitaya.config.armeabi_v7a.apk",
+   "size": 6628864,
+   "compressed": 6598255
+  },
+  {
+   "name": "df_player.config.armeabi_v7a.apk",
+   "size": 1032700,
+   "compressed": 1024691
+  },
+  {
+   "name": "df_ship.config.armeabi_v7a.apk",
+   "size": 19659756,
+   "compressed": 19402594
+  },
+  {
+   "name": "df_camera.config.armeabi_v7a.apk",
+   "size": 17282240,
+   "compressed": 17087103
+  },
+  {
+   "name": "df_oppo_hyperboost.config.armeabi_v7a.apk",
+   "size": 45495,
+   "compressed": 41070
+  },
+  {
+   "name": "df_transsion.config.armeabi_v7a.apk",
+   "size": 12721,
+   "compressed": 7775
+  },
+  {
+   "name": "df_ve_enc8.config.arm64_v8a.apk",
+   "size": 20916,
+   "compressed": 13561
+  },
+  {
+   "name": "df_ccdc_impl_ocr.config.hdpi.apk",
+   "size": 58510,
+   "compressed": 49489
+  },
+  {
+   "name": "df_ccdc_impl_ocr.config.xxxhdpi.apk",
+   "size": 177294,
+   "compressed": 161790
+  },
+  {
+   "name": "df_pipo_external_payments.config.armeabi_v7a.apk",
+   "size": 127422,
+   "compressed": 122706
+  },
+  {
+   "name": "df_music_dsp.config.hdpi.apk",
+   "size": 21121,
+   "compressed": 12960
+  },
+  {
+   "name": "df_live_cast.config.zh.apk",
+   "size": 20889,
+   "compressed": 9249
+  },
+  {
+   "name": "df_live_cast.config.ru.apk",
+   "size": 16793,
+   "compressed": 8458
+  },
+  {
+   "name": "config.mdpi.apk",
+   "size": 296866,
+   "compressed": 66344
+  },
+  {
+   "name": "df_live_cast.config.xxxhdpi.apk",
+   "size": 162725,
+   "compressed": 94818
+  },
+  {
+   "name": "df_live_cast.config.hdpi.apk",
+   "size": 121752,
+   "compressed": 63312
+  },
+  {
+   "name": "config.ms.apk",
+   "size": 1057434,
+   "compressed": 488396
+  },
+  {
+   "name": "df_music_dsp.config.ru.apk",
+   "size": 12697,
+   "compressed": 7169
+  },
+  {
+   "name": "df_music_dsp.config.xxxhdpi.apk",
+   "size": 33410,
+   "compressed": 26738
+  },
+  {
+   "name": "df_pipo_bnpl.config.xxxhdpi.apk",
+   "size": 125319,
+   "compressed": 106762
+  },
+  {
+   "name": "df_music_dsp.config.zh.apk",
+   "size": 16793,
+   "compressed": 7297
+  },
+  {
+   "name": "df_pipo_bnpl.config.hdpi.apk",
+   "size": 59783,
+   "compressed": 46351
+  },
+  {
+   "name": "df_live_cast.config.tvdpi.apk",
+   "size": 153767,
+   "compressed": 81247
+  },
+  {
+   "name": "df_ship.config.ru.apk",
+   "size": 12697,
+   "compressed": 7086
+  },
+  {
+   "name": "df_c2pa_fake.apk",
+   "size": 12637,
+   "compressed": 7055
+  },
+  {
+   "name": "config.ro.apk",
+   "size": 1131162,
+   "compressed": 559335
+  },
+  {
+   "name": "df_ve_codec.apk",
+   "size": 12694,
+   "compressed": 7907
+  },
+  {
+   "name": "df_ship.config.zh.apk",
+   "size": 16793,
+   "compressed": 7259
+  },
+  {
+   "name": "df_oppo_push_on_demand.apk",
+   "size": 12694,
+   "compressed": 7615
+  },
+  {
+   "name": "df_ve_codec.config.armeabi_v7a.apk",
+   "size": 721416,
+   "compressed": 713030
+  },
+  {
+   "name": "df_ccdc_impl_ocr.config.it.apk",
+   "size": 20889,
+   "compressed": 9440
+  },
+  {
+   "name": "df_ve_enc8.config.armeabi_v7a.apk",
+   "size": 25014,
+   "compressed": 18158
+  },
+  {
+   "name": "df_music_dsp.config.it.apk",
+   "size": 12697,
+   "compressed": 7073
+  },
+  {
+   "name": "df_c2pa_fake.config.armeabi_v7a.apk",
+   "size": 1225218,
+   "compressed": 1216672
+  },
+  {
+   "name": "df_live_cast.config.it.apk",
+   "size": 16793,
+   "compressed": 8388
+  },
+  {
+   "name": "config.fa.apk",
+   "size": 1135258,
+   "compressed": 555986
+  },
+  {
+   "name": "df_ttwebview.config.armeabi_v7a.apk",
+   "size": 41393,
+   "compressed": 33350
+  },
+  {
+   "name": "df_ve_codec.config.arm64_v8a.apk",
+   "size": 836100,
+   "compressed": 826929
+  },
+  {
+   "name": "df_ship.config.it.apk",
+   "size": 12697,
+   "compressed": 7044
+  },
+  {
+   "name": "df_c2pa_fake.config.arm64_v8a.apk",
+   "size": 1462782,
+   "compressed": 1447688
+  },
+  {
+   "name": "config.lv.apk",
+   "size": 938650,
+   "compressed": 544924
+  },
+  {
+   "name": "config.pa.apk",
+   "size": 406086,
+   "compressed": 19428
+  },
+  {
+   "name": "df_ccdc_impl_ocr.config.mdpi.apk",
+   "size": 42126,
+   "compressed": 32137
+  },
+  {
+   "name": "df_ship.config.lv.apk",
+   "size": 12697,
+   "compressed": 7071
+  },
+  {
+   "name": "config.az.apk",
+   "size": 905794,
+   "compressed": 508650
+  },
+  {
+   "name": "config.kk.apk",
+   "size": 1008370,
+   "compressed": 599192
+  },
+  {
+   "name": "df_live_cast.config.pa.apk",
+   "size": 16793,
+   "compressed": 8503
+  },
+  {
+   "name": "df_ccdc_impl_ocr.config.de.apk",
+   "size": 20889,
+   "compressed": 9676
+  },
+  {
+   "name": "df_live_cast.config.mdpi.apk",
+   "size": 117656,
+   "compressed": 56214
+  },
+  {
+   "name": "df_ship.config.pa.apk",
+   "size": 12697,
+   "compressed": 7109
+  },
+  {
+   "name": "df_live_cast.config.tr.apk",
+   "size": 16793,
+   "compressed": 8365
+  },
+  {
+   "name": "df_live_cast.config.de.apk",
+   "size": 16793,
+   "compressed": 8382
+  },
+  {
+   "name": "config.nl.apk",
+   "size": 1094298,
+   "compressed": 523249
+  },
+  {
+   "name": "df_live_cast.config.kk.apk",
+   "size": 16793,
+   "compressed": 8498
+  },
+  {
+   "name": "df_music_dsp.config.tr.apk",
+   "size": 12697,
+   "compressed": 7106
+  },
+  {
+   "name": "config.bg.apk",
+   "size": 1012378,
+   "compressed": 603411
+  },
+  {
+   "name": "df_live_cast.config.fa.apk",
+   "size": 16793,
+   "compressed": 8435
+  },
+  {
+   "name": "df_music_dsp.config.de.apk",
+   "size": 12697,
+   "compressed": 7102
+  },
+  {
+   "name": "df_ship.config.de.apk",
+   "size": 12697,
+   "compressed": 7064
+  },
+  {
+   "name": "config.uk.apk",
+   "size": 1229466,
+   "compressed": 645201
+  },
+  {
+   "name": "df_ship.config.fa.apk",
+   "size": 12697,
+   "compressed": 7086
+  },
+  {
+   "name": "df_music_dsp.config.mdpi.apk",
+   "size": 21121,
+   "compressed": 11531
+  },
+  {
+   "name": "df_live_cast.config.uk.apk",
+   "size": 16793,
+   "compressed": 8542
+  },
+  {
+   "name": "config.ur.apk",
+   "size": 987802,
+   "compressed": 581360
+  },
+  {
+   "name": "df_live_cast.config.az.apk",
+   "size": 16793,
+   "compressed": 8477
+  },
+  {
+   "name": "df_pipo_bnpl.config.mdpi.apk",
+   "size": 47495,
+   "compressed": 34955
+  },
+  {
+   "name": "df_music_dsp.config.uk.apk",
+   "size": 12697,
+   "compressed": 7160
+  },
+  {
+   "name": "df_live_cast.config.ur.apk",
+   "size": 16793,
+   "compressed": 8457
+  },
+  {
+   "name": "df_ship.config.az.apk",
+   "size": 12697,
+   "compressed": 7039
+  },
+  {
+   "name": "df_ccdc_impl_ocr.config.nl.apk",
+   "size": 20889,
+   "compressed": 9409
+  },
+  {
+   "name": "df_ship.config.tr.apk",
+   "size": 12697,
+   "compressed": 7055
+  },
+  {
+   "name": "df_ship.config.uk.apk",
+   "size": 12697,
+   "compressed": 7112
+  },
+  {
+   "name": "df_ship.config.kk.apk",
+   "size": 12697,
+   "compressed": 7126
+  },
+  {
+   "name": "config.sk.apk",
+   "size": 959130,
+   "compressed": 564825
+  },
+  {
+   "name": "df_ship.config.ur.apk",
+   "size": 12697,
+   "compressed": 7114
+  },
+  {
+   "name": "config.hu.apk",
+   "size": 1151642,
+   "compressed": 581636
+  },
+  {
+   "name": "config.lt.apk",
+   "size": 942746,
+   "compressed": 546205
+  },
+  {
+   "name": "df_ccdc_impl_ocr.config.sk.apk",
+   "size": 20889,
+   "compressed": 9682
+  },
+  {
+   "name": "df_ccdc_impl_ocr.config.hu.apk",
+   "size": 20889,
+   "compressed": 9689
+  },
+  {
+   "name": "df_music_dsp.config.hu.apk",
+   "size": 12697,
+   "compressed": 7091
+  },
+  {
+   "name": "df_live_cast.config.lt.apk",
+   "size": 16793,
+   "compressed": 8416
+  },
+  {
+   "name": "df_live_cast.config.sk.apk",
+   "size": 16793,
+   "compressed": 8386
+  },
+  {
+   "name": "df_ship.config.hu.apk",
+   "size": 12697,
+   "compressed": 7051
+  },
+  {
+   "name": "df_live_cast.config.hu.apk",
+   "size": 16793,
+   "compressed": 8438
+  },
+  {
+   "name": "df_ship.config.lt.apk",
+   "size": 12697,
+   "compressed": 7057
+  },
+  {
+   "name": "df_music_dsp.config.sk.apk",
+   "size": 12697,
+   "compressed": 7105
+  },
+  {
+   "name": "df_ship.config.sk.apk",
+   "size": 12697,
+   "compressed": 7042
+  },
+  {
+   "name": "df_live_cast.config.nl.apk",
+   "size": 16793,
+   "compressed": 8319
+  },
+  {
+   "name": "config.sq.apk",
+   "size": 926274,
+   "compressed": 531566
+  },
+  {
+   "name": "df_ccdc_impl_ocr.config.ro.apk",
+   "size": 20889,
+   "compressed": 9610
+  },
+  {
+   "name": "df_live_cast.config.in.apk",
+   "size": 16793,
+   "compressed": 8335
+  },
+  {
+   "name": "df_live_cast.config.ro.apk",
+   "size": 16793,
+   "compressed": 8434
+  },
+  {
+   "name": "df_music_dsp.config.nl.apk",
+   "size": 12697,
+   "compressed": 7080
+  },
+  {
+   "name": "config.ca.apk",
+   "size": 914074,
+   "compressed": 518666
+  },
+  {
+   "name": "config.he.apk",
+   "size": 533001,
+   "compressed": 527291
+  },
+  {
+   "name": "df_ship.config.ro.apk",
+   "size": 12697,
+   "compressed": 7050
+  },
+  {
+   "name": "df_music_dsp.config.ro.apk",
+   "size": 12697,
+   "compressed": 7075
+  },
+  {
+   "name": "config.iw.apk",
+   "size": 959045,
+   "compressed": 558897
+  },
+  {
+   "name": "config.pl.apk",
+   "size": 1151642,
+   "compressed": 583386
+  },
+  {
+   "name": "df_music_dsp.config.ca.apk",
+   "size": 12697,
+   "compressed": 7084
+  },
+  {
+   "name": "df_live_cast.config.ko.apk",
+   "size": 16793,
+   "compressed": 8349
+  },
+  {
+   "name": "df_ship.config.ca.apk",
+   "size": 12697,
+   "compressed": 7046
+  },
+  {
+   "name": "df_ccdc_impl_ocr.config.in.apk",
+   "size": 20889,
+   "compressed": 9310
+  },
+  {
+   "name": "df_ccdc_impl_ocr.config.iw.apk",
+   "size": 20889,
+   "compressed": 9452
+  },
+  {
+   "name": "df_music_dsp.config.in.apk",
+   "size": 12697,
+   "compressed": 7074
+  },
+  {
+   "name": "df_music_dsp.config.ko.apk",
+   "size": 12697,
+   "compressed": 7129
+  },
+  {
+   "name": "df_ship.config.nl.apk",
+   "size": 12697,
+   "compressed": 7034
+  },
+  {
+   "name": "df_ship.config.in.apk",
+   "size": 12697,
+   "compressed": 7029
+  },
+  {
+   "name": "df_music_dsp.config.iw.apk",
+   "size": 12697,
+   "compressed": 7098
+  },
+  {
+   "name": "df_ship.config.ko.apk",
+   "size": 12697,
+   "compressed": 7055
+  },
+  {
+   "name": "df_ship.config.iw.apk",
+   "size": 12697,
+   "compressed": 7059
+  },
+  {
+   "name": "df_music_dsp.config.pl.apk",
+   "size": 12697,
+   "compressed": 7067
+  },
+  {
+   "name": "df_ship.config.pl.apk",
+   "size": 12697,
+   "compressed": 7021
+  },
+  {
+   "name": "df_live_cast.config.pl.apk",
+   "size": 16793,
+   "compressed": 8341
+  },
+  {
+   "name": "df_live_cast.config.iw.apk",
+   "size": 16793,
+   "compressed": 8376
+  },
+  {
+   "name": "df_live_cast.config.lv.apk",
+   "size": 16793,
+   "compressed": 8454
+  },
+  {
+   "name": "df_live_cast.config.ca.apk",
+   "size": 16793,
+   "compressed": 8367
+  },
+  {
+   "name": "df_live_cast.config.ja.apk",
+   "size": 16793,
+   "compressed": 8417
+  },
+  {
+   "name": "df_ccdc_impl_ocr.config.vi.apk",
+   "size": 20889,
+   "compressed": 9486
+  },
+  {
+   "name": "df_music_dsp.config.ja.apk",
+   "size": 12697,
+   "compressed": 7099
+  },
+  {
+   "name": "df_live_cast.config.vi.apk",
+   "size": 16793,
+   "compressed": 8396
+  },
+  {
+   "name": "df_ship.config.ja.apk",
+   "size": 12697,
+   "compressed": 7103
+  },
+  {
+   "name": "df_ship.config.vi.apk",
+   "size": 12697,
+   "compressed": 7083
+  },
+  {
+   "name": "config.uz.apk",
+   "size": 901786,
+   "compressed": 504705
+  },
+  {
+   "name": "config.et.apk",
+   "size": 914074,
+   "compressed": 521565
+  },
+  {
+   "name": "df_live_cast.config.uz.apk",
+   "size": 16793,
+   "compressed": 8339
+  },
+  {
+   "name": "df_music_dsp.config.vi.apk",
+   "size": 12697,
+   "compressed": 7114
+  },
+  {
+   "name": "df_ship.config.bg.apk",
+   "size": 12697,
+   "compressed": 7090
+  },
+  {
+   "name": "df_preload_1.apk",
+   "size": 12694,
+   "compressed": 7630
+  },
+  {
+   "name": "df_live_cast.config.my.apk",
+   "size": 16793,
+   "compressed": 8606
+  },
+  {
+   "name": "df_preload_2.apk",
+   "size": 12694,
+   "compressed": 7634
+  },
+  {
+   "name": "df_preload_3.apk",
+   "size": 12694,
+   "compressed": 7635
+  },
+  {
+   "name": "df_ccdc_impl_ocr.config.th.apk",
+   "size": 20889,
+   "compressed": 9665
+  },
+  {
+   "name": "df_live_cast.config.bg.apk",
+   "size": 16793,
+   "compressed": 8548
+  },
+  {
+   "name": "df_music_dsp.config.th.apk",
+   "size": 12697,
+   "compressed": 7157
+  },
+  {
+   "name": "config.sv.apk",
+   "size": 1082010,
+   "compressed": 510818
+  },
+  {
+   "name": "df_ship.config.th.apk",
+   "size": 12697,
+   "compressed": 7101
+  },
+  {
+   "name": "df_preload_4.apk",
+   "size": 12694,
+   "compressed": 7626
+  }
+ ],
+ "so": [
+  {
+   "split": "df_pns_biz.config.arm64_v8a.apk",
+   "path": "lib/arm64-v8a/libdex_df_pns_biz.so",
+   "size": 2371
+  },
+  {
+   "split": "df_location.config.arm64_v8a.apk",
+   "path": "lib/arm64-v8a/libdex_df_location.so",
+   "size": 177639
+  },
+  {
+   "split": "df_location.config.arm64_v8a.apk",
+   "path": "lib/arm64-v8a/libh3-java.so",
+   "size": 149304
+  },
+  {
+   "split": "df_line.config.arm64_v8a.apk",
+   "path": "lib/arm64-v8a/libdex_df_line.so",
+   "size": 59319
+  },
+  {
+   "split": "df_kakao.config.arm64_v8a.apk",
+   "path": "lib/arm64-v8a/libdex_df_kakao.so",
+   "size": 172439
+  },
+  {
+   "split": "config.arm64_v8a.apk",
+   "path": "lib/arm64-v8a/libAGFX.so",
+   "size": 984824
+  },
+  {
+   "split": "config.arm64_v8a.apk",
+   "path": "lib/arm64-v8a/libAndroidPitayaProxy.so",
+   "size": 34912
+  },
+  {
+   "split": "config.arm64_v8a.apk",
+   "path": "lib/arm64-v8a/libArchive.so",
+   "size": 280632
+  },
+  {
+   "split": "config.arm64_v8a.apk",
+   "path": "lib/arm64-v8a/libByteVC1_dec.so",
+   "size": 462000
+  },
+  {
+   "split": "config.arm64_v8a.apk",
+   "path": "lib/arm64-v8a/libCepAST.so",
+   "size": 149248
+  },
+  {
+   "split": "config.arm64_v8a.apk",
+   "path": "lib/arm64-v8a/libCepAuth.so",
+   "size": 18400
+  },
+  {
+   "split": "config.arm64_v8a.apk",
+   "path": "lib/arm64-v8a/libCepEngine.so",
+   "size": 526256
+  },
+  {
+   "split": "config.arm64_v8a.apk",
+   "path": "lib/arm64-v8a/libCutSameJni.so",
+   "size": 558888
+  },
+  {
+   "split": "config.arm64_v8a.apk",
+   "path": "lib/arm64-v8a/libDavinciResourceJni.so",
+   "size": 1117344
+  },
+  {
+   "split": "config.arm64_v8a.apk",
+   "path": "lib/arm64-v8a/libEffectEditorABTestJni.so",
+   "size": 116960
+  },
+  {
+   "split": "config.arm64_v8a.apk",
+   "path": "lib/arm64-v8a/libEffectEditorJni.so",
+   "size": 329816
+  },
+  {
+   "split": "config.arm64_v8a.apk",
+   "path": "lib/arm64-v8a/libEncryptor.so",
+   "size": 83744
+  },
+  {
+   "split": "config.arm64_v8a.apk",
+   "path": "lib/arm64-v8a/libNLEEditorJni.so",
+   "size": 1149168
+  },
+  {
+   "split": "config.arm64_v8a.apk",
+   "path": "lib/arm64-v8a/libNLEMediaJni.so",
+   "size": 248608
+  },
+  {
+   "split": "config.arm64_v8a.apk",
+   "path": "lib/arm64-v8a/libNLEMediaPublicJni.so",
+   "size": 1330160
+  },
+  {
+   "split": "config.arm64_v8a.apk",
+   "path": "lib/arm64-v8a/libNLEMediaRemoteJni.so",
+   "size": 297368
+  },
+  {
+   "split": "config.arm64_v8a.apk",
+   "path": "lib/arm64-v8a/libNLEResourcesDAVJni.so",
+   "size": 248296
+  },
+  {
+   "split": "config.arm64_v8a.apk",
+   "path": "lib/arm64-v8a/libNLETemplateModelJni.so",
+   "size": 739632
+  },
+  {
+   "split": "config.arm64_v8a.apk",
+   "path": "lib/arm64-v8a/libTTMStrategyCenter.so",
+   "size": 510352
+  },
+  {
+   "split": "config.arm64_v8a.apk",
+   "path": "lib/arm64-v8a/libTTMachineCore.so",
+   "size": 594464
+  },
+  {
+   "split": "config.arm64_v8a.apk",
+   "path": "lib/arm64-v8a/libalignpage.so",
+   "size": 51792
+  },
+  {
+   "split": "config.arm64_v8a.apk",
+   "path": "lib/arm64-v8a/libalog.so",
+   "size": 67856
+  },
+  {
+   "split": "config.arm64_v8a.apk",
+   "path": "lib/arm64-v8a/libandroidx.graphics.path.so",
+   "size": 10096
+  },
+  {
+   "split": "config.arm64_v8a.apk",
+   "path": "lib/arm64-v8a/libanimax_bytevc1.so",
+   "size": 51184
+  },
+  {
+   "split": "config.arm64_v8a.apk",
+   "path": "lib/arm64-v8a/libanimax_napi.so",
+   "size": 84064
+  },
+  {
+   "split": "config.arm64_v8a.apk",
+   "path": "lib/arm64-v8a/libanimax_textra.so",
+   "size": 83952
+  },
+  {
+   "split": "config.arm64_v8a.apk",
+   "path": "lib/arm64-v8a/libanrrelief.so",
+   "size": 182400
+  },
+  {
+   "split": "config.arm64_v8a.apk",
+   "path": "lib/arm64-v8a/libanrthanos.so",
+   "size": 67704
+  },
+  {
+   "split": "config.arm64_v8a.apk",
+   "path": "lib/arm64-v8a/libapplog_rust.so",
+   "size": 560744
+  },
+  {
+   "split": "config.arm64_v8a.apk",
+   "path": "lib/arm64-v8a/libart_sym.so",
+   "size": 184264
+  },
+  {
+   "split": "config.arm64_v8a.apk",
+   "path": "lib/arm64-v8a/libartlog_monitor.so",
+   "size": 100400
+  },
+  {
+   "split": "config.arm64_v8a.apk",
+   "path": "lib/arm64-v8a/libartshadowhook.so",
+   "size": 67584
+  },
+  {
+   "split": "config.arm64_v8a.apk",
+   "path": "lib/arm64-v8a/libaudio_fingerprint_sdk.so",
+   "size": 116768
+  },
+  {
+   "split": "config.arm64_v8a.apk",
+   "path": "lib/arm64-v8a/libaudioeffect.so",
+   "size": 4477088
+  },
+  {
+   "split": "config.arm64_v8a.apk",
+   "path": "lib/arm64-v8a/libavmdlbase.so",
+   "size": 3837456
+  },
+  {
+   "split": "config.arm64_v8a.apk",
+   "path": "lib/arm64-v8a/libavocadoguard.so",
+   "size": 215208
+  },
+  {
+   "split": "config.arm64_v8a.apk",
+   "path": "lib/arm64-v8a/libbach-sdk-jni.so",
+   "size": 149808
+  },
+  {
+   "split": "config.arm64_v8a.apk",
+   "path": "lib/arm64-v8a/libbd-install.so",
+   "size": 35008
+  },
+  {
+   "split": "config.arm64_v8a.apk",
+   "path": "lib/arm64-v8a/libbdheif.so",
+   "size": 101872
+  },
+  {
+   "split": "config.arm64_v8a.apk",
+   "path": "lib/arm64-v8a/libbdhm_native.so",
+   "size": 533968
+  },
+  {
+   "split": "config.arm64_v8a.apk",
+   "path": "lib/arm64-v8a/libbdmpg123.so",
+   "size": 150136
+  },
+  {
+   "split": "config.arm64_v8a.apk",
+   "path": "lib/arm64-v8a/libbdsword.so",
+   "size": 134640
+  },
+  {
+   "split": "config.arm64_v8a.apk",
+   "path": "lib/arm64-v8a/libbdvideouploader.so",
+   "size": 903232
+  },
+  {
+   "split": "config.arm64_v8a.apk",
+   "path": "lib/arm64-v8a/libbdzstd.so",
+   "size": 231096
+  },
+  {
+   "split": "config.arm64_v8a.apk",
+   "path": "lib/arm64-v8a/libbuffer.so",
+   "size": 18032
+  },
+  {
+   "split": "config.arm64_v8a.apk",
+   "path": "lib/arm64-v8a/libbvcparser.so",
+   "size": 51264
+  },
+  {
+   "split": "config.arm64_v8a.apk",
+   "path": "lib/arm64-v8a/libbyteVC2dec.so",
+   "size": 527600
+  },
+  {
+   "split": "config.arm64_v8a.apk",
+   "path": "lib/arm64-v8a/libbytebench.so",
+   "size": 673992
+  },
+  {
+   "split": "config.arm64_v8a.apk",
+   "path": "lib/arm64-v8a/libbytedt.so",
+   "size": 330296
+  },
+  {
+   "split": "config.arm64_v8a.apk",
+   "path": "lib/arm64-v8a/libbytehook.so",
+   "size": 58584
+  },
+  {
+   "split": "config.arm64_v8a.apk",
+   "path": "lib/arm64-v8a/libbytemonitor.so",
+   "size": 67408
+  },
+  {
+   "split": "config.arm64_v8a.apk",
+   "path": "lib/arm64-v8a/libbytenn.so",
+   "size": 3131264
+  },
+  {
+   "split": "config.arm64_v8a.apk",
+   "path": "lib/arm64-v8a/libbytennwrapper.so",
+   "size": 51232
+  },
+  {
+   "split": "config.arm64_v8a.apk",
+   "path": "lib/arm64-v8a/libbytevc0.so",
+   "size": 564992
+  },
+  {
+   "split": "config.arm64_v8a.apk",
+   "path": "lib/arm64-v8a/libc++_shared.so",
+   "size": 919888
+  },
+  {
+   "split": "config.arm64_v8a.apk",
+   "path": "lib/arm64-v8a/libconfigcenter.so",
+   "size": 182088
+  },
+  {
+   "split": "config.arm64_v8a.apk",
+   "path": "lib/arm64-v8a/libcybertron_base.so",
+   "size": 428016
+  },
+  {
+   "split": "config.arm64_v8a.apk",
+   "path": "lib/arm64-v8a/libdecoration_sdk.so",
+   "size": 412280
+  },
+  {
+   "split": "config.arm64_v8a.apk",
+   "path": "lib/arm64-v8a/libdelta.so",
+   "size": 18104
+  },
+  {
+   "split": "config.arm64_v8a.apk",
+   "path": "lib/arm64-v8a/libdex_df_im_enterchat.so",
+   "size": 1327
+  },
+  {
+   "split": "config.arm64_v8a.apk",
+   "path": "lib/arm64-v8a/libdex_df_livesdk_module.so",
+   "size": 1335
+  },
+  {
+   "split": "config.arm64_v8a.apk",
+   "path": "lib/arm64-v8a/libdex_df_social_fi.so",
+   "size": 1311
+  },
+  {
+   "split": "config.arm64_v8a.apk",
+   "path": "lib/arm64-v8a/libfast_engine_api.so",
+   "size": 18352
+  },
+  {
+   "split": "config.arm64_v8a.apk",
+   "path": "lib/arm64-v8a/libfast_engine_api_loader.so",
+   "size": 51096
+  },
+  {
+   "split": "config.arm64_v8a.apk",
+   "path": "lib/arm64-v8a/libfastcv.so",
+   "size": 984976
+  },
+  {
+   "split": "config.arm64_v8a.apk",
+   "path": "lib/arm64-v8a/libfdk-aac.so",
+   "size": 559624
+  },
+  {
+   "split": "config.arm64_v8a.apk",
+   "path": "lib/arm64-v8a/libfile_lock.so",
+   "size": 18184
+  },
+  {
+   "split": "config.arm64_v8a.apk",
+   "path": "lib/arm64-v8a/libfileprotect.so",
+   "size": 51320
+  },
+  {
+   "split": "config.arm64_v8a.apk",
+   "path": "lib/arm64-v8a/libflipped.so",
+   "size": 7168
+  },
+  {
+   "split": "config.arm64_v8a.apk",
+   "path": "lib/arm64-v8a/libflock-lib.so",
+   "size": 18304
+  },
+  {
+   "split": "config.arm64_v8a.apk",
+   "path": "lib/arm64-v8a/libfly-main-color-lib.so",
+   "size": 50872
+  },
+  {
+   "split": "config.arm64_v8a.apk",
+   "path": "lib/arm64-v8a/libforestx_native_buffer.so",
+   "size": 18112
+  },
+  {
+   "split": "config.arm64_v8a.apk",
+   "path": "lib/arm64-v8a/libgaia_lib.so",
+   "size": 477312
+  },
+  {
+   "split": "config.arm64_v8a.apk",
+   "path": "lib/arm64-v8a/libgeckox_bspatch.so",
+   "size": 119768
+  },
+  {
+   "split": "config.arm64_v8a.apk",
+   "path": "lib/arm64-v8a/libgifimage.so",
+   "size": 51696
+  },
+  {
+   "split": "config.arm64_v8a.apk",
+   "path": "lib/arm64-v8a/libgodzilla-memsponge.so",
+   "size": 35696
+  },
+  {
+   "split": "config.arm64_v8a.apk",
+   "path": "lib/arm64-v8a/libgodzilla-sysopt.so",
+   "size": 34616
+  },
+  {
+   "split": "config.arm64_v8a.apk",
+   "path": "lib/arm64-v8a/libhprof_tailor.so",
+   "size": 96944
+  },
+  {
+   "split": "config.arm64_v8a.apk",
+   "path": "lib/arm64-v8a/libicu.so",
+   "size": 100408
+  },
+  {
+   "split": "config.arm64_v8a.apk",
+   "path": "lib/arm64-v8a/libiesapplogger.so",
+   "size": 67616
+  },
+  {
+   "split": "config.arm64_v8a.apk",
+   "path": "lib/arm64-v8a/libimagepipeline.so",
+   "size": 264176
+  },
+  {
+   "split": "config.arm64_v8a.apk",
+   "path": "lib/arm64-v8a/libjato.so",
+   "size": 658224
+  },
+  {
+   "split": "config.arm64_v8a.apk",
+   "path": "lib/arm64-v8a/libjazz.so",
+   "size": 166224
+  },
+  {
+   "split": "config.arm64_v8a.apk",
+   "path": "lib/arm64-v8a/libjnidispatch.so",
+   "size": 149456
+  },
+  {
+   "split": "config.arm64_v8a.apk",
+   "path": "lib/arm64-v8a/libjson_opt.so",
+   "size": 38648
+  },
+  {
+   "split": "config.arm64_v8a.apk",
+   "path": "lib/arm64-v8a/libkeva.so",
+   "size": 347512
+  },
+  {
+   "split": "config.arm64_v8a.apk",
+   "path": "lib/arm64-v8a/libkomprese-decompressor.so",
+   "size": 15800
+  },
+  {
+   "split": "config.arm64_v8a.apk",
+   "path": "lib/arm64-v8a/liblens.so",
+   "size": 1789584
+  },
+  {
+   "split": "config.arm64_v8a.apk",
+   "path": "lib/arm64-v8a/liblink_mic_sdk.so",
+   "size": 3324072
+  },
+  {
+   "split": "config.arm64_v8a.apk",
+   "path": "lib/arm64-v8a/liblynx_krypton.so",
+   "size": 51184
+  },
+  {
+   "split": "config.arm64_v8a.apk",
+   "path": "lib/arm64-v8a/liblynx_service_api.so",
+   "size": 51184
+  },
+  {
+   "split": "config.arm64_v8a.apk",
+   "path": "lib/arm64-v8a/liblynx_text_service.so",
+   "size": 100736
+  },
+  {
+   "split": "config.arm64_v8a.apk",
+   "path": "lib/arm64-v8a/liblynx_v8_bridge.so",
+   "size": 100488
+  },
+  {
+   "split": "config.arm64_v8a.apk",
+   "path": "lib/arm64-v8a/liblynxbase.so",
+   "size": 248400
+  },
+  {
+   "split": "config.arm64_v8a.apk",
+   "path": "lib/arm64-v8a/liblynxgfx.so",
+   "size": 68840
+  },
+  {
+   "split": "config.arm64_v8a.apk",
+   "path": "lib/arm64-v8a/liblynxsecurity.so",
+   "size": 67496
+  },
+  {
+   "split": "config.arm64_v8a.apk",
+   "path": "lib/arm64-v8a/liblynxservice.so",
+   "size": 51192
+  },
+  {
+   "split": "config.arm64_v8a.apk",
+   "path": "lib/arm64-v8a/liblynxstarlight.so",
+   "size": 198640
+  },
+  {
+   "split": "config.arm64_v8a.apk",
+   "path": "lib/arm64-v8a/liblynxsuit.so",
+   "size": 2260992
+  },
+  {
+   "split": "config.arm64_v8a.apk",
+   "path": "lib/arm64-v8a/liblynxsuit2.so",
+   "size": 294912
+  },
+  {
+   "split": "config.arm64_v8a.apk",
+   "path": "lib/arm64-v8a/liblynxsuit3.so",
+   "size": 180224
+  },
+  {
+   "split": "config.arm64_v8a.apk",
+   "path": "lib/arm64-v8a/liblynxsuit4.so",
+   "size": 507904
+  },
+  {
+   "split": "config.arm64_v8a.apk",
+   "path": "lib/arm64-v8a/liblynxtrace.so",
+   "size": 51048
+  },
+  {
+   "split": "config.arm64_v8a.apk",
+   "path": "lib/arm64-v8a/liblyrax.so",
+   "size": 15853080
+  },
+  {
+   "split": "config.arm64_v8a.apk",
+   "path": "lib/arm64-v8a/libmedia.so",
+   "size": 10944512
+  },
+  {
+   "split": "config.arm64_v8a.apk",
+   "path": "lib/arm64-v8a/libmemrelief.so",
+   "size": 198720
+  },
+  {
+   "split": "config.arm64_v8a.apk",
+   "path": "lib/arm64-v8a/libmetasec_ov.so",
+   "size": 2082448
+  },
+  {
+   "split": "config.arm64_v8a.apk",
+   "path": "lib/arm64-v8a/libminizip.so",
+   "size": 84552
+  },
+  {
+   "split": "config.arm64_v8a.apk",
+   "path": "lib/arm64-v8a/libmmt.so",
+   "size": 67624
+  },
+  {
+   "split": "config.arm64_v8a.apk",
+   "path": "lib/arm64-v8a/libmonitorcollector-lib.so",
+   "size": 313984
+  },
+  {
+   "split": "config.arm64_v8a.apk",
+   "path": "lib/arm64-v8a/libnapi.so",
+   "size": 247752
+  },
+  {
+   "split": "config.arm64_v8a.apk",
+   "path": "lib/arm64-v8a/libnative-filters.so",
+   "size": 34824
+  },
+  {
+   "split": "config.arm64_v8a.apk",
+   "path": "lib/arm64-v8a/libnetecho.so",
+   "size": 18256
+  },
+  {
+   "split": "config.arm64_v8a.apk",
+   "path": "lib/arm64-v8a/libnewep.so",
+   "size": 51168
+  },
+  {
+   "split": "config.arm64_v8a.apk",
+   "path": "lib/arm64-v8a/libnpth.so",
+   "size": 206888
+  },
+  {
+   "split": "config.arm64_v8a.apk",
+   "path": "lib/arm64-v8a/libnpth_bt.so",
+   "size": 7344
+  },
+  {
+   "split": "config.arm64_v8a.apk",
+   "path": "lib/arm64-v8a/libnpth_dl.so",
+   "size": 27456
+  },
+  {
+   "split": "config.arm64_v8a.apk",
+   "path": "lib/arm64-v8a/libnpth_dumper.so",
+   "size": 90400
+  },
+  {
+   "split": "config.arm64_v8a.apk",
+   "path": "lib/arm64-v8a/libnpth_fd_tracker.so",
+   "size": 38336
+  },
+  {
+   "split": "config.arm64_v8a.apk",
+   "path": "lib/arm64-v8a/libnpth_fp_unw.so",
+   "size": 6112
+  },
+  {
+   "split": "config.arm64_v8a.apk",
+   "path": "lib/arm64-v8a/libnpth_logcat.so",
+   "size": 16856
+  },
+  {
+   "split": "config.arm64_v8a.apk",
+   "path": "lib/arm64-v8a/libnpth_ref_monitor.so",
+   "size": 28040
+  },
+  {
+   "split": "config.arm64_v8a.apk",
+   "path": "lib/arm64-v8a/libnpth_repair.so",
+   "size": 27896
+  },
+  {
+   "split": "config.arm64_v8a.apk",
+   "path": "lib/arm64-v8a/libnpth_tls_monitor.so",
+   "size": 15872
+  },
+  {
+   "split": "config.arm64_v8a.apk",
+   "path": "lib/arm64-v8a/libnpth_unw.so",
+   "size": 31440
+  },
+  {
+   "split": "config.arm64_v8a.apk",
+   "path": "lib/arm64-v8a/libnpth_unwind.so",
+   "size": 222368
+  },
+  {
+   "split": "config.arm64_v8a.apk",
+   "path": "lib/arm64-v8a/libnpth_xasan.so",
+   "size": 40688
+  },
+  {
+   "split": "config.arm64_v8a.apk",
+   "path": "lib/arm64-v8a/libnxreword.so",
+   "size": 51336
+  },
+  {
+   "split": "config.arm64_v8a.apk",
+   "path": "lib/arm64-v8a/liboecsec_ov.so",
+   "size": 1439576
+  },
+  {
+   "split": "config.arm64_v8a.apk",
+   "path": "lib/arm64-v8a/libopus.so",
+   "size": 411168
+  },
+  {
+   "split": "config.arm64_v8a.apk",
+   "path": "lib/arm64-v8a/liborbuculum.so",
+   "size": 395792
+  },
+  {
+   "split": "config.arm64_v8a.apk",
+   "path": "lib/arm64-v8a/liborbuculumadapter.so",
+   "size": 149832
+  },
+  {
+   "split": "config.arm64_v8a.apk",
+   "path": "lib/arm64-v8a/libotis_attrib.so",
+   "size": 18256
+  },
+  {
+   "split": "config.arm64_v8a.apk",
+   "path": "lib/arm64-v8a/libotisopt.so",
+   "size": 100520
+  },
+  {
+   "split": "config.arm64_v8a.apk",
+   "path": "lib/arm64-v8a/libpipo-security-sdk.so",
+   "size": 34824
+  },
+  {
+   "split": "config.arm64_v8a.apk",
+   "path": "lib/arm64-v8a/libpns_crypto.so",
+   "size": 60752
+  },
+  {
+   "split": "config.arm64_v8a.apk",
+   "path": "lib/arm64-v8a/libpns_ttmachine_adapter.so",
+   "size": 329992
+  },
+  {
+   "split": "config.arm64_v8a.apk",
+   "path": "lib/arm64-v8a/libpreload.so",
+   "size": 5821288
+  },
+  {
+   "split": "config.arm64_v8a.apk",
+   "path": "lib/arm64-v8a/libprofiler.so",
+   "size": 471600
+  },
+  {
+   "split": "config.arm64_v8a.apk",
+   "path": "lib/arm64-v8a/libpsiencrypt.so",
+   "size": 264392
+  },
+  {
+   "split": "config.arm64_v8a.apk",
+   "path": "lib/arm64-v8a/libpsp_engine.so",
+   "size": 166056
+  },
+  {
+   "split": "config.arm64_v8a.apk",
+   "path": "lib/arm64-v8a/libptyjemalloc.so",
+   "size": 117296
+  },
+  {
+   "split": "config.arm64_v8a.apk",
+   "path": "lib/arm64-v8a/libpumbaa-network.so",
+   "size": 51232
+  },
+  {
+   "split": "config.arm64_v8a.apk",
+   "path": "lib/arm64-v8a/libqmiVsyncHook.so",
+   "size": 34848
+  },
+  {
+   "split": "config.arm64_v8a.apk",
+   "path": "lib/arm64-v8a/libquick.so",
+   "size": 1952176
+  },
+  {
+   "split": "config.arm64_v8a.apk",
+   "path": "lib/arm64-v8a/libres_memory.so",
+   "size": 34928
+  },
+  {
+   "split": "config.arm64_v8a.apk",
+   "path": "lib/arm64-v8a/libresource_monitor.so",
+   "size": 116712
+  },
+  {
+   "split": "config.arm64_v8a.apk",
+   "path": "lib/arm64-v8a/libresource_psi.so",
+   "size": 34808
+  },
+  {
+   "split": "config.arm64_v8a.apk",
+   "path": "lib/arm64-v8a/librex.so",
+   "size": 968888
+  },
+  {
+   "split": "config.arm64_v8a.apk",
+   "path": "lib/arm64-v8a/libropaencrypt.so",
+   "size": 34752
+  },
+  {
+   "split": "config.arm64_v8a.apk",
+   "path": "lib/arm64-v8a/libshadowhook.so",
+   "size": 101728
+  },
+  {
+   "split": "config.arm64_v8a.apk",
+   "path": "lib/arm64-v8a/libshadowhook_nothing.so",
+   "size": 1112
+  },
+  {
+   "split": "config.arm64_v8a.apk",
+   "path": "lib/arm64-v8a/libskanda-decompressor.so",
+   "size": 18032
+  },
+  {
+   "split": "config.arm64_v8a.apk",
+   "path": "lib/arm64-v8a/libskbase.so",
+   "size": 231760
+  },
+  {
+   "split": "config.arm64_v8a.apk",
+   "path": "lib/arm64-v8a/libskity-capi.so",
+   "size": 136584
+  },
+  {
+   "split": "config.arm64_v8a.apk",
+   "path": "lib/arm64-v8a/libsliver.so",
+   "size": 83984
+  },
+  {
+   "split": "config.arm64_v8a.apk",
+   "path": "lib/arm64-v8a/libspeechengine.so",
+   "size": 18256
+  },
+  {
+   "split": "config.arm64_v8a.apk",
+   "path": "lib/arm64-v8a/libspeechsdk.so",
+   "size": 954392
+  },
+  {
+   "split": "config.arm64_v8a.apk",
+   "path": "lib/arm64-v8a/libsscronet.so",
+   "size": 5127928
+  },
+  {
+   "split": "config.arm64_v8a.apk",
+   "path": "lib/arm64-v8a/libstandalone_fileinfo.so",
+   "size": 149792
+  },
+  {
+   "split": "config.arm64_v8a.apk",
+   "path": "lib/arm64-v8a/libstarship_sdk.so",
+   "size": 1051432
+  },
+  {
+   "split": "config.arm64_v8a.apk",
+   "path": "lib/arm64-v8a/libstarship_wrapper.so",
+   "size": 67600
+  },
+  {
+   "split": "config.arm64_v8a.apk",
+   "path": "lib/arm64-v8a/libstatic-webp.so",
+   "size": 396088
+  },
+  {
+   "split": "config.arm64_v8a.apk",
+   "path": "lib/arm64-v8a/libstorage-hook.so",
+   "size": 51312
+  },
+  {
+   "split": "config.arm64_v8a.apk",
+   "path": "lib/arm64-v8a/libsysoptimizer.so",
+   "size": 395680
+  },
+  {
+   "split": "config.arm64_v8a.apk",
+   "path": "lib/arm64-v8a/libtailor.so",
+   "size": 67664
+  },
+  {
+   "split": "config.arm64_v8a.apk",
+   "path": "lib/arm64-v8a/libtt_c2pa_sdk.so",
+   "size": 3538824
+  },
+  {
+   "split": "config.arm64_v8a.apk",
+   "path": "lib/arm64-v8a/libtt_ugen_layout.so",
+   "size": 440672
+  },
+  {
+   "split": "config.arm64_v8a.apk",
+   "path": "lib/arm64-v8a/libttboringssl.so",
+   "size": 395152
+  },
+  {
+   "split": "config.arm64_v8a.apk",
+   "path": "lib/arm64-v8a/libttcrypto.so",
+   "size": 1248184
+  },
+  {
+   "split": "config.arm64_v8a.apk",
+   "path": "lib/arm64-v8a/libttdemux.so",
+   "size": 100096
+  },
+  {
+   "split": "config.arm64_v8a.apk",
+   "path": "lib/arm64-v8a/libttffmpeg.so",
+   "size": 3610760
+  },
+  {
+   "split": "config.arm64_v8a.apk",
+   "path": "lib/arm64-v8a/libttheif_dec.so",
+   "size": 542848
+  },
+  {
+   "split": "config.arm64_v8a.apk",
+   "path": "lib/arm64-v8a/libttminisnative.so",
+   "size": 83976
+  },
+  {
+   "split": "config.arm64_v8a.apk",
+   "path": "lib/arm64-v8a/libttmplayer.so",
+   "size": 4201064
+  },
+  {
+   "split": "config.arm64_v8a.apk",
+   "path": "lib/arm64-v8a/libttmverify.so",
+   "size": 17960
+  },
+  {
+   "split": "config.arm64_v8a.apk",
+   "path": "lib/arm64-v8a/libttmverifylite.so",
+   "size": 34672
+  },
+  {
+   "split": "config.arm64_v8a.apk",
+   "path": "lib/arm64-v8a/libttr.so",
+   "size": 1247480
+  },
+  {
+   "split": "config.arm64_v8a.apk",
+   "path": "lib/arm64-v8a/liburiparser.so",
+   "size": 100224
+  },
+  {
+   "split": "config.arm64_v8a.apk",
+   "path": "lib/arm64-v8a/libvcbasekit.so",
+   "size": 231416
+  },
+  {
+   "split": "config.arm64_v8a.apk",
+   "path": "lib/arm64-v8a/libvcn.so",
+   "size": 247728
+  },
+  {
+   "split": "config.arm64_v8a.apk",
+   "path": "lib/arm64-v8a/libvcnverify.so",
+   "size": 18184
+  },
+  {
+   "split": "config.arm64_v8a.apk",
+   "path": "lib/arm64-v8a/libvcnverifylite.so",
+   "size": 34640
+  },
+  {
+   "split": "config.arm64_v8a.apk",
+   "path": "lib/arm64-v8a/libvctfo.so",
+   "size": 18184
+  },
+  {
+   "split": "config.arm64_v8a.apk",
+   "path": "lib/arm64-v8a/libvegasdk.so",
+   "size": 297000
+  },
+  {
+   "split": "config.arm64_v8a.apk",
+   "path": "lib/arm64-v8a/libvideodec.so",
+   "size": 51072
+  },
+  {
+   "split": "config.arm64_v8a.apk",
+   "path": "lib/arm64-v8a/libwasm.so",
+   "size": 559104
+  },
+  {
+   "split": "config.arm64_v8a.apk",
+   "path": "lib/arm64-v8a/libwatson.so",
+   "size": 34640
+  },
+  {
+   "split": "config.arm64_v8a.apk",
+   "path": "lib/arm64-v8a/libwcdb.so",
+   "size": 681192
+  },
+  {
+   "split": "config.arm64_v8a.apk",
+   "path": "lib/arm64-v8a/libwhisper.so",
+   "size": 26144
+  },
+  {
+   "split": "config.arm64_v8a.apk",
+   "path": "lib/arm64-v8a/libworker.so",
+   "size": 297016
+  },
+  {
+   "split": "config.arm64_v8a.apk",
+   "path": "lib/arm64-v8a/libworkerv8.so",
+   "size": 67720
+  },
+  {
+   "split": "config.arm64_v8a.apk",
+   "path": "lib/arm64-v8a/libyoga.so",
+   "size": 266472
+  },
+  {
+   "split": "config.arm64_v8a.apk",
+   "path": "lib/arm64-v8a/libyuv.so",
+   "size": 214960
+  },
+  {
+   "split": "config.arm64_v8a.apk",
+   "path": "lib/arm64-v8a/libzoin.so",
+   "size": 20416
+  },
+  {
+   "split": "df_kids_mode.config.arm64_v8a.apk",
+   "path": "lib/arm64-v8a/libdex_df_kids_mode.so",
+   "size": 549407
+  },
+  {
+   "split": "df_oppo_hyperboost.config.arm64_v8a.apk",
+   "path": "lib/arm64-v8a/libdex_df_oppo_hyperboost.so",
+   "size": 99831
+  },
+  {
+   "split": "df_music_dsp.config.arm64_v8a.apk",
+   "path": "lib/arm64-v8a/libdex_df_music_dsp.so",
+   "size": 1345751
+  },
+  {
+   "split": "df_ship.config.arm64_v8a.apk",
+   "path": "lib/arm64-v8a/libEffectCreatorJni.so",
+   "size": 4475144
+  },
+  {
+   "split": "df_ship.config.arm64_v8a.apk",
+   "path": "lib/arm64-v8a/libILAMaterialSDK.so",
+   "size": 3836608
+  },
+  {
+   "split": "df_ship.config.arm64_v8a.apk",
+   "path": "lib/arm64-v8a/libLiteRt.so",
+   "size": 5392000
+  },
+  {
+   "split": "df_ship.config.arm64_v8a.apk",
+   "path": "lib/arm64-v8a/libLiteRtClGlAccelerator.so",
+   "size": 2827256
+  },
+  {
+   "split": "df_ship.config.arm64_v8a.apk",
+   "path": "lib/arm64-v8a/lib_jbmf.so",
+   "size": 149560
+  },
+  {
+   "split": "df_ship.config.arm64_v8a.apk",
+   "path": "lib/arm64-v8a/lib_jhmp.so",
+   "size": 116784
+  },
+  {
+   "split": "df_ship.config.arm64_v8a.apk",
+   "path": "lib/arm64-v8a/libagame-webengine.so",
+   "size": 1051280
+  },
+  {
+   "split": "df_ship.config.arm64_v8a.apk",
+   "path": "lib/arm64-v8a/libarcore_sdk_c.so",
+   "size": 68024
+  },
+  {
+   "split": "df_ship.config.arm64_v8a.apk",
+   "path": "lib/arm64-v8a/libarcore_sdk_jni.so",
+   "size": 100800
+  },
+  {
+   "split": "df_ship.config.arm64_v8a.apk",
+   "path": "lib/arm64-v8a/libbmf_hydra.so",
+   "size": 4656456
+  },
+  {
+   "split": "df_ship.config.arm64_v8a.apk",
+   "path": "lib/arm64-v8a/libbmf_hydra_lite.so",
+   "size": 2219864
+  },
+  {
+   "split": "df_ship.config.arm64_v8a.apk",
+   "path": "lib/arm64-v8a/libbmf_mods.so",
+   "size": 133152
+  },
+  {
+   "split": "df_ship.config.arm64_v8a.apk",
+   "path": "lib/arm64-v8a/libbmf_module_sdk.so",
+   "size": 411784
+  },
+  {
+   "split": "df_ship.config.arm64_v8a.apk",
+   "path": "lib/arm64-v8a/libbtch_collection.so",
+   "size": 396040
+  },
+  {
+   "split": "df_ship.config.arm64_v8a.apk",
+   "path": "lib/arm64-v8a/libbytennllm-jni.so",
+   "size": 149560
+  },
+  {
+   "split": "df_ship.config.arm64_v8a.apk",
+   "path": "lib/arm64-v8a/libbytennllm.so",
+   "size": 1672960
+  },
+  {
+   "split": "df_ship.config.arm64_v8a.apk",
+   "path": "lib/arm64-v8a/libclient_ai_impl_df_jni.so",
+   "size": 198712
+  },
+  {
+   "split": "df_ship.config.arm64_v8a.apk",
+   "path": "lib/arm64-v8a/libdex_df_ship.so",
+   "size": 14040349
+  },
+  {
+   "split": "df_ship.config.arm64_v8a.apk",
+   "path": "lib/arm64-v8a/libhmp.so",
+   "size": 363776
+  },
+  {
+   "split": "df_ship.config.arm64_v8a.apk",
+   "path": "lib/arm64-v8a/libjarvis-metrics.so",
+   "size": 34976
+  },
+  {
+   "split": "df_ship.config.arm64_v8a.apk",
+   "path": "lib/arm64-v8a/libjarvis-trace.so",
+   "size": 757752
+  },
+  {
+   "split": "df_ship.config.arm64_v8a.apk",
+   "path": "lib/arm64-v8a/libkrypton_plugin.so",
+   "size": 51224
+  },
+  {
+   "split": "df_ship.config.arm64_v8a.apk",
+   "path": "lib/arm64-v8a/libkrypton_sar.so",
+   "size": 428280
+  },
+  {
+   "split": "df_ship.config.arm64_v8a.apk",
+   "path": "lib/arm64-v8a/libkryptoneffect.so",
+   "size": 116720
+  },
+  {
+   "split": "df_ship.config.arm64_v8a.apk",
+   "path": "lib/arm64-v8a/libkryptonremote.so",
+   "size": 198640
+  },
+  {
+   "split": "df_ship.config.arm64_v8a.apk",
+   "path": "lib/arm64-v8a/liblitert_jni.so",
+   "size": 530776
+  },
+  {
+   "split": "df_ship.config.arm64_v8a.apk",
+   "path": "lib/arm64-v8a/libmotion.so",
+   "size": 575608
+  },
+  {
+   "split": "df_ship.config.arm64_v8a.apk",
+   "path": "lib/arm64-v8a/libnterp_blacklist.so",
+   "size": 383484
+  },
+  {
+   "split": "df_ship.config.arm64_v8a.apk",
+   "path": "lib/arm64-v8a/libonetex.so",
+   "size": 6523240
+  },
+  {
+   "split": "df_ship.config.arm64_v8a.apk",
+   "path": "lib/arm64-v8a/libreschecker.so",
+   "size": 5051952
+  },
+  {
+   "split": "df_ship.config.arm64_v8a.apk",
+   "path": "lib/arm64-v8a/libspeechepg.so",
+   "size": 18256
+  },
+  {
+   "split": "df_ship.config.arm64_v8a.apk",
+   "path": "lib/arm64-v8a/libspeechspg.so",
+   "size": 8726560
+  },
+  {
+   "split": "df_ship.config.arm64_v8a.apk",
+   "path": "lib/arm64-v8a/libtask_memory_probe.so",
+   "size": 116976
+  },
+  {
+   "split": "df_ship.config.arm64_v8a.apk",
+   "path": "lib/arm64-v8a/libug_share_sort.so",
+   "size": 510064
+  },
+  {
+   "split": "df_ship.config.arm64_v8a.apk",
+   "path": "lib/arm64-v8a/libxtrace.so",
+   "size": 51344
+  },
+  {
+   "split": "df_pns_biz.config.armeabi_v7a.apk",
+   "path": "lib/armeabi-v7a/libdex_df_pns_biz.so",
+   "size": 2371
+  },
+  {
+   "split": "df_live_cast.config.arm64_v8a.apk",
+   "path": "lib/arm64-v8a/libbat.so",
+   "size": 313392
+  },
+  {
+   "split": "df_live_cast.config.arm64_v8a.apk",
+   "path": "lib/arm64-v8a/libbytelink.so",
+   "size": 838768
+  },
+  {
+   "split": "df_live_cast.config.arm64_v8a.apk",
+   "path": "lib/arm64-v8a/libdex_df_live_cast.so",
+   "size": 2153503
+  },
+  {
+   "split": "df_live_cast.config.arm64_v8a.apk",
+   "path": "lib/arm64-v8a/libvoip.so",
+   "size": 1870064
+  },
+  {
+   "split": "df_camera_biz.config.arm64_v8a.apk",
+   "path": "lib/arm64-v8a/libdex_df_camera_biz.so",
+   "size": 13975953
+  },
+  {
+   "split": "df_live_p2p.config.arm64_v8a.apk",
+   "path": "lib/arm64-v8a/libbase_live.so",
+   "size": 1820960
+  },
+  {
+   "split": "df_live_p2p.config.arm64_v8a.apk",
+   "path": "lib/arm64-v8a/libp2plivevdp.so",
+   "size": 2466336
+  },
+  {
+   "split": "df_live_p2p.config.arm64_v8a.apk",
+   "path": "lib/arm64-v8a/libpunch.so",
+   "size": 67616
+  },
+  {
+   "split": "df_live_quic.config.arm64_v8a.apk",
+   "path": "lib/arm64-v8a/libbytevc1enc.so",
+   "size": 1274312
+  },
+  {
+   "split": "df_live_quic.config.arm64_v8a.apk",
+   "path": "lib/arm64-v8a/libttpreload.so",
+   "size": 706576
+  },
+  {
+   "split": "df_live_quic.config.arm64_v8a.apk",
+   "path": "lib/arm64-v8a/libttquic.so",
+   "size": 4803352
+  },
+  {
+   "split": "df_pipo_bnpl.config.arm64_v8a.apk",
+   "path": "lib/arm64-v8a/libdex_df_pipo_bnpl.so",
+   "size": 2913175
+  },
+  {
+   "split": "df_live_cmaf.config.arm64_v8a.apk",
+   "path": "lib/arm64-v8a/libffmpeg_dashdec.so",
+   "size": 1135400
+  },
+  {
+   "split": "df_live_cmaf.config.arm64_v8a.apk",
+   "path": "lib/arm64-v8a/libttmcmaf.so",
+   "size": 51064
+  },
+  {
+   "split": "df_ccdc_impl_ocr.config.arm64_v8a.apk",
+   "path": "lib/arm64-v8a/libBlinkCard.so",
+   "size": 2360120
+  },
+  {
+   "split": "df_ccdc_impl_ocr.config.arm64_v8a.apk",
+   "path": "lib/arm64-v8a/libdex_df_ccdc_impl_ocr.so",
+   "size": 455591
+  },
+  {
+   "split": "df_live_rtmglobal.config.arm64_v8a.apk",
+   "path": "lib/arm64-v8a/librtmglobal.so",
+   "size": 2657744
+  },
+  {
+   "split": "df_search_biz.config.arm64_v8a.apk",
+   "path": "lib/arm64-v8a/libdex_df_search_biz.so",
+   "size": 4584791
+  },
+  {
+   "split": "df_vmsdk.config.arm64_v8a.apk",
+   "path": "lib/arm64-v8a/libnapi_v8.so",
+   "size": 86016
+  },
+  {
+   "split": "df_vmsdk.config.arm64_v8a.apk",
+   "path": "lib/arm64-v8a/libv8_libfull.cr.so",
+   "size": 19543080
+  },
+  {
+   "split": "df_camera_biz.config.armeabi_v7a.apk",
+   "path": "lib/armeabi-v7a/libdex_df_camera_biz.so",
+   "size": 13975953
+  },
+  {
+   "split": "df_pipo_external_payments.config.arm64_v8a.apk",
+   "path": "lib/arm64-v8a/libdex_df_pipo_external_payments.so",
+   "size": 285319
+  },
+  {
+   "split": "df_player_optional.config.arm64_v8a.apk",
+   "path": "lib/arm64-v8a/libxaacdec.so",
+   "size": 723424
+  },
+  {
+   "split": "df_wallpaper_main.config.arm64_v8a.apk",
+   "path": "lib/arm64-v8a/libdex_df_wallpaper_main.so",
+   "size": 93347
+  },
+  {
+   "split": "df_kakao.config.armeabi_v7a.apk",
+   "path": "lib/armeabi-v7a/libdex_df_kakao.so",
+   "size": 172439
+  },
+  {
+   "split": "df_kids_mode.config.armeabi_v7a.apk",
+   "path": "lib/armeabi-v7a/libdex_df_kids_mode.so",
+   "size": 549407
+  },
+  {
+   "split": "df_im_bootfinish.config.arm64_v8a.apk",
+   "path": "lib/arm64-v8a/libdex_df_im_bootfinish.so",
+   "size": 5993479
+  },
+  {
+   "split": "df_wallpaper_main.config.armeabi_v7a.apk",
+   "path": "lib/armeabi-v7a/libdex_df_wallpaper_main.so",
+   "size": 93347
+  },
+  {
+   "split": "df_pipo_bnpl.config.armeabi_v7a.apk",
+   "path": "lib/armeabi-v7a/libdex_df_pipo_bnpl.so",
+   "size": 2913175
+  },
+  {
+   "split": "df_camera.config.arm64_v8a.apk",
+   "path": "lib/arm64-v8a/libNLEEditorJni_plugin.so",
+   "size": 1296816
+  },
+  {
+   "split": "df_camera.config.arm64_v8a.apk",
+   "path": "lib/arm64-v8a/libNLEMediaJni_plugin.so",
+   "size": 281528
+  },
+  {
+   "split": "df_camera.config.arm64_v8a.apk",
+   "path": "lib/arm64-v8a/libNLEMediaPublicJni_plugin.so",
+   "size": 1919936
+  },
+  {
+   "split": "df_camera.config.arm64_v8a.apk",
+   "path": "lib/arm64-v8a/libNLEMediaRemoteJni_plugin.so",
+   "size": 297368
+  },
+  {
+   "split": "df_camera.config.arm64_v8a.apk",
+   "path": "lib/arm64-v8a/libNLEResourcesDAVJni_plugin.so",
+   "size": 264832
+  },
+  {
+   "split": "df_camera.config.arm64_v8a.apk",
+   "path": "lib/arm64-v8a/libNLETemplateModelJni_plugin.so",
+   "size": 838128
+  },
+  {
+   "split": "df_camera.config.arm64_v8a.apk",
+   "path": "lib/arm64-v8a/libdex_df_camera.so",
+   "size": 2671
+  },
+  {
+   "split": "df_camera.config.arm64_v8a.apk",
+   "path": "lib/arm64-v8a/libeffect_plugin.so",
+   "size": 30569336
+  },
+  {
+   "split": "df_camera.config.arm64_v8a.apk",
+   "path": "lib/arm64-v8a/libjazz_plugin.so",
+   "size": 215528
+  },
+  {
+   "split": "df_camera.config.arm64_v8a.apk",
+   "path": "lib/arm64-v8a/libttvesdk_plugin.so",
+   "size": 14361928
+  },
+  {
+   "split": "df_pitaya.config.arm64_v8a.apk",
+   "path": "lib/arm64-v8a/libAndroidPitayaCore.so",
+   "size": 6226312
+  },
+  {
+   "split": "df_pitaya.config.arm64_v8a.apk",
+   "path": "lib/arm64-v8a/libBDMicroPythonVM.so",
+   "size": 494008
+  },
+  {
+   "split": "df_pitaya.config.arm64_v8a.apk",
+   "path": "lib/arm64-v8a/libBDPythonVM.so",
+   "size": 450776
+  },
+  {
+   "split": "df_pitaya.config.arm64_v8a.apk",
+   "path": "lib/arm64-v8a/libByteAIDT.so",
+   "size": 34648
+  },
+  {
+   "split": "df_pitaya.config.arm64_v8a.apk",
+   "path": "lib/arm64-v8a/libByteAINN.so",
+   "size": 51096
+  },
+  {
+   "split": "df_pitaya.config.arm64_v8a.apk",
+   "path": "lib/arm64-v8a/libCepFast.so",
+   "size": 133016
+  },
+  {
+   "split": "df_pitaya.config.arm64_v8a.apk",
+   "path": "lib/arm64-v8a/libCepProxy.so",
+   "size": 346008
+  },
+  {
+   "split": "df_pitaya.config.arm64_v8a.apk",
+   "path": "lib/arm64-v8a/libPitayaBdComponent.so",
+   "size": 100176
+  },
+  {
+   "split": "df_pitaya.config.arm64_v8a.apk",
+   "path": "lib/arm64-v8a/libPitayaTTPPolicy.so",
+   "size": 18400
+  },
+  {
+   "split": "df_pitaya.config.arm64_v8a.apk",
+   "path": "lib/arm64-v8a/libTTNativeML.so",
+   "size": 198552
+  },
+  {
+   "split": "df_pitaya.config.arm64_v8a.apk",
+   "path": "lib/arm64-v8a/libdex_df_pitaya.so",
+   "size": 247747
+  },
+  {
+   "split": "df_pitaya.config.arm64_v8a.apk",
+   "path": "lib/arm64-v8a/libfast_engine.so",
+   "size": 2054312
+  },
+  {
+   "split": "df_pitaya.config.arm64_v8a.apk",
+   "path": "lib/arm64-v8a/libpy-cv-numpycv.so",
+   "size": 5117184
+  },
+  {
+   "split": "df_pitaya.config.arm64_v8a.apk",
+   "path": "lib/arm64-v8a/libpy-numpy.so",
+   "size": 1800408
+  },
+  {
+   "split": "df_pitaya.config.arm64_v8a.apk",
+   "path": "lib/arm64-v8a/libpythonA.so",
+   "size": 2180008
+  },
+  {
+   "split": "df_live_cast.config.armeabi_v7a.apk",
+   "path": "lib/armeabi-v7a/libbat.so",
+   "size": 308872
+  },
+  {
+   "split": "df_live_cast.config.armeabi_v7a.apk",
+   "path": "lib/armeabi-v7a/libbytelink.so",
+   "size": 809144
+  },
+  {
+   "split": "df_live_cast.config.armeabi_v7a.apk",
+   "path": "lib/armeabi-v7a/libdex_df_live_cast.so",
+   "size": 2153503
+  },
+  {
+   "split": "df_live_cast.config.armeabi_v7a.apk",
+   "path": "lib/armeabi-v7a/libvoip.so",
+   "size": 1726204
+  },
+  {
+   "split": "df_gemini_nano.config.arm64_v8a.apk",
+   "path": "lib/arm64-v8a/libdex_df_gemini_nano.so",
+   "size": 492087
+  },
+  {
+   "split": "config.armeabi_v7a.apk",
+   "path": "lib/armeabi-v7a/libAGFX.so",
+   "size": 714004
+  },
+  {
+   "split": "config.armeabi_v7a.apk",
+   "path": "lib/armeabi-v7a/libAndroidPitayaProxy.so",
+   "size": 22200
+  },
+  {
+   "split": "config.armeabi_v7a.apk",
+   "path": "lib/armeabi-v7a/libArchive.so",
+   "size": 157320
+  },
+  {
+   "split": "config.armeabi_v7a.apk",
+   "path": "lib/armeabi-v7a/libByteVC1_dec.so",
+   "size": 465856
+  },
+  {
+   "split": "config.armeabi_v7a.apk",
+   "path": "lib/armeabi-v7a/libCepAST.so",
+   "size": 91776
+  },
+  {
+   "split": "config.armeabi_v7a.apk",
+   "path": "lib/armeabi-v7a/libCepAuth.so",
+   "size": 9868
+  },
+  {
+   "split": "config.armeabi_v7a.apk",
+   "path": "lib/armeabi-v7a/libCepEngine.so",
+   "size": 333520
+  },
+  {
+   "split": "config.armeabi_v7a.apk",
+   "path": "lib/armeabi-v7a/libCutSameJni.so",
+   "size": 370356
+  },
+  {
+   "split": "config.armeabi_v7a.apk",
+   "path": "lib/armeabi-v7a/libDavinciResourceJni.so",
+   "size": 743600
+  },
+  {
+   "split": "config.armeabi_v7a.apk",
+   "path": "lib/armeabi-v7a/libEffectEditorABTestJni.so",
+   "size": 71388
+  },
+  {
+   "split": "config.armeabi_v7a.apk",
+   "path": "lib/armeabi-v7a/libEffectEditorJni.so",
+   "size": 214680
+  },
+  {
+   "split": "config.armeabi_v7a.apk",
+   "path": "lib/armeabi-v7a/libEncryptor.so",
+   "size": 75348
+  },
+  {
+   "split": "config.armeabi_v7a.apk",
+   "path": "lib/armeabi-v7a/libNLEEditorJni.so",
+   "size": 972544
+  },
+  {
+   "split": "config.armeabi_v7a.apk",
+   "path": "lib/armeabi-v7a/libNLEMediaJni.so",
+   "size": 202720
+  },
+  {
+   "split": "config.armeabi_v7a.apk",
+   "path": "lib/armeabi-v7a/libNLEMediaPublicJni.so",
+   "size": 935916
+  },
+  {
+   "split": "config.armeabi_v7a.apk",
+   "path": "lib/armeabi-v7a/libNLEMediaRemoteJni.so",
+   "size": 186032
+  },
+  {
+   "split": "config.armeabi_v7a.apk",
+   "path": "lib/armeabi-v7a/libNLEResourcesDAVJni.so",
+   "size": 194408
+  },
+  {
+   "split": "config.armeabi_v7a.apk",
+   "path": "lib/armeabi-v7a/libNLETemplateModelJni.so",
+   "size": 579360
+  },
+  {
+   "split": "config.armeabi_v7a.apk",
+   "path": "lib/armeabi-v7a/libTTMStrategyCenter.so",
+   "size": 403284
+  },
+  {
+   "split": "config.armeabi_v7a.apk",
+   "path": "lib/armeabi-v7a/libTTMachineCore.so",
+   "size": 421096
+  },
+  {
+   "split": "config.armeabi_v7a.apk",
+   "path": "lib/armeabi-v7a/libalignpage.so",
+   "size": 9816
+  },
+  {
+   "split": "config.armeabi_v7a.apk",
+   "path": "lib/armeabi-v7a/libalog.so",
+   "size": 38768
+  },
+  {
+   "split": "config.armeabi_v7a.apk",
+   "path": "lib/armeabi-v7a/libandroidx.graphics.path.so",
+   "size": 7252
+  },
+  {
+   "split": "config.armeabi_v7a.apk",
+   "path": "lib/armeabi-v7a/libanimax_bytevc1.so",
+   "size": 30268
+  },
+  {
+   "split": "config.armeabi_v7a.apk",
+   "path": "lib/armeabi-v7a/libanimax_napi.so",
+   "size": 34432
+  },
+  {
+   "split": "config.armeabi_v7a.apk",
+   "path": "lib/armeabi-v7a/libanimax_textra.so",
+   "size": 42508
+  },
+  {
+   "split": "config.armeabi_v7a.apk",
+   "path": "lib/armeabi-v7a/libanrrelief.so",
+   "size": 79548
+  },
+  {
+   "split": "config.armeabi_v7a.apk",
+   "path": "lib/armeabi-v7a/libanrthanos.so",
+   "size": 34448
+  },
+  {
+   "split": "config.armeabi_v7a.apk",
+   "path": "lib/armeabi-v7a/libapplog_rust.so",
+   "size": 393428
+  },
+  {
+   "split": "config.armeabi_v7a.apk",
+   "path": "lib/armeabi-v7a/libart_sym.so",
+   "size": 129564
+  },
+  {
+   "split": "config.armeabi_v7a.apk",
+   "path": "lib/armeabi-v7a/libartlog_monitor.so",
+   "size": 75472
+  },
+  {
+   "split": "config.armeabi_v7a.apk",
+   "path": "lib/armeabi-v7a/libartshadowhook.so",
+   "size": 67236
+  },
+  {
+   "split": "config.armeabi_v7a.apk",
+   "path": "lib/armeabi-v7a/libaudio_fingerprint_sdk.so",
+   "size": 91736
+  },
+  {
+   "split": "config.armeabi_v7a.apk",
+   "path": "lib/armeabi-v7a/libaudioeffect.so",
+   "size": 3005756
+  },
+  {
+   "split": "config.armeabi_v7a.apk",
+   "path": "lib/armeabi-v7a/libavmdlbase.so",
+   "size": 2464332
+  },
+  {
+   "split": "config.armeabi_v7a.apk",
+   "path": "lib/armeabi-v7a/libavocadoguard.so",
+   "size": 120496
+  },
+  {
+   "split": "config.armeabi_v7a.apk",
+   "path": "lib/armeabi-v7a/libbach-sdk-jni.so",
+   "size": 104012
+  },
+  {
+   "split": "config.armeabi_v7a.apk",
+   "path": "lib/armeabi-v7a/libbd-install.so",
+   "size": 22608
+  },
+  {
+   "split": "config.armeabi_v7a.apk",
+   "path": "lib/armeabi-v7a/libbdheif.so",
+   "size": 63936
+  },
+  {
+   "split": "config.armeabi_v7a.apk",
+   "path": "lib/armeabi-v7a/libbdhm_native.so",
+   "size": 317712
+  },
+  {
+   "split": "config.armeabi_v7a.apk",
+   "path": "lib/armeabi-v7a/libbdmpg123.so",
+   "size": 137056
+  },
+  {
+   "split": "config.armeabi_v7a.apk",
+   "path": "lib/armeabi-v7a/libbdsword.so",
+   "size": 121460
+  },
+  {
+   "split": "config.armeabi_v7a.apk",
+   "path": "lib/armeabi-v7a/libbdvideouploader.so",
+   "size": 677660
+  },
+  {
+   "split": "config.armeabi_v7a.apk",
+   "path": "lib/armeabi-v7a/libbdzstd.so",
+   "size": 181836
+  },
+  {
+   "split": "config.armeabi_v7a.apk",
+   "path": "lib/armeabi-v7a/libbuffer.so",
+   "size": 18000
+  },
+  {
+   "split": "config.armeabi_v7a.apk",
+   "path": "lib/armeabi-v7a/libbvcparser.so",
+   "size": 34588
+  },
+  {
+   "split": "config.armeabi_v7a.apk",
+   "path": "lib/armeabi-v7a/libbyteVC2dec.so",
+   "size": 461836
+  },
+  {
+   "split": "config.armeabi_v7a.apk",
+   "path": "lib/armeabi-v7a/libbytebench.so",
+   "size": 534252
+  },
+  {
+   "split": "config.armeabi_v7a.apk",
+   "path": "lib/armeabi-v7a/libbytedt.so",
+   "size": 272344
+  },
+  {
+   "split": "config.armeabi_v7a.apk",
+   "path": "lib/armeabi-v7a/libbytehook.so",
+   "size": 41832
+  },
+  {
+   "split": "config.armeabi_v7a.apk",
+   "path": "lib/armeabi-v7a/libbytemonitor.so",
+   "size": 50868
+  },
+  {
+   "split": "config.armeabi_v7a.apk",
+   "path": "lib/armeabi-v7a/libbytenn.so",
+   "size": 2270908
+  },
+  {
+   "split": "config.armeabi_v7a.apk",
+   "path": "lib/armeabi-v7a/libbytennwrapper.so",
+   "size": 38488
+  },
+  {
+   "split": "config.armeabi_v7a.apk",
+   "path": "lib/armeabi-v7a/libbytevc0.so",
+   "size": 441780
+  },
+  {
+   "split": "config.armeabi_v7a.apk",
+   "path": "lib/armeabi-v7a/libc++_shared.so",
+   "size": 558904
+  },
+  {
+   "split": "config.armeabi_v7a.apk",
+   "path": "lib/armeabi-v7a/libconfigcenter.so",
+   "size": 136868
+  },
+  {
+   "split": "config.armeabi_v7a.apk",
+   "path": "lib/armeabi-v7a/libcybertron_base.so",
+   "size": 296596
+  },
+  {
+   "split": "config.armeabi_v7a.apk",
+   "path": "lib/armeabi-v7a/libdecoration_sdk.so",
+   "size": 289868
+  },
+  {
+   "split": "config.armeabi_v7a.apk",
+   "path": "lib/armeabi-v7a/libdelta.so",
+   "size": 13860
+  },
+  {
+   "split": "config.armeabi_v7a.apk",
+   "path": "lib/armeabi-v7a/libdex_df_im_enterchat.so",
+   "size": 1327
+  },
+  {
+   "split": "config.armeabi_v7a.apk",
+   "path": "lib/armeabi-v7a/libdex_df_livesdk_module.so",
+   "size": 1335
+  },
+  {
+   "split": "config.armeabi_v7a.apk",
+   "path": "lib/armeabi-v7a/libdex_df_social_fi.so",
+   "size": 1311
+  },
+  {
+   "split": "config.armeabi_v7a.apk",
+   "path": "lib/armeabi-v7a/libfast_engine_api.so",
+   "size": 13920
+  },
+  {
+   "split": "config.armeabi_v7a.apk",
+   "path": "lib/armeabi-v7a/libfast_engine_api_loader.so",
+   "size": 30296
+  },
+  {
+   "split": "config.armeabi_v7a.apk",
+   "path": "lib/armeabi-v7a/libfastcv.so",
+   "size": 816780
+  },
+  {
+   "split": "config.armeabi_v7a.apk",
+   "path": "lib/armeabi-v7a/libfdk-aac.so",
+   "size": 464724
+  },
+  {
+   "split": "config.armeabi_v7a.apk",
+   "path": "lib/armeabi-v7a/libfile_lock.so",
+   "size": 13904
+  },
+  {
+   "split": "config.armeabi_v7a.apk",
+   "path": "lib/armeabi-v7a/libfileprotect.so",
+   "size": 50828
+  },
+  {
+   "split": "config.armeabi_v7a.apk",
+   "path": "lib/armeabi-v7a/libflipped.so",
+   "size": 5124
+  },
+  {
+   "split": "config.armeabi_v7a.apk",
+   "path": "lib/armeabi-v7a/libflock-lib.so",
+   "size": 13936
+  },
+  {
+   "split": "config.armeabi_v7a.apk",
+   "path": "lib/armeabi-v7a/libfly-main-color-lib.so",
+   "size": 38488
+  },
+  {
+   "split": "config.armeabi_v7a.apk",
+   "path": "lib/armeabi-v7a/libforestx_native_buffer.so",
+   "size": 13904
+  },
+  {
+   "split": "config.armeabi_v7a.apk",
+   "path": "lib/armeabi-v7a/libgaia_lib.so",
+   "size": 345912
+  },
+  {
+   "split": "config.armeabi_v7a.apk",
+   "path": "lib/armeabi-v7a/libgeckox_bspatch.so",
+   "size": 86648
+  },
+  {
+   "split": "config.armeabi_v7a.apk",
+   "path": "lib/armeabi-v7a/libgifimage.so",
+   "size": 26496
+  },
+  {
+   "split": "config.armeabi_v7a.apk",
+   "path": "lib/armeabi-v7a/libgodzilla-memsponge.so",
+   "size": 26648
+  },
+  {
+   "split": "config.armeabi_v7a.apk",
+   "path": "lib/armeabi-v7a/libgodzilla-sysopt.so",
+   "size": 99988
+  },
+  {
+   "split": "config.armeabi_v7a.apk",
+   "path": "lib/armeabi-v7a/libhprof_tailor.so",
+   "size": 50320
+  },
+  {
+   "split": "config.armeabi_v7a.apk",
+   "path": "lib/armeabi-v7a/libicu.so",
+   "size": 54848
+  },
+  {
+   "split": "config.armeabi_v7a.apk",
+   "path": "lib/armeabi-v7a/libiesapplogger.so",
+   "size": 42584
+  },
+  {
+   "split": "config.armeabi_v7a.apk",
+   "path": "lib/armeabi-v7a/libimagepipeline.so",
+   "size": 165584
+  },
+  {
+   "split": "config.armeabi_v7a.apk",
+   "path": "lib/armeabi-v7a/libjato.so",
+   "size": 497768
+  },
+  {
+   "split": "config.armeabi_v7a.apk",
+   "path": "lib/armeabi-v7a/libjazz.so",
+   "size": 128752
+  },
+  {
+   "split": "config.armeabi_v7a.apk",
+   "path": "lib/armeabi-v7a/libjnidispatch.so",
+   "size": 116344
+  },
+  {
+   "split": "config.armeabi_v7a.apk",
+   "path": "lib/armeabi-v7a/libjson_opt.so",
+   "size": 21012
+  },
+  {
+   "split": "config.armeabi_v7a.apk",
+   "path": "lib/armeabi-v7a/libkeva.so",
+   "size": 231740
+  },
+  {
+   "split": "config.armeabi_v7a.apk",
+   "path": "lib/armeabi-v7a/libkomprese-decompressor.so",
+   "size": 16904
+  },
+  {
+   "split": "config.armeabi_v7a.apk",
+   "path": "lib/armeabi-v7a/liblens.so",
+   "size": 1346556
+  },
+  {
+   "split": "config.armeabi_v7a.apk",
+   "path": "lib/armeabi-v7a/liblink_mic_sdk.so",
+   "size": 2310432
+  },
+  {
+   "split": "config.armeabi_v7a.apk",
+   "path": "lib/armeabi-v7a/liblynx_krypton.so",
+   "size": 30268
+  },
+  {
+   "split": "config.armeabi_v7a.apk",
+   "path": "lib/armeabi-v7a/liblynx_service_api.so",
+   "size": 22076
+  },
+  {
+   "split": "config.armeabi_v7a.apk",
+   "path": "lib/armeabi-v7a/liblynx_text_service.so",
+   "size": 50944
+  },
+  {
+   "split": "config.armeabi_v7a.apk",
+   "path": "lib/armeabi-v7a/liblynx_v8_bridge.so",
+   "size": 67260
+  },
+  {
+   "split": "config.armeabi_v7a.apk",
+   "path": "lib/armeabi-v7a/liblynxbase.so",
+   "size": 161676
+  },
+  {
+   "split": "config.armeabi_v7a.apk",
+   "path": "lib/armeabi-v7a/liblynxgfx.so",
+   "size": 58956
+  },
+  {
+   "split": "config.armeabi_v7a.apk",
+   "path": "lib/armeabi-v7a/liblynxsecurity.so",
+   "size": 42596
+  },
+  {
+   "split": "config.armeabi_v7a.apk",
+   "path": "lib/armeabi-v7a/liblynxservice.so",
+   "size": 13888
+  },
+  {
+   "split": "config.armeabi_v7a.apk",
+   "path": "lib/armeabi-v7a/liblynxstarlight.so",
+   "size": 136764
+  },
+  {
+   "split": "config.armeabi_v7a.apk",
+   "path": "lib/armeabi-v7a/liblynxsuit.so",
+   "size": 2326528
+  },
+  {
+   "split": "config.armeabi_v7a.apk",
+   "path": "lib/armeabi-v7a/liblynxsuit2.so",
+   "size": 278528
+  },
+  {
+   "split": "config.armeabi_v7a.apk",
+   "path": "lib/armeabi-v7a/liblynxsuit3.so",
+   "size": 180224
+  },
+  {
+   "split": "config.armeabi_v7a.apk",
+   "path": "lib/armeabi-v7a/liblynxsuit4.so",
+   "size": 475136
+  },
+  {
+   "split": "config.armeabi_v7a.apk",
+   "path": "lib/armeabi-v7a/liblynxtrace.so",
+   "size": 17984
+  },
+  {
+   "split": "config.armeabi_v7a.apk",
+   "path": "lib/armeabi-v7a/liblyrax.so",
+   "size": 10697652
+  },
+  {
+   "split": "config.armeabi_v7a.apk",
+   "path": "lib/armeabi-v7a/libmedia.so",
+   "size": 11829248
+  },
+  {
+   "split": "config.armeabi_v7a.apk",
+   "path": "lib/armeabi-v7a/libmemrelief.so",
+   "size": 104028
+  },
+  {
+   "split": "config.armeabi_v7a.apk",
+   "path": "lib/armeabi-v7a/libmetasec_ov.so",
+   "size": 1308760
+  },
+  {
+   "split": "config.armeabi_v7a.apk",
+   "path": "lib/armeabi-v7a/libminizip.so",
+   "size": 63520
+  },
+  {
+   "split": "config.armeabi_v7a.apk",
+   "path": "lib/armeabi-v7a/libmmt.so",
+   "size": 54868
+  },
+  {
+   "split": "config.armeabi_v7a.apk",
+   "path": "lib/armeabi-v7a/libmonitorcollector-lib.so",
+   "size": 198632
+  },
+  {
+   "split": "config.armeabi_v7a.apk",
+   "path": "lib/armeabi-v7a/libnapi.so",
+   "size": 149076
+  },
+  {
+   "split": "config.armeabi_v7a.apk",
+   "path": "lib/armeabi-v7a/libnative-filters.so",
+   "size": 13944
+  },
+  {
+   "split": "config.armeabi_v7a.apk",
+   "path": "lib/armeabi-v7a/libnetecho.so",
+   "size": 22144
+  },
+  {
+   "split": "config.armeabi_v7a.apk",
+   "path": "lib/armeabi-v7a/libnewep.so",
+   "size": 26108
+  },
+  {
+   "split": "config.armeabi_v7a.apk",
+   "path": "lib/armeabi-v7a/libnpth.so",
+   "size": 122416
+  },
+  {
+   "split": "config.armeabi_v7a.apk",
+   "path": "lib/armeabi-v7a/libnpth_bt.so",
+   "size": 5312
+  },
+  {
+   "split": "config.armeabi_v7a.apk",
+   "path": "lib/armeabi-v7a/libnpth_dl.so",
+   "size": 24380
+  },
+  {
+   "split": "config.armeabi_v7a.apk",
+   "path": "lib/armeabi-v7a/libnpth_dumper.so",
+   "size": 61592
+  },
+  {
+   "split": "config.armeabi_v7a.apk",
+   "path": "lib/armeabi-v7a/libnpth_fd_tracker.so",
+   "size": 24292
+  },
+  {
+   "split": "config.armeabi_v7a.apk",
+   "path": "lib/armeabi-v7a/libnpth_logcat.so",
+   "size": 15788
+  },
+  {
+   "split": "config.armeabi_v7a.apk",
+   "path": "lib/armeabi-v7a/libnpth_ref_monitor.so",
+   "size": 19960
+  },
+  {
+   "split": "config.armeabi_v7a.apk",
+   "path": "lib/armeabi-v7a/libnpth_repair.so",
+   "size": 21004
+  },
+  {
+   "split": "config.armeabi_v7a.apk",
+   "path": "lib/armeabi-v7a/libnpth_tls_monitor.so",
+   "size": 11840
+  },
+  {
+   "split": "config.armeabi_v7a.apk",
+   "path": "lib/armeabi-v7a/libnpth_unw.so",
+   "size": 25276
+  },
+  {
+   "split": "config.armeabi_v7a.apk",
+   "path": "lib/armeabi-v7a/libnpth_unwind.so",
+   "size": 150960
+  },
+  {
+   "split": "config.armeabi_v7a.apk",
+   "path": "lib/armeabi-v7a/libnpth_xasan.so",
+   "size": 2852
+  },
+  {
+   "split": "config.armeabi_v7a.apk",
+   "path": "lib/armeabi-v7a/libnxreword.so",
+   "size": 26304
+  },
+  {
+   "split": "config.armeabi_v7a.apk",
+   "path": "lib/armeabi-v7a/liboecsec_ov.so",
+   "size": 933688
+  },
+  {
+   "split": "config.armeabi_v7a.apk",
+   "path": "lib/armeabi-v7a/libopus.so",
+   "size": 366144
+  },
+  {
+   "split": "config.armeabi_v7a.apk",
+   "path": "lib/armeabi-v7a/liborbuculum.so",
+   "size": 272240
+  },
+  {
+   "split": "config.armeabi_v7a.apk",
+   "path": "lib/armeabi-v7a/liborbuculumadapter.so",
+   "size": 87840
+  },
+  {
+   "split": "config.armeabi_v7a.apk",
+   "path": "lib/armeabi-v7a/libotis_attrib.so",
+   "size": 9764
+  },
+  {
+   "split": "config.armeabi_v7a.apk",
+   "path": "lib/armeabi-v7a/libotisopt.so",
+   "size": 34472
+  },
+  {
+   "split": "config.armeabi_v7a.apk",
+   "path": "lib/armeabi-v7a/libpipo-security-sdk.so",
+   "size": 26284
+  },
+  {
+   "split": "config.armeabi_v7a.apk",
+   "path": "lib/armeabi-v7a/libpns_crypto.so",
+   "size": 46156
+  },
+  {
+   "split": "config.armeabi_v7a.apk",
+   "path": "lib/armeabi-v7a/libpns_ttmachine_adapter.so",
+   "size": 223104
+  },
+  {
+   "split": "config.armeabi_v7a.apk",
+   "path": "lib/armeabi-v7a/libpreload.so",
+   "size": 4234388
+  },
+  {
+   "split": "config.armeabi_v7a.apk",
+   "path": "lib/armeabi-v7a/libprofiler.so",
+   "size": 275460
+  },
+  {
+   "split": "config.armeabi_v7a.apk",
+   "path": "lib/armeabi-v7a/libpsiencrypt.so",
+   "size": 231128
+  },
+  {
+   "split": "config.armeabi_v7a.apk",
+   "path": "lib/armeabi-v7a/libpsp_engine.so",
+   "size": 108172
+  },
+  {
+   "split": "config.armeabi_v7a.apk",
+   "path": "lib/armeabi-v7a/libptyjemalloc.so",
+   "size": 75644
+  },
+  {
+   "split": "config.armeabi_v7a.apk",
+   "path": "lib/armeabi-v7a/libpumbaa-network.so",
+   "size": 26200
+  },
+  {
+   "split": "config.armeabi_v7a.apk",
+   "path": "lib/armeabi-v7a/libqmiVsyncHook.so",
+   "size": 18008
+  },
+  {
+   "split": "config.armeabi_v7a.apk",
+   "path": "lib/armeabi-v7a/libquick.so",
+   "size": 477620
+  },
+  {
+   "split": "config.armeabi_v7a.apk",
+   "path": "lib/armeabi-v7a/libres_memory.so",
+   "size": 22104
+  },
+  {
+   "split": "config.armeabi_v7a.apk",
+   "path": "lib/armeabi-v7a/libresource_monitor.so",
+   "size": 71400
+  },
+  {
+   "split": "config.armeabi_v7a.apk",
+   "path": "lib/armeabi-v7a/libresource_psi.so",
+   "size": 26280
+  },
+  {
+   "split": "config.armeabi_v7a.apk",
+   "path": "lib/armeabi-v7a/librex.so",
+   "size": 976668
+  },
+  {
+   "split": "config.armeabi_v7a.apk",
+   "path": "lib/armeabi-v7a/libropaencrypt.so",
+   "size": 26296
+  },
+  {
+   "split": "config.armeabi_v7a.apk",
+   "path": "lib/armeabi-v7a/libshadowhook.so",
+   "size": 79080
+  },
+  {
+   "split": "config.armeabi_v7a.apk",
+   "path": "lib/armeabi-v7a/libshadowhook_nothing.so",
+   "size": 704
+  },
+  {
+   "split": "config.armeabi_v7a.apk",
+   "path": "lib/armeabi-v7a/libskanda-decompressor.so",
+   "size": 13804
+  },
+  {
+   "split": "config.armeabi_v7a.apk",
+   "path": "lib/armeabi-v7a/libskbase.so",
+   "size": 157464
+  },
+  {
+   "split": "config.armeabi_v7a.apk",
+   "path": "lib/armeabi-v7a/libskity-capi.so",
+   "size": 99904
+  },
+  {
+   "split": "config.armeabi_v7a.apk",
+   "path": "lib/armeabi-v7a/libsliver.so",
+   "size": 87720
+  },
+  {
+   "split": "config.armeabi_v7a.apk",
+   "path": "lib/armeabi-v7a/libspeechengine.so",
+   "size": 22104
+  },
+  {
+   "split": "config.armeabi_v7a.apk",
+   "path": "lib/armeabi-v7a/libspeechsdk.so",
+   "size": 617104
+  },
+  {
+   "split": "config.armeabi_v7a.apk",
+   "path": "lib/armeabi-v7a/libsscronet.so",
+   "size": 3545012
+  },
+  {
+   "split": "config.armeabi_v7a.apk",
+   "path": "lib/armeabi-v7a/libstandalone_fileinfo.so",
+   "size": 112440
+  },
+  {
+   "split": "config.armeabi_v7a.apk",
+   "path": "lib/armeabi-v7a/libstarship_sdk.so",
+   "size": 718912
+  },
+  {
+   "split": "config.armeabi_v7a.apk",
+   "path": "lib/armeabi-v7a/libstarship_wrapper.so",
+   "size": 46752
+  },
+  {
+   "split": "config.armeabi_v7a.apk",
+   "path": "lib/armeabi-v7a/libstatic-webp.so",
+   "size": 329740
+  },
+  {
+   "split": "config.armeabi_v7a.apk",
+   "path": "lib/armeabi-v7a/libstorage-hook.so",
+   "size": 34448
+  },
+  {
+   "split": "config.armeabi_v7a.apk",
+   "path": "lib/armeabi-v7a/libsysoptimizer.so",
+   "size": 378764
+  },
+  {
+   "split": "config.armeabi_v7a.apk",
+   "path": "lib/armeabi-v7a/libtailor.so",
+   "size": 34420
+  },
+  {
+   "split": "config.armeabi_v7a.apk",
+   "path": "lib/armeabi-v7a/libtt_c2pa_sdk.so",
+   "size": 2679368
+  },
+  {
+   "split": "config.armeabi_v7a.apk",
+   "path": "lib/armeabi-v7a/libtt_ugen_layout.so",
+   "size": 342084
+  },
+  {
+   "split": "config.armeabi_v7a.apk",
+   "path": "lib/armeabi-v7a/libttboringssl.so",
+   "size": 251572
+  },
+  {
+   "split": "config.armeabi_v7a.apk",
+   "path": "lib/armeabi-v7a/libttcrypto.so",
+   "size": 833832
+  },
+  {
+   "split": "config.armeabi_v7a.apk",
+   "path": "lib/armeabi-v7a/libttdemux.so",
+   "size": 71352
+  },
+  {
+   "split": "config.armeabi_v7a.apk",
+   "path": "lib/armeabi-v7a/libttffmpeg.so",
+   "size": 2656080
+  },
+  {
+   "split": "config.armeabi_v7a.apk",
+   "path": "lib/armeabi-v7a/libttheif_dec.so",
+   "size": 354088
+  },
+  {
+   "split": "config.armeabi_v7a.apk",
+   "path": "lib/armeabi-v7a/libttminisnative.so",
+   "size": 46396
+  },
+  {
+   "split": "config.armeabi_v7a.apk",
+   "path": "lib/armeabi-v7a/libttmplayer.so",
+   "size": 2822380
+  },
+  {
+   "split": "config.armeabi_v7a.apk",
+   "path": "lib/armeabi-v7a/libttmverify.so",
+   "size": 13748
+  },
+  {
+   "split": "config.armeabi_v7a.apk",
+   "path": "lib/armeabi-v7a/libttmverifylite.so",
+   "size": 17956
+  },
+  {
+   "split": "config.armeabi_v7a.apk",
+   "path": "lib/armeabi-v7a/libttr.so",
+   "size": 1029960
+  },
+  {
+   "split": "config.armeabi_v7a.apk",
+   "path": "lib/armeabi-v7a/liburiparser.so",
+   "size": 75376
+  },
+  {
+   "split": "config.armeabi_v7a.apk",
+   "path": "lib/armeabi-v7a/libvcbasekit.so",
+   "size": 161532
+  },
+  {
+   "split": "config.armeabi_v7a.apk",
+   "path": "lib/armeabi-v7a/libvcn.so",
+   "size": 136844
+  },
+  {
+   "split": "config.armeabi_v7a.apk",
+   "path": "lib/armeabi-v7a/libvcnverify.so",
+   "size": 9720
+  },
+  {
+   "split": "config.armeabi_v7a.apk",
+   "path": "lib/armeabi-v7a/libvcnverifylite.so",
+   "size": 13860
+  },
+  {
+   "split": "config.armeabi_v7a.apk",
+   "path": "lib/armeabi-v7a/libvctfo.so",
+   "size": 13904
+  },
+  {
+   "split": "config.armeabi_v7a.apk",
+   "path": "lib/armeabi-v7a/libvegasdk.so",
+   "size": 194136
+  },
+  {
+   "split": "config.armeabi_v7a.apk",
+   "path": "lib/armeabi-v7a/libvideodec.so",
+   "size": 38560
+  },
+  {
+   "split": "config.armeabi_v7a.apk",
+   "path": "lib/armeabi-v7a/libwasm.so",
+   "size": 390832
+  },
+  {
+   "split": "config.armeabi_v7a.apk",
+   "path": "lib/armeabi-v7a/libwatson.so",
+   "size": 26200
+  },
+  {
+   "split": "config.armeabi_v7a.apk",
+   "path": "lib/armeabi-v7a/libwcdb.so",
+   "size": 488792
+  },
+  {
+   "split": "config.armeabi_v7a.apk",
+   "path": "lib/armeabi-v7a/libwhisper.so",
+   "size": 38464
+  },
+  {
+   "split": "config.armeabi_v7a.apk",
+   "path": "lib/armeabi-v7a/libworker.so",
+   "size": 161344
+  },
+  {
+   "split": "config.armeabi_v7a.apk",
+   "path": "lib/armeabi-v7a/libworkerv8.so",
+   "size": 30256
+  },
+  {
+   "split": "config.armeabi_v7a.apk",
+   "path": "lib/armeabi-v7a/libyoga.so",
+   "size": 141992
+  },
+  {
+   "split": "config.armeabi_v7a.apk",
+   "path": "lib/armeabi-v7a/libyuv.so",
+   "size": 157472
+  },
+  {
+   "split": "config.armeabi_v7a.apk",
+   "path": "lib/armeabi-v7a/libzoin.so",
+   "size": 16444
+  },
+  {
+   "split": "df_transsion.config.arm64_v8a.apk",
+   "path": "lib/arm64-v8a/libdex_df_transsion.so",
+   "size": 2619
+  },
+  {
+   "split": "df_m2_player_combo.config.arm64_v8a.apk",
+   "path": "lib/arm64-v8a/libpreload-plugin.so",
+   "size": 18184
+  },
+  {
+   "split": "df_m2_player_combo.config.arm64_v8a.apk",
+   "path": "lib/arm64-v8a/libttmediaiocore_plugin.so",
+   "size": 18184
+  },
+  {
+   "split": "df_m2_player_combo.config.arm64_v8a.apk",
+   "path": "lib/arm64-v8a/libttmplayer-plugin.so",
+   "size": 34872
+  },
+  {
+   "split": "df_live_rtmglobal.config.armeabi_v7a.apk",
+   "path": "lib/armeabi-v7a/librtmglobal.so",
+   "size": 1669400
+  },
+  {
+   "split": "df_player.config.arm64_v8a.apk",
+   "path": "lib/arm64-v8a/libavmdlp2pv2.so",
+   "size": 3229928
+  },
+  {
+   "split": "df_player.config.arm64_v8a.apk",
+   "path": "lib/arm64-v8a/libdex_df_player.so",
+   "size": 1799
+  },
+  {
+   "split": "df_gemini_nano.config.armeabi_v7a.apk",
+   "path": "lib/armeabi-v7a/libdex_df_gemini_nano.so",
+   "size": 492087
+  },
+  {
+   "split": "df_search_biz.config.armeabi_v7a.apk",
+   "path": "lib/armeabi-v7a/libdex_df_search_biz.so",
+   "size": 4584791
+  },
+  {
+   "split": "df_player_optional.config.armeabi_v7a.apk",
+   "path": "lib/armeabi-v7a/libxaacdec.so",
+   "size": 546584
+  },
+  {
+   "split": "df_vmsdk.config.armeabi_v7a.apk",
+   "path": "lib/armeabi-v7a/libnapi_v8.so",
+   "size": 43532
+  },
+  {
+   "split": "df_vmsdk.config.armeabi_v7a.apk",
+   "path": "lib/armeabi-v7a/libv8_libfull.cr.so",
+   "size": 13018904
+  },
+  {
+   "split": "df_m2_player_combo.config.armeabi_v7a.apk",
+   "path": "lib/armeabi-v7a/libpreload-plugin.so",
+   "size": 13912
+  },
+  {
+   "split": "df_m2_player_combo.config.armeabi_v7a.apk",
+   "path": "lib/armeabi-v7a/libttmediaiocore_plugin.so",
+   "size": 13916
+  },
+  {
+   "split": "df_m2_player_combo.config.armeabi_v7a.apk",
+   "path": "lib/armeabi-v7a/libttmplayer-plugin.so",
+   "size": 18104
+  },
+  {
+   "split": "df_ccdc_impl_ocr.config.armeabi_v7a.apk",
+   "path": "lib/armeabi-v7a/libBlinkCard.so",
+   "size": 1882060
+  },
+  {
+   "split": "df_ccdc_impl_ocr.config.armeabi_v7a.apk",
+   "path": "lib/armeabi-v7a/libdex_df_ccdc_impl_ocr.so",
+   "size": 455591
+  },
+  {
+   "split": "df_im_bootfinish.config.armeabi_v7a.apk",
+   "path": "lib/armeabi-v7a/libdex_df_im_bootfinish.so",
+   "size": 5993479
+  },
+  {
+   "split": "df_line.config.armeabi_v7a.apk",
+   "path": "lib/armeabi-v7a/libdex_df_line.so",
+   "size": 59319
+  },
+  {
+   "split": "df_live_cmaf.config.armeabi_v7a.apk",
+   "path": "lib/armeabi-v7a/libffmpeg_dashdec.so",
+   "size": 1084736
+  },
+  {
+   "split": "df_live_cmaf.config.armeabi_v7a.apk",
+   "path": "lib/armeabi-v7a/libttmcmaf.so",
+   "size": 34404
+  },
+  {
+   "split": "df_location.config.armeabi_v7a.apk",
+   "path": "lib/armeabi-v7a/libdex_df_location.so",
+   "size": 177639
+  },
+  {
+   "split": "df_location.config.armeabi_v7a.apk",
+   "path": "lib/armeabi-v7a/libh3-java.so",
+   "size": 116312
+  },
+  {
+   "split": "df_live_p2p.config.armeabi_v7a.apk",
+   "path": "lib/armeabi-v7a/libbase_live.so",
+   "size": 1787732
+  },
+  {
+   "split": "df_live_p2p.config.armeabi_v7a.apk",
+   "path": "lib/armeabi-v7a/libp2plivevdp.so",
+   "size": 2327192
+  },
+  {
+   "split": "df_live_p2p.config.armeabi_v7a.apk",
+   "path": "lib/armeabi-v7a/libpunch.so",
+   "size": 50816
+  },
+  {
+   "split": "df_live_quic.config.armeabi_v7a.apk",
+   "path": "lib/armeabi-v7a/libbytevc1enc.so",
+   "size": 961388
+  },
+  {
+   "split": "df_live_quic.config.armeabi_v7a.apk",
+   "path": "lib/armeabi-v7a/libttpreload.so",
+   "size": 468688
+  },
+  {
+   "split": "df_live_quic.config.armeabi_v7a.apk",
+   "path": "lib/armeabi-v7a/libttquic.so",
+   "size": 3320060
+  },
+  {
+   "split": "df_music_dsp.config.armeabi_v7a.apk",
+   "path": "lib/armeabi-v7a/libdex_df_music_dsp.so",
+   "size": 1345751
+  },
+  {
+   "split": "df_ttwebview.config.arm64_v8a.apk",
+   "path": "lib/arm64-v8a/libdex_df_ttwebview.so",
+   "size": 73499
+  },
+  {
+   "split": "df_pitaya.config.armeabi_v7a.apk",
+   "path": "lib/armeabi-v7a/libAndroidPitayaCore.so",
+   "size": 4539968
+  },
+  {
+   "split": "df_pitaya.config.armeabi_v7a.apk",
+   "path": "lib/armeabi-v7a/libBDMicroPythonVM.so",
+   "size": 358312
+  },
+  {
+   "split": "df_pitaya.config.armeabi_v7a.apk",
+   "path": "lib/armeabi-v7a/libBDPythonVM.so",
+   "size": 328492
+  },
+  {
+   "split": "df_pitaya.config.armeabi_v7a.apk",
+   "path": "lib/armeabi-v7a/libByteAIDT.so",
+   "size": 17964
+  },
+  {
+   "split": "df_pitaya.config.armeabi_v7a.apk",
+   "path": "lib/armeabi-v7a/libByteAINN.so",
+   "size": 34392
+  },
+  {
+   "split": "df_pitaya.config.armeabi_v7a.apk",
+   "path": "lib/armeabi-v7a/libCepFast.so",
+   "size": 83544
+  },
+  {
+   "split": "df_pitaya.config.armeabi_v7a.apk",
+   "path": "lib/armeabi-v7a/libCepProxy.so",
+   "size": 235136
+  },
+  {
+   "split": "df_pitaya.config.armeabi_v7a.apk",
+   "path": "lib/armeabi-v7a/libPitayaBdComponent.so",
+   "size": 63012
+  },
+  {
+   "split": "df_pitaya.config.armeabi_v7a.apk",
+   "path": "lib/armeabi-v7a/libPitayaTTPPolicy.so",
+   "size": 9868
+  },
+  {
+   "split": "df_pitaya.config.armeabi_v7a.apk",
+   "path": "lib/armeabi-v7a/libTTNativeML.so",
+   "size": 136832
+  },
+  {
+   "split": "df_pitaya.config.armeabi_v7a.apk",
+   "path": "lib/armeabi-v7a/libdex_df_pitaya.so",
+   "size": 247747
+  },
+  {
+   "split": "df_pitaya.config.armeabi_v7a.apk",
+   "path": "lib/armeabi-v7a/libfast_engine.so",
+   "size": 1442048
+  },
+  {
+   "split": "df_pitaya.config.armeabi_v7a.apk",
+   "path": "lib/armeabi-v7a/libpy-cv-numpycv.so",
+   "size": 3585320
+  },
+  {
+   "split": "df_pitaya.config.armeabi_v7a.apk",
+   "path": "lib/armeabi-v7a/libpy-numpy.so",
+   "size": 1204108
+  },
+  {
+   "split": "df_pitaya.config.armeabi_v7a.apk",
+   "path": "lib/armeabi-v7a/libpythonA.so",
+   "size": 1476360
+  },
+  {
+   "split": "df_player.config.armeabi_v7a.apk",
+   "path": "lib/armeabi-v7a/libavmdlp2pv2.so",
+   "size": 2283284
+  },
+  {
+   "split": "df_player.config.armeabi_v7a.apk",
+   "path": "lib/armeabi-v7a/libdex_df_player.so",
+   "size": 1799
+  },
+  {
+   "split": "df_ship.config.armeabi_v7a.apk",
+   "path": "lib/armeabi-v7a/libEffectCreatorJni.so",
+   "size": 3233536
+  },
+  {
+   "split": "df_ship.config.armeabi_v7a.apk",
+   "path": "lib/armeabi-v7a/libILAMaterialSDK.so",
+   "size": 2848724
+  },
+  {
+   "split": "df_ship.config.armeabi_v7a.apk",
+   "path": "lib/armeabi-v7a/libLiteRt.so",
+   "size": 3536120
+  },
+  {
+   "split": "df_ship.config.armeabi_v7a.apk",
+   "path": "lib/armeabi-v7a/libLiteRtClGlAccelerator.so",
+   "size": 1988248
+  },
+  {
+   "split": "df_ship.config.armeabi_v7a.apk",
+   "path": "lib/armeabi-v7a/lib_jbmf.so",
+   "size": 91684
+  },
+  {
+   "split": "df_ship.config.armeabi_v7a.apk",
+   "path": "lib/armeabi-v7a/lib_jhmp.so",
+   "size": 71204
+  },
+  {
+   "split": "df_ship.config.armeabi_v7a.apk",
+   "path": "lib/armeabi-v7a/libagame-webengine.so",
+   "size": 776024
+  },
+  {
+   "split": "df_ship.config.armeabi_v7a.apk",
+   "path": "lib/armeabi-v7a/libarcore_sdk_c.so",
+   "size": 50828
+  },
+  {
+   "split": "df_ship.config.armeabi_v7a.apk",
+   "path": "lib/armeabi-v7a/libarcore_sdk_jni.so",
+   "size": 63104
+  },
+  {
+   "split": "df_ship.config.armeabi_v7a.apk",
+   "path": "lib/armeabi-v7a/libbmf_hydra.so",
+   "size": 3717848
+  },
+  {
+   "split": "df_ship.config.armeabi_v7a.apk",
+   "path": "lib/armeabi-v7a/libbmf_hydra_lite.so",
+   "size": 1834388
+  },
+  {
+   "split": "df_ship.config.armeabi_v7a.apk",
+   "path": "lib/armeabi-v7a/libbmf_mods.so",
+   "size": 104024
+  },
+  {
+   "split": "df_ship.config.armeabi_v7a.apk",
+   "path": "lib/armeabi-v7a/libbmf_module_sdk.so",
+   "size": 243384
+  },
+  {
+   "split": "df_ship.config.armeabi_v7a.apk",
+   "path": "lib/armeabi-v7a/libbtch_collection.so",
+   "size": 280744
+  },
+  {
+   "split": "df_ship.config.armeabi_v7a.apk",
+   "path": "lib/armeabi-v7a/libbytennllm-jni.so",
+   "size": 95844
+  },
+  {
+   "split": "df_ship.config.armeabi_v7a.apk",
+   "path": "lib/armeabi-v7a/libbytennllm.so",
+   "size": 1316532
+  },
+  {
+   "split": "df_ship.config.armeabi_v7a.apk",
+   "path": "lib/armeabi-v7a/libclient_ai_impl_df_jni.so",
+   "size": 153228
+  },
+  {
+   "split": "df_ship.config.armeabi_v7a.apk",
+   "path": "lib/armeabi-v7a/libdex_df_ship.so",
+   "size": 14040349
+  },
+  {
+   "split": "df_ship.config.armeabi_v7a.apk",
+   "path": "lib/armeabi-v7a/libhmp.so",
+   "size": 227872
+  },
+  {
+   "split": "df_ship.config.armeabi_v7a.apk",
+   "path": "lib/armeabi-v7a/libjarvis-metrics.so",
+   "size": 30464
+  },
+  {
+   "split": "df_ship.config.armeabi_v7a.apk",
+   "path": "lib/armeabi-v7a/libkrypton_plugin.so",
+   "size": 22096
+  },
+  {
+   "split": "df_ship.config.armeabi_v7a.apk",
+   "path": "lib/armeabi-v7a/libkrypton_sar.so",
+   "size": 263868
+  },
+  {
+   "split": "df_ship.config.armeabi_v7a.apk",
+   "path": "lib/armeabi-v7a/libkryptoneffect.so",
+   "size": 71232
+  },
+  {
+   "split": "df_ship.config.armeabi_v7a.apk",
+   "path": "lib/armeabi-v7a/libkryptonremote.so",
+   "size": 169536
+  },
+  {
+   "split": "df_ship.config.armeabi_v7a.apk",
+   "path": "lib/armeabi-v7a/liblitert_jni.so",
+   "size": 324108
+  },
+  {
+   "split": "df_ship.config.armeabi_v7a.apk",
+   "path": "lib/armeabi-v7a/libmotion.so",
+   "size": 325264
+  },
+  {
+   "split": "df_ship.config.armeabi_v7a.apk",
+   "path": "lib/armeabi-v7a/libnterp_blacklist.so",
+   "size": 383484
+  },
+  {
+   "split": "df_ship.config.armeabi_v7a.apk",
+   "path": "lib/armeabi-v7a/libonetex.so",
+   "size": 4658980
+  },
+  {
+   "split": "df_ship.config.armeabi_v7a.apk",
+   "path": "lib/armeabi-v7a/libreschecker.so",
+   "size": 5983920
+  },
+  {
+   "split": "df_ship.config.armeabi_v7a.apk",
+   "path": "lib/armeabi-v7a/libspeechepg.so",
+   "size": 22104
+  },
+  {
+   "split": "df_ship.config.armeabi_v7a.apk",
+   "path": "lib/armeabi-v7a/libspeechspg.so",
+   "size": 6564808
+  },
+  {
+   "split": "df_ship.config.armeabi_v7a.apk",
+   "path": "lib/armeabi-v7a/libtask_memory_probe.so",
+   "size": 83712
+  },
+  {
+   "split": "df_ship.config.armeabi_v7a.apk",
+   "path": "lib/armeabi-v7a/libug_share_sort.so",
+   "size": 513716
+  },
+  {
+   "split": "df_ship.config.armeabi_v7a.apk",
+   "path": "lib/armeabi-v7a/libxtrace.so",
+   "size": 34548
+  },
+  {
+   "split": "df_camera.config.armeabi_v7a.apk",
+   "path": "lib/armeabi-v7a/libNLEEditorJni_plugin.so",
+   "size": 984832
+  },
+  {
+   "split": "df_camera.config.armeabi_v7a.apk",
+   "path": "lib/armeabi-v7a/libNLEMediaJni_plugin.so",
+   "size": 198624
+  },
+  {
+   "split": "df_camera.config.armeabi_v7a.apk",
+   "path": "lib/armeabi-v7a/libNLEMediaPublicJni_plugin.so",
+   "size": 1406932
+  },
+  {
+   "split": "df_camera.config.armeabi_v7a.apk",
+   "path": "lib/armeabi-v7a/libNLEMediaRemoteJni_plugin.so",
+   "size": 194224
+  },
+  {
+   "split": "df_camera.config.armeabi_v7a.apk",
+   "path": "lib/armeabi-v7a/libNLEResourcesDAVJni_plugin.so",
+   "size": 198504
+  },
+  {
+   "split": "df_camera.config.armeabi_v7a.apk",
+   "path": "lib/armeabi-v7a/libNLETemplateModelJni_plugin.so",
+   "size": 599840
+  },
+  {
+   "split": "df_camera.config.armeabi_v7a.apk",
+   "path": "lib/armeabi-v7a/libdex_df_camera.so",
+   "size": 2671
+  },
+  {
+   "split": "df_camera.config.armeabi_v7a.apk",
+   "path": "lib/armeabi-v7a/libeffect_plugin.so",
+   "size": 21802284
+  },
+  {
+   "split": "df_camera.config.armeabi_v7a.apk",
+   "path": "lib/armeabi-v7a/libjazz_plugin.so",
+   "size": 132848
+  },
+  {
+   "split": "df_camera.config.armeabi_v7a.apk",
+   "path": "lib/armeabi-v7a/libttvesdk_plugin.so",
+   "size": 10455144
+  },
+  {
+   "split": "df_oppo_hyperboost.config.armeabi_v7a.apk",
+   "path": "lib/armeabi-v7a/libdex_df_oppo_hyperboost.so",
+   "size": 99831
+  },
+  {
+   "split": "df_transsion.config.armeabi_v7a.apk",
+   "path": "lib/armeabi-v7a/libdex_df_transsion.so",
+   "size": 2619
+  },
+  {
+   "split": "df_ve_enc8.config.arm64_v8a.apk",
+   "path": "lib/arm64-v8a/libvebytevc1enc8bwrapper.so",
+   "size": 18632
+  },
+  {
+   "split": "df_pipo_external_payments.config.armeabi_v7a.apk",
+   "path": "lib/armeabi-v7a/libdex_df_pipo_external_payments.so",
+   "size": 285319
+  },
+  {
+   "split": "df_ve_codec.config.armeabi_v7a.apk",
+   "path": "lib/armeabi-v7a/libbytevc1enc10b.so",
+   "size": 1242164
+  },
+  {
+   "split": "df_ve_codec.config.armeabi_v7a.apk",
+   "path": "lib/armeabi-v7a/libvebytevc1enc10bwrapper.so",
+   "size": 22284
+  },
+  {
+   "split": "df_ve_enc8.config.armeabi_v7a.apk",
+   "path": "lib/armeabi-v7a/libvebytevc1enc8bwrapper.so",
+   "size": 22284
+  },
+  {
+   "split": "df_c2pa_fake.config.armeabi_v7a.apk",
+   "path": "lib/armeabi-v7a/libdex_df_c2pa_fake.so",
+   "size": 54307
+  },
+  {
+   "split": "df_c2pa_fake.config.armeabi_v7a.apk",
+   "path": "lib/armeabi-v7a/libtt_c2pa_sdk_d.so",
+   "size": 2082008
+  },
+  {
+   "split": "df_ttwebview.config.armeabi_v7a.apk",
+   "path": "lib/armeabi-v7a/libdex_df_ttwebview.so",
+   "size": 73499
+  },
+  {
+   "split": "df_ve_codec.config.arm64_v8a.apk",
+   "path": "lib/arm64-v8a/libbytevc1enc10b.so",
+   "size": 2150400
+  },
+  {
+   "split": "df_ve_codec.config.arm64_v8a.apk",
+   "path": "lib/arm64-v8a/libvebytevc1enc10bwrapper.so",
+   "size": 18632
+  },
+  {
+   "split": "df_c2pa_fake.config.arm64_v8a.apk",
+   "path": "lib/arm64-v8a/libdex_df_c2pa_fake.so",
+   "size": 54307
+  },
+  {
+   "split": "df_c2pa_fake.config.arm64_v8a.apk",
+   "path": "lib/arm64-v8a/libtt_c2pa_sdk_d.so",
+   "size": 2937160
+  }
+ ],
+ "assets_modelish": [
+  {
+   "split": "com.zhiliaoapp.musically.apk",
+   "path": "assets/duet_default_layout.zip",
+   "size": 20569
+  },
+  {
+   "split": "com.zhiliaoapp.musically.apk",
+   "path": "assets/jsb_whitelist.zip",
+   "size": 10198
+  },
+  {
+   "split": "com.zhiliaoapp.musically.apk",
+   "path": "assets/model/ttfaceattrmodel/tt_face_attribute_age_v2.0.model",
+   "size": 158986
+  },
+  {
+   "split": "com.zhiliaoapp.musically.apk",
+   "path": "assets/model/ttfacemodel/tt_face_v11.1.model",
+   "size": 888558
+  },
+  {
+   "split": "com.zhiliaoapp.musically.apk",
+   "path": "assets/native_runtime_server/game/scripts/ttmg-core.js.zip",
+   "size": 69007
+  },
+  {
+   "split": "com.zhiliaoapp.musically.apk",
+   "path": "assets/reshape.zip",
+   "size": 14966
+  },
+  {
+   "split": "com.zhiliaoapp.musically.apk",
+   "path": "assets/smooth.zip",
+   "size": 19479
+  },
+  {
+   "split": "com.zhiliaoapp.musically.apk",
+   "path": "assets/ttlive_composer.zip",
+   "size": 906
+  },
+  {
+   "split": "com.zhiliaoapp.musically.apk",
+   "path": "assets/ttlive_smooth_local.zip",
+   "size": 20623
+  }
+ ],
+ "other_top": []
+}

@@ -1,0 +1,52 @@
+LX/06aa; super Lcom/squareup/wire/Message;
+ FIELDS [('ADAPTER', 'Lcom/squareup/wire/ProtoAdapter;'), ('batch_num', 'Ljava/lang/Integer;'), ('batch_num_all', 'Ljava/lang/Integer;'), ('client_cache', 'Ljava/util/List;'), ('consumption_items', 'Ljava/util/List;'), ('day_view_time', 'Ljava/lang/Integer;'), ('general_context_timestamp', 'Ljava/lang/Long;'), ('last_ad_timestamp', 'Ljava/lang/Long;'), ('last_play_lives', 'Ljava/lang/String;'), ('last_session_unconsumptioned_items', 'LX/06ep;'), ('last_show_lives', 'Ljava/lang/String;'), ('onboarding_signal_list', 'Ljava/util/List;'), ('play_num', 'Ljava/lang/Integer;'), ('play_num_all', 'Ljava/lang/Integer;'), ('poi_num', 'LX/06Rr;'), ('refresh_trigger_signal', 'LX/06tR;'), ('un_consumed_list', 'LX/06ep;')]
+LX/06tn; super Lcom/squareup/wire/Message;
+ FIELDS [('ADAPTER', 'Lcom/squareup/wire/ProtoAdapter;'), ('context_info', 'LX/1EXI;'), ('publish_seq', 'Ljava/util/List;')]
+LX/06iz; super Lcom/squareup/wire/Message;
+ FIELDS [('ADAPTER', 'Lcom/squareup/wire/ProtoAdapter;'), ('avg_init_fetch_cost', 'Ljava/lang/Integer;'), ('avg_loadmore_cost', 'Ljava/lang/Integer;'), ('client_cache_detail', 'LX/06qI;')]
+LX/06tg; super Lcom/squareup/wire/Message;
+ FIELDS [('ADAPTER', 'Lcom/squareup/wire/ProtoAdapter;'), ('context_info', 'LX/1Ejr;'), ('search_seq', 'Ljava/util/List;')]
+LX/06RR; super Lcom/squareup/wire/Message;
+ FIELDS [('ADAPTER', 'Lcom/squareup/wire/ProtoAdapter;'), ('env_light', 'Ljava/lang/Double;'), ('screen_auto_mode', 'Ljava/lang/Integer;'), ('screen_brightness', 'Ljava/lang/Double;')]
+LX/06a0; super Lcom/squareup/wire/Message;
+ FIELDS [('ADAPTER', 'Lcom/squareup/wire/ProtoAdapter;'), ('detect_status_bitmap_part1', 'Ljava/lang/Long;'), ('detect_status_bitmap_part2', 'Ljava/lang/Long;'), ('install_status_bitmap_part1', 'Ljava/lang/Long;'), ('install_status_bitmap_part2', 'Ljava/lang/Long;'), ('version', 'Ljava/lang/Integer;')]
+LX/06s3; super Lcom/squareup/wire/Message;
+ FIELDS [('ADAPTER', 'Lcom/squareup/wire/ProtoAdapter;'), ('outreach_frequency_info', 'Ljava/util/List;')]
+
+REC com.zhiliaoapp.musically.apk!classes4.dex
+  LX/06Hg; [('rec_reasons', 'Ljava/util/List;')]
+   ALL [('ADAPTER', 'Lcom/squareup/wire/ProtoAdapter;'), ('biz_type', 'Ljava/lang/String;'), ('body', 'Ljava/lang/String;'), ('button_text', 'Ljava/lang/String;'), ('rec_reasons', 'Ljava/util/List;'), ('sub_body', 'Ljava/lang/String;'), ('title', 'Ljava/lang/String;'), ('url', 'Ljava/lang/String;'), ('url_text', 'Ljava/lang/String;')]
+  LX/06Hp; [('rec_type', 'Ljava/lang/Integer;')]
+   ALL [('ADAPTER', 'Lcom/squareup/wire/ProtoAdapter;'), ('desc', 'Ljava/lang/String;'), ('rec_type', 'Ljava/lang/Integer;'), ('url', 'Ljava/lang/String;')]
+  LX/06aL; [('rec_playable_infos', 'Ljava/util/List;')]
+   ALL [('ADAPTER', 'Lcom/squareup/wire/ProtoAdapter;'), ('DebugInfo', 'Ljava/lang/String;'), ('aweme_list', 'Ljava/util/List;'), ('block_code', 'Ljava/lang/Integer;'), ('card_insert_results', 'Ljava/util/List;'), ('commerce_pitaya_info', 'LX/0BRE;'), ('consistency_rsp', 'LX/0C8K;'), ('disable_adjust_for_cache', 'Ljava/lang/Boolean;'), ('enable_re_rank', 'Ljava/lang/Boolean;'), ('extra', 'LX/0BR1;'), ('feed_adjustment_receipt', 'Ljava/lang/String;'), ('guide_word', 'LX/1UW5;'), ('has_ad', 'Ljava/lang/Boolean;'), ('has_more', 'Ljava/lang/Integer;'), ('home_model', 'Ljava/lang/Integer;'), ('hybrid_ab_data', 'Ljava/util/List;'), ('intervention_info', 'LX/0BTx;'), ('is_non_personalized', 'Ljava/lang/Boolean;'), ('log_pb', 'LX/0BRB;'), ('max_cursor', 'Ljava/lang/Long;'), ('media_basic_info', 'LX/0BU4;'), ('min_cursor', 'Ljava/lang/Long;'), ('nuj_insert_config', 'Ljava/lang/Integer;'), ('ocean_req_info', 'Ljava/lang/String;'), ('preload_ads', 'Ljava/util/List;'), ('preload_awemes', 'Ljava/util/List;'), ('proactive_login_config', 'Ljava/lang/String;'), ('prompt', 'LX/1UMg;'), ('rec_playable_infos', 'Ljava/util/List;'), ('refresh_clear', 'Ljava/lang/Integer;'), ('rid', 'Ljava/lang/String;'), ('server_base_fcp_config', 'LX/0CHQ;'), ('server_deleted_live_info', 'LX/0BUE;'), ('server_predicted_time', 'Ljava/lang/Integer;'), ('showtime_gap_rsp_info', 'LX/1VTe;'), ('signal_report_success', 'Ljava/lang/Boolean;'), ('status_code', 'Ljava/lang/Integer;'), ('status_msg', 'Ljava/lang/String;'), ('topview_over_delivery_result', 'Ljava/lang/String;'), ('tune_id', 'Ljava/lang/String;')]
+  LX/06j2; [('rec_sys_signals', 'Ljava/util/List;')]
+   ALL [('ADAPTER', 'Lcom/squareup/wire/ProtoAdapter;'), ('consumption_data', 'LX/06aa;'), ('device_info', 'LX/06Xe;'), ('pitaya_info', 'Ljava/lang/String;'), ('publish_signal', 'LX/06tn;'), ('query_info', 'LX/06iz;'), ('rec_sys_signals', 'Ljava/util/List;'), ('search_signal', 'LX/06tg;')]
+ PULL_TYPE owners [('LX/064L;', 'Ljava/lang/Integer;')]
+
+REC com.zhiliaoapp.musically.apk!classes5.dex
+ PULL_TYPE owners []
+
+REC com.zhiliaoapp.musically.apk!classes3.dex
+  LX/04gV; [('rec_reason', 'LX/06Hg;'), ('rec_reason_tag', 'LX/06Hp;')]
+   ALLCOUNT 357 [('ADAPTER', 'Lcom/squareup/wire/ProtoAdapter;'), ('GroupIdList', 'LX/04t9;'), ('abroll', 'LX/0BBX;'), ('acl_info', 'LX/04qJ;'), ('activity', 'LX/0AT9;'), ('activity_pendant', 'LX/0ARg;'), ('ad_aweme_source', 'Ljava/lang/Integer;'), ('ad_link_type', 'Ljava/lang/Integer;'), ('ad_order_id', 'Ljava/lang/String;'), ('ad_schedule', 'Ljava/lang/String;'), ('ad_story_video', 'LX/0ATq;'), ('add_yours_info', 'LX/0AUs;'), ('add_yours_recommendation', 'LX/052s;'), ('added_sound_music_info', 'LX/04mW;'), ('ai_alive_info', 'LX/0AVh;'), ('ai_chat_meta', 'LX/0A1Q;'), ('ai_info', 'LX/0BBn;'), ('ai_portrait_info', 'LX/0A1N;'), ('ai_remix_info', 'LX/05D1;'), ('ai_theater_info', 'LX/0A1D;')]
+  LX/04lQ; [('rec_type', 'Ljava/lang/String;')]
+   ALL [('ADAPTER', 'Lcom/squareup/wire/ProtoAdapter;'), ('external_recommend_reason', 'LX/0LTs;'), ('mutual_struct', 'LX/0ALJ;'), ('rec_type', 'Ljava/lang/String;'), ('recommend_reason', 'Ljava/lang/String;'), ('relation_type', 'Ljava/lang/String;'), ('school_mutual_struct', 'LX/0LTv;'), ('social_ui_config', 'Ljava/lang/Integer;')]
+  LX/04yY; [('rec_level', 'Ljava/lang/Integer;')]
+   ALL [('ADAPTER', 'Lcom/squareup/wire/ProtoAdapter;'), ('enabled', 'Ljava/lang/Boolean;'), ('rec_level', 'Ljava/lang/Integer;')]
+  LX/04yi; [('rec_extra', 'Ljava/lang/String;')]
+   ALL [('ADAPTER', 'Lcom/squareup/wire/ProtoAdapter;'), ('reach_threshold', 'Ljava/lang/Boolean;'), ('rec_extra', 'Ljava/lang/String;'), ('yield_to_share_in', 'Ljava/lang/Boolean;')]
+  LX/051s; [('rec_metrics', 'Ljava/util/Map;')]
+   ALL [('ADAPTER', 'Lcom/squareup/wire/ProtoAdapter;'), ('enabled', 'Ljava/lang/Boolean;'), ('rec_metrics', 'Ljava/util/Map;')]
+  LX/06Hg; [('rec_reasons', 'Ljava/util/List;')]
+  LX/06Hp; [('rec_type', 'Ljava/lang/Integer;')]
+  LX/06aL; [('rec_playable_infos', 'Ljava/util/List;')]
+  LX/0AJ3; [('rec_type', 'Ljava/lang/String;')]
+  LX/0LWz; [('rec_type', 'Ljava/lang/Integer;')]
+ PULL_TYPE owners []
+
+REC df_a_dex.apk!classes24.dex
+ PULL_TYPE owners []
+
+REC df_a_dex.apk!classes22.dex
+ PULL_TYPE owners []

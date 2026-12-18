@@ -1,0 +1,21 @@
+# grade: final (small model)
+[0.000 - 1.940] TikTok knows if you're lying in bed right now
+[1.940 - 4.040] and I reverse engineered its code to prove it to you.
+[4.080 - 6.060] I found 52 different AI models that they have
+[6.060 - 6.900] running on your phone.
+[7.040 - 10.020] One model uses motion sensors to see if you're lying down,
+[10.340 - 12.460] walking, or even if you're right-handed or left-handed.
+[12.660 - 15.060] Their AI models track 57 possible inputs,
+[15.160 - 16.540] including how hot your phone is,
+[16.700 - 19.060] your battery percentage, and even all your Wi-Fi names.
+[19.280 - 20.480] I'm a software engineer at Big Tech
+[20.480 - 22.160] and I know exactly why they do this.
+[22.240 - 23.560] TikTok gets all this information
+[23.560 - 24.920] to calculate to whether or not
+[24.920 - 26.800] you'll skip a video or like a video.
+[26.920 - 28.820] There's also a section called predicted age group.
+[28.820 - 30.740] These AI models activate right on your phone.
+[30.860 - 31.960] And if you keep scrolling in bed,
+[32.220 - 33.000] they'll know you fell asleep.
+[33.160 - 35.120] Send this to your friend who can't stop doom-scrolling.
+[35.240 - 36.860] This is Unpacking with Ethan, Felford.

@@ -1,0 +1,1727 @@
+{
+ "patterns": {
+  "accel": [
+   "TYPE_ACCELEROMETER",
+   "accelerometer",
+   "Accelerometer"
+  ],
+  "gyro": [
+   "TYPE_GYROSCOPE",
+   "gyroscope",
+   "Gyroscope"
+  ],
+  "magnetometer": [
+   "TYPE_MAGNETIC_FIELD",
+   "magnetometer",
+   "magnetic_field"
+  ],
+  "light": [
+   "TYPE_LIGHT",
+   "ambient_light",
+   "light_sensor"
+  ],
+  "proximity": [
+   "TYPE_PROXIMITY",
+   "proximity"
+  ],
+  "pressure_barometer": [
+   "TYPE_PRESSURE",
+   "barometer",
+   "pressure_sensor"
+  ],
+  "step": [
+   "TYPE_STEP_COUNTER",
+   "TYPE_STEP_DETECTOR",
+   "step_counter",
+   "step_detector",
+   "ACTIVITY_RECOGNITION"
+  ],
+  "heart": [
+   "TYPE_HEART_RATE",
+   "TYPE_HEART_BEAT",
+   "heart_rate",
+   "BODY_SENSORS"
+  ],
+  "sensor_core": [
+   "SensorManager",
+   "getDefaultSensor",
+   "registerListener",
+   "SENSOR_DELAY",
+   "SensorEvent",
+   "Landroid/hardware/Sensor;",
+   "getSensorList"
+  ],
+  "sensor_fusion_extra": [
+   "TYPE_ROTATION_VECTOR",
+   "TYPE_GRAVITY",
+   "TYPE_LINEAR_ACCELERATION",
+   "TYPE_ORIENTATION",
+   "TYPE_SIGNIFICANT_MOTION",
+   "TYPE_TILT_DETECTOR",
+   "TYPE_POSE_6DOF",
+   "TYPE_STATIONARY_DETECT",
+   "TYPE_MOTION_DETECT",
+   "TYPE_LOW_LATENCY_OFFBODY_DETECT",
+   "TYPE_GAME_ROTATION_VECTOR",
+   "TYPE_GEOMAGNETIC_ROTATION_VECTOR",
+   "tilt_pitch",
+   "tilt_roll"
+  ],
+  "location_gps": [
+   "ACCESS_FINE_LOCATION",
+   "ACCESS_COARSE_LOCATION",
+   "FusedLocationProvider",
+   "LocationManager",
+   "GPS_PROVIDER",
+   "getLastKnownLocation",
+   "requestLocationUpdates",
+   "ACCESS_BACKGROUND_LOCATION",
+   "android.hardware.location.gps"
+  ],
+  "mic_audio": [
+   "RECORD_AUDIO",
+   "AudioRecord",
+   "MediaRecorder",
+   "MODIFY_AUDIO_SETTINGS"
+  ],
+  "camera": [
+   "CameraManager",
+   "Landroid/hardware/camera2",
+   "takePicture",
+   "FOREGROUND_SERVICE_CAMERA"
+  ],
+  "touch": [
+   "MotionEvent",
+   "onTouchEvent",
+   "VelocityTracker",
+   "idle_ms"
+  ],
+  "keyboard_ime": [
+   "InputMethodManager",
+   "KeyEvent",
+   "onKeyDown",
+   "SOFT_INPUT",
+   "typing",
+   "TypingTracker",
+   "typed_text",
+   "raw_keyword"
+  ],
+  "battery": [
+   "BatteryManager",
+   "ACTION_BATTERY_CHANGED",
+   "battery_pct",
+   "battery_status",
+   "BATTERY_PROPERTY",
+   "is_charging",
+   "charging"
+  ],
+  "brightness": [
+   "screen_brightness",
+   "SCREEN_BRIGHTNESS",
+   "brightness"
+  ],
+  "volume_mute": [
+   "getStreamVolume",
+   "STREAM_MUSIC",
+   "is_mute",
+   "volume_level",
+   "AudioManager",
+   "ringer_mode",
+   "is_silent"
+  ],
+  "headset": [
+   "is_headset",
+   "isWiredHeadsetOn",
+   "HEADSET_PLUG",
+   "AudioDeviceInfo",
+   "isBluetoothA2dpOn"
+  ],
+  "wifi": [
+   "WifiManager",
+   "getScanResults",
+   "WifiInfo",
+   "BSSID",
+   "SSID",
+   "ACCESS_WIFI_STATE",
+   "NEARBY_WIFI_DEVICES",
+   "ACCESS_LOCAL_NETWORK"
+  ],
+  "bluetooth": [
+   "BluetoothAdapter",
+   "BluetoothLeScanner",
+   "BLUETOOTH_SCAN",
+   "BLUETOOTH_CONNECT",
+   "startLeScan",
+   "BluetoothManager"
+  ],
+  "nfc_biometric_screen": [
+   "android.permission.NFC",
+   "USE_BIOMETRIC",
+   "USE_FINGERPRINT",
+   "DETECT_SCREEN_CAPTURE",
+   "DETECT_SCREEN_RECORDING",
+   "SYSTEM_ALERT_WINDOW",
+   "MANAGE_OWN_CALLS",
+   "HIGH_SAMPLING_RATE_SENSORS"
+  ],
+  "models_har": [
+   "SmartHARService",
+   "har_predict",
+   "har_status",
+   "lie_down",
+   "ActivityPrediction",
+   "com.ss.android.ugc.aweme.ml.impl.har"
+  ],
+  "models_drowsy_idle": [
+   "enhance_drowsy",
+   "SmartIdleDetectionServiceImpl",
+   "drowsy_state",
+   "SmartIdle"
+  ],
+  "models_playtime": [
+   "SmartPlaytimePredictServiceImpl",
+   "playtime_ml",
+   "SmartPlaytime"
+  ],
+  "models_kairos": [
+   "kairos_casper_next_open_predict",
+   "kairos",
+   "next_open_predict",
+   "prediction_minutes",
+   "cold_start_prob"
+  ],
+  "models_face_age": [
+   "predicted_age_group",
+   "age_group",
+   "face_age",
+   "gender_predict"
+  ],
+  "models_handedness": [
+   "HandednessPrediction",
+   "thumb_zone",
+   "handedness"
+  ],
+  "models_rec_server": [
+   "rec_skip",
+   "rec_finish",
+   "rec_like",
+   "rec_comment",
+   "rec_follow",
+   "rec_staytime"
+  ],
+  "models_pitaya_bytenn": [
+   "Pitaya",
+   "pitaya",
+   "ByteNN",
+   "bytenn",
+   "IByteNNSpi",
+   "ohr_cluster"
+  ]
+ },
+ "counts": {
+  "Accelerometer": {
+   "base:classes.dex": 3,
+   "base:classes10.dex": 2,
+   "base:classes11.dex": 1,
+   "base:classes12.dex": 4,
+   "base:classes13.dex": 2,
+   "base:classes14.dex": 1,
+   "df_a_dex:classes13.dex": 1,
+   "df_a_dex:classes15.dex": 2,
+   "df_a_dex:classes26.dex": 4,
+   "df_a_dex:classes3.dex": 1,
+   "df_a_dex:classes5.dex": 2
+  },
+  "Gyroscope": {
+   "base:classes.dex": 3,
+   "base:classes7.dex": 2,
+   "base:classes8.dex": 2,
+   "df_a_dex:classes15.dex": 1,
+   "df_a_dex:classes3.dex": 12,
+   "df_a_dex:classes4.dex": 6,
+   "df_a_dex:classes5.dex": 2
+  },
+  "SensorManager": {
+   "base:classes.dex": 1,
+   "base:classes10.dex": 1,
+   "base:classes12.dex": 1,
+   "base:classes2.dex": 2,
+   "base:classes3.dex": 9,
+   "base:classes4.dex": 5,
+   "base:classes5.dex": 1,
+   "base:classes6.dex": 10,
+   "base:classes7.dex": 1,
+   "base:classes8.dex": 1,
+   "base:classes9.dex": 1,
+   "df_a_dex:classes10.dex": 1,
+   "df_a_dex:classes19.dex": 1,
+   "df_a_dex:classes21.dex": 1,
+   "df_a_dex:classes23.dex": 1,
+   "df_a_dex:classes24.dex": 1,
+   "df_a_dex:classes25.dex": 1,
+   "df_a_dex:classes26.dex": 1,
+   "df_a_dex:classes27.dex": 2,
+   "df_a_dex:classes28.dex": 1,
+   "df_a_dex:classes3.dex": 1,
+   "df_a_dex:classes4.dex": 2
+  },
+  "registerListener": {
+   "base:classes.dex": 1,
+   "base:classes10.dex": 1,
+   "base:classes11.dex": 1,
+   "base:classes13.dex": 3,
+   "base:classes14.dex": 2,
+   "base:classes2.dex": 1,
+   "base:classes3.dex": 3,
+   "base:classes4.dex": 2,
+   "base:classes5.dex": 2,
+   "base:classes6.dex": 7,
+   "base:classes7.dex": 2,
+   "df_a_dex:classes.dex": 6,
+   "df_a_dex:classes11.dex": 1,
+   "df_a_dex:classes19.dex": 4,
+   "df_a_dex:classes21.dex": 1,
+   "df_a_dex:classes22.dex": 2,
+   "df_a_dex:classes26.dex": 2,
+   "df_a_dex:classes28.dex": 1,
+   "df_a_dex:classes4.dex": 10,
+   "df_a_dex:classes7.dex": 2
+  },
+  "SensorEvent": {
+   "base:classes.dex": 2,
+   "base:classes10.dex": 2,
+   "base:classes11.dex": 1,
+   "base:classes12.dex": 2,
+   "base:classes15.dex": 3,
+   "base:classes2.dex": 2,
+   "base:classes3.dex": 2,
+   "base:classes4.dex": 5,
+   "base:classes5.dex": 1,
+   "base:classes6.dex": 7,
+   "base:classes7.dex": 2,
+   "base:classes8.dex": 1,
+   "base:classes9.dex": 2,
+   "df_a_dex:classes10.dex": 1,
+   "df_a_dex:classes19.dex": 2,
+   "df_a_dex:classes21.dex": 2,
+   "df_a_dex:classes23.dex": 2,
+   "df_a_dex:classes25.dex": 2,
+   "df_a_dex:classes26.dex": 2,
+   "df_a_dex:classes27.dex": 2,
+   "df_a_dex:classes28.dex": 2,
+   "df_a_dex:classes3.dex": 2,
+   "df_a_dex:classes4.dex": 3
+  },
+  "Landroid/hardware/Sensor;": {
+   "base:classes.dex": 1,
+   "base:classes10.dex": 1,
+   "base:classes12.dex": 1,
+   "base:classes15.dex": 1,
+   "base:classes2.dex": 1,
+   "base:classes3.dex": 1,
+   "base:classes4.dex": 5,
+   "base:classes5.dex": 1,
+   "base:classes6.dex": 5,
+   "base:classes7.dex": 1,
+   "base:classes8.dex": 1,
+   "base:classes9.dex": 1,
+   "df_a_dex:classes19.dex": 1,
+   "df_a_dex:classes21.dex": 1,
+   "df_a_dex:classes23.dex": 1,
+   "df_a_dex:classes25.dex": 1,
+   "df_a_dex:classes26.dex": 1,
+   "df_a_dex:classes27.dex": 1,
+   "df_a_dex:classes28.dex": 1,
+   "df_a_dex:classes3.dex": 1,
+   "df_a_dex:classes4.dex": 2
+  },
+  "ACCESS_FINE_LOCATION": {
+   "base:classes.dex": 1,
+   "base:classes4.dex": 1,
+   "base:classes6.dex": 1,
+   "df_a_dex:classes10.dex": 1,
+   "df_a_dex:classes11.dex": 1,
+   "df_a_dex:classes15.dex": 1,
+   "df_a_dex:classes19.dex": 1
+  },
+  "ACCESS_COARSE_LOCATION": {
+   "base:classes.dex": 1,
+   "base:classes10.dex": 1,
+   "base:classes2.dex": 1,
+   "base:classes4.dex": 1,
+   "base:classes5.dex": 1,
+   "base:classes6.dex": 1,
+   "base:classes7.dex": 1,
+   "base:classes9.dex": 1,
+   "df_a_dex:classes10.dex": 1,
+   "df_a_dex:classes11.dex": 1,
+   "df_a_dex:classes15.dex": 1,
+   "df_a_dex:classes19.dex": 1,
+   "df_a_dex:classes28.dex": 1,
+   "df_a_dex:classes5.dex": 1,
+   "df_a_dex:classes7.dex": 1
+  },
+  "LocationManager": {
+   "base:classes.dex": 1,
+   "base:classes10.dex": 2,
+   "base:classes3.dex": 9,
+   "base:classes4.dex": 2,
+   "base:classes5.dex": 1,
+   "base:classes6.dex": 1,
+   "base:classes8.dex": 2,
+   "df_a_dex:classes2.dex": 2,
+   "df_a_dex:classes26.dex": 4
+  },
+  "MotionEvent": {
+   "base:classes.dex": 12,
+   "base:classes10.dex": 3,
+   "base:classes11.dex": 2,
+   "base:classes12.dex": 4,
+   "base:classes13.dex": 1,
+   "base:classes14.dex": 1,
+   "base:classes15.dex": 1,
+   "base:classes2.dex": 1,
+   "base:classes3.dex": 4,
+   "base:classes4.dex": 2,
+   "base:classes5.dex": 1,
+   "base:classes6.dex": 5,
+   "base:classes7.dex": 4,
+   "base:classes8.dex": 1,
+   "base:classes9.dex": 3,
+   "df_a_dex:classes.dex": 1,
+   "df_a_dex:classes10.dex": 5,
+   "df_a_dex:classes11.dex": 2,
+   "df_a_dex:classes12.dex": 4,
+   "df_a_dex:classes13.dex": 1,
+   "df_a_dex:classes14.dex": 3,
+   "df_a_dex:classes15.dex": 1,
+   "df_a_dex:classes16.dex": 2,
+   "df_a_dex:classes17.dex": 3,
+   "df_a_dex:classes18.dex": 1,
+   "df_a_dex:classes19.dex": 1,
+   "df_a_dex:classes2.dex": 1,
+   "df_a_dex:classes20.dex": 2,
+   "df_a_dex:classes21.dex": 3,
+   "df_a_dex:classes22.dex": 4,
+   "df_a_dex:classes23.dex": 7,
+   "df_a_dex:classes24.dex": 1,
+   "df_a_dex:classes25.dex": 4,
+   "df_a_dex:classes26.dex": 16,
+   "df_a_dex:classes27.dex": 1,
+   "df_a_dex:classes28.dex": 1,
+   "df_a_dex:classes29.dex": 1,
+   "df_a_dex:classes3.dex": 4,
+   "df_a_dex:classes4.dex": 1,
+   "df_a_dex:classes5.dex": 3,
+   "df_a_dex:classes6.dex": 1,
+   "df_a_dex:classes7.dex": 1,
+   "df_a_dex:classes8.dex": 5,
+   "df_a_dex:classes9.dex": 1
+  },
+  "onTouchEvent": {
+   "base:classes.dex": 7,
+   "base:classes10.dex": 4,
+   "base:classes11.dex": 7,
+   "base:classes12.dex": 1,
+   "base:classes13.dex": 1,
+   "base:classes15.dex": 3,
+   "base:classes3.dex": 7,
+   "base:classes4.dex": 2,
+   "base:classes5.dex": 2,
+   "base:classes6.dex": 6,
+   "base:classes7.dex": 4,
+   "base:classes8.dex": 2,
+   "base:classes9.dex": 1,
+   "df_a_dex:classes.dex": 1,
+   "df_a_dex:classes10.dex": 2,
+   "df_a_dex:classes11.dex": 6,
+   "df_a_dex:classes12.dex": 2,
+   "df_a_dex:classes13.dex": 1,
+   "df_a_dex:classes14.dex": 1,
+   "df_a_dex:classes15.dex": 1,
+   "df_a_dex:classes16.dex": 3,
+   "df_a_dex:classes17.dex": 2,
+   "df_a_dex:classes18.dex": 1,
+   "df_a_dex:classes19.dex": 2,
+   "df_a_dex:classes2.dex": 1,
+   "df_a_dex:classes20.dex": 1,
+   "df_a_dex:classes21.dex": 1,
+   "df_a_dex:classes22.dex": 2,
+   "df_a_dex:classes23.dex": 1,
+   "df_a_dex:classes24.dex": 1,
+   "df_a_dex:classes25.dex": 4,
+   "df_a_dex:classes26.dex": 10,
+   "df_a_dex:classes27.dex": 1,
+   "df_a_dex:classes28.dex": 2,
+   "df_a_dex:classes29.dex": 1,
+   "df_a_dex:classes3.dex": 7,
+   "df_a_dex:classes5.dex": 7,
+   "df_a_dex:classes6.dex": 1,
+   "df_a_dex:classes8.dex": 1
+  },
+  "VelocityTracker": {
+   "base:classes.dex": 5,
+   "base:classes10.dex": 2,
+   "base:classes11.dex": 1,
+   "base:classes12.dex": 1,
+   "base:classes3.dex": 2,
+   "base:classes5.dex": 1,
+   "base:classes6.dex": 1,
+   "base:classes7.dex": 2,
+   "base:classes9.dex": 1,
+   "df_a_dex:classes18.dex": 2,
+   "df_a_dex:classes19.dex": 1,
+   "df_a_dex:classes20.dex": 1,
+   "df_a_dex:classes22.dex": 1,
+   "df_a_dex:classes23.dex": 1,
+   "df_a_dex:classes24.dex": 2,
+   "df_a_dex:classes25.dex": 4,
+   "df_a_dex:classes26.dex": 1,
+   "df_a_dex:classes27.dex": 1,
+   "df_a_dex:classes28.dex": 1,
+   "df_a_dex:classes3.dex": 1,
+   "df_a_dex:classes5.dex": 1,
+   "df_a_dex:classes6.dex": 1,
+   "df_a_dex:classes9.dex": 1
+  },
+  "InputMethodManager": {
+   "base:classes.dex": 1,
+   "base:classes10.dex": 1,
+   "base:classes12.dex": 1,
+   "base:classes2.dex": 1,
+   "base:classes3.dex": 3,
+   "base:classes4.dex": 1,
+   "base:classes5.dex": 1,
+   "base:classes6.dex": 1,
+   "base:classes7.dex": 3,
+   "base:classes8.dex": 1,
+   "base:classes9.dex": 1,
+   "df_a_dex:classes.dex": 1,
+   "df_a_dex:classes10.dex": 1,
+   "df_a_dex:classes11.dex": 1,
+   "df_a_dex:classes12.dex": 1,
+   "df_a_dex:classes13.dex": 1,
+   "df_a_dex:classes14.dex": 1,
+   "df_a_dex:classes15.dex": 1,
+   "df_a_dex:classes16.dex": 1,
+   "df_a_dex:classes17.dex": 1,
+   "df_a_dex:classes18.dex": 1,
+   "df_a_dex:classes19.dex": 1,
+   "df_a_dex:classes2.dex": 1,
+   "df_a_dex:classes20.dex": 1,
+   "df_a_dex:classes21.dex": 1,
+   "df_a_dex:classes22.dex": 1,
+   "df_a_dex:classes24.dex": 1,
+   "df_a_dex:classes25.dex": 2,
+   "df_a_dex:classes27.dex": 1,
+   "df_a_dex:classes3.dex": 1,
+   "df_a_dex:classes4.dex": 1,
+   "df_a_dex:classes5.dex": 1,
+   "df_a_dex:classes6.dex": 1,
+   "df_a_dex:classes7.dex": 1,
+   "df_a_dex:classes8.dex": 1,
+   "df_a_dex:classes9.dex": 1
+  },
+  "KeyEvent": {
+   "base:classes.dex": 19,
+   "base:classes10.dex": 3,
+   "base:classes11.dex": 2,
+   "base:classes12.dex": 2,
+   "base:classes13.dex": 2,
+   "base:classes15.dex": 1,
+   "base:classes2.dex": 3,
+   "base:classes3.dex": 3,
+   "base:classes4.dex": 6,
+   "base:classes5.dex": 1,
+   "base:classes6.dex": 3,
+   "base:classes7.dex": 4,
+   "base:classes8.dex": 2,
+   "base:classes9.dex": 3,
+   "df_a_dex:classes.dex": 1,
+   "df_a_dex:classes10.dex": 1,
+   "df_a_dex:classes11.dex": 2,
+   "df_a_dex:classes12.dex": 1,
+   "df_a_dex:classes13.dex": 2,
+   "df_a_dex:classes14.dex": 1,
+   "df_a_dex:classes15.dex": 2,
+   "df_a_dex:classes16.dex": 1,
+   "df_a_dex:classes17.dex": 5,
+   "df_a_dex:classes18.dex": 1,
+   "df_a_dex:classes19.dex": 1,
+   "df_a_dex:classes2.dex": 1,
+   "df_a_dex:classes20.dex": 5,
+   "df_a_dex:classes21.dex": 2,
+   "df_a_dex:classes22.dex": 2,
+   "df_a_dex:classes23.dex": 5,
+   "df_a_dex:classes24.dex": 5,
+   "df_a_dex:classes25.dex": 4,
+   "df_a_dex:classes26.dex": 4,
+   "df_a_dex:classes27.dex": 1,
+   "df_a_dex:classes28.dex": 4,
+   "df_a_dex:classes3.dex": 1,
+   "df_a_dex:classes5.dex": 1,
+   "df_a_dex:classes6.dex": 3,
+   "df_a_dex:classes7.dex": 1,
+   "df_a_dex:classes8.dex": 1,
+   "df_a_dex:classes9.dex": 2
+  },
+  "onKeyDown": {
+   "base:classes.dex": 1,
+   "base:classes10.dex": 1,
+   "base:classes11.dex": 1,
+   "base:classes12.dex": 1,
+   "base:classes13.dex": 1,
+   "base:classes15.dex": 2,
+   "base:classes2.dex": 1,
+   "base:classes3.dex": 1,
+   "base:classes4.dex": 2,
+   "base:classes5.dex": 1,
+   "base:classes6.dex": 1,
+   "base:classes8.dex": 1,
+   "base:classes9.dex": 1,
+   "df_a_dex:classes.dex": 1,
+   "df_a_dex:classes10.dex": 1,
+   "df_a_dex:classes12.dex": 1,
+   "df_a_dex:classes14.dex": 1,
+   "df_a_dex:classes16.dex": 3,
+   "df_a_dex:classes17.dex": 1,
+   "df_a_dex:classes19.dex": 1,
+   "df_a_dex:classes20.dex": 1,
+   "df_a_dex:classes21.dex": 1,
+   "df_a_dex:classes22.dex": 1,
+   "df_a_dex:classes23.dex": 1,
+   "df_a_dex:classes24.dex": 1,
+   "df_a_dex:classes25.dex": 1,
+   "df_a_dex:classes26.dex": 1,
+   "df_a_dex:classes27.dex": 1,
+   "df_a_dex:classes28.dex": 1,
+   "df_a_dex:classes5.dex": 1,
+   "df_a_dex:classes6.dex": 1,
+   "df_a_dex:classes7.dex": 1,
+   "df_a_dex:classes9.dex": 1
+  },
+  "BatteryManager": {
+   "base:classes.dex": 1,
+   "base:classes10.dex": 2,
+   "base:classes11.dex": 1,
+   "base:classes2.dex": 1,
+   "base:classes3.dex": 3,
+   "base:classes4.dex": 2,
+   "base:classes7.dex": 1,
+   "df_a_dex:classes27.dex": 2,
+   "df_a_dex:classes3.dex": 2,
+   "df_a_dex:classes4.dex": 1
+  },
+  "charging": {
+   "base:classes.dex": 10,
+   "base:classes10.dex": 3,
+   "base:classes12.dex": 1,
+   "base:classes2.dex": 2,
+   "base:classes5.dex": 1,
+   "base:classes8.dex": 1,
+   "base:classes9.dex": 1,
+   "df_a_dex:classes19.dex": 1,
+   "df_a_dex:classes23.dex": 3,
+   "df_a_dex:classes24.dex": 1,
+   "df_a_dex:classes26.dex": 1,
+   "df_a_dex:classes27.dex": 3,
+   "df_a_dex:classes28.dex": 2,
+   "df_a_dex:classes29.dex": 1,
+   "df_a_dex:classes3.dex": 3,
+   "df_a_dex:classes4.dex": 2,
+   "df_a_dex:classes8.dex": 1
+  },
+  "screen_brightness": {
+   "base:classes.dex": 1,
+   "base:classes10.dex": 1,
+   "base:classes11.dex": 3,
+   "base:classes2.dex": 2,
+   "base:classes3.dex": 2,
+   "base:classes4.dex": 3,
+   "base:classes9.dex": 4,
+   "df_a_dex:classes21.dex": 1,
+   "df_a_dex:classes26.dex": 1,
+   "df_a_dex:classes27.dex": 3,
+   "df_a_dex:classes3.dex": 3,
+   "df_a_dex:classes4.dex": 1
+  },
+  "brightness": {
+   "base:classes.dex": 1,
+   "base:classes10.dex": 11,
+   "base:classes11.dex": 13,
+   "base:classes12.dex": 3,
+   "base:classes13.dex": 1,
+   "base:classes14.dex": 1,
+   "base:classes2.dex": 7,
+   "base:classes3.dex": 5,
+   "base:classes4.dex": 10,
+   "base:classes5.dex": 19,
+   "base:classes6.dex": 2,
+   "base:classes7.dex": 1,
+   "base:classes8.dex": 3,
+   "base:classes9.dex": 15,
+   "df_a_dex:classes.dex": 1,
+   "df_a_dex:classes10.dex": 6,
+   "df_a_dex:classes12.dex": 3,
+   "df_a_dex:classes15.dex": 1,
+   "df_a_dex:classes16.dex": 1,
+   "df_a_dex:classes18.dex": 3,
+   "df_a_dex:classes21.dex": 3,
+   "df_a_dex:classes25.dex": 2,
+   "df_a_dex:classes26.dex": 16,
+   "df_a_dex:classes27.dex": 31,
+   "df_a_dex:classes28.dex": 3,
+   "df_a_dex:classes3.dex": 45,
+   "df_a_dex:classes4.dex": 5,
+   "df_a_dex:classes7.dex": 1
+  },
+  "AudioManager": {
+   "base:classes.dex": 2,
+   "base:classes10.dex": 3,
+   "base:classes11.dex": 2,
+   "base:classes12.dex": 1,
+   "base:classes13.dex": 1,
+   "base:classes2.dex": 2,
+   "base:classes3.dex": 1,
+   "base:classes4.dex": 2,
+   "base:classes5.dex": 1,
+   "base:classes6.dex": 2,
+   "base:classes7.dex": 2,
+   "base:classes8.dex": 3,
+   "base:classes9.dex": 4,
+   "df_a_dex:classes10.dex": 2,
+   "df_a_dex:classes13.dex": 1,
+   "df_a_dex:classes14.dex": 1,
+   "df_a_dex:classes16.dex": 2,
+   "df_a_dex:classes17.dex": 2,
+   "df_a_dex:classes19.dex": 1,
+   "df_a_dex:classes24.dex": 3,
+   "df_a_dex:classes25.dex": 3,
+   "df_a_dex:classes26.dex": 3,
+   "df_a_dex:classes27.dex": 3,
+   "df_a_dex:classes28.dex": 2,
+   "df_a_dex:classes3.dex": 2,
+   "df_a_dex:classes4.dex": 47,
+   "df_a_dex:classes6.dex": 2,
+   "df_a_dex:classes9.dex": 7
+  },
+  "AudioDeviceInfo": {
+   "base:classes.dex": 2,
+   "base:classes2.dex": 2,
+   "base:classes4.dex": 2,
+   "base:classes5.dex": 2,
+   "base:classes6.dex": 2,
+   "base:classes7.dex": 2,
+   "base:classes9.dex": 1,
+   "df_a_dex:classes24.dex": 2,
+   "df_a_dex:classes25.dex": 2,
+   "df_a_dex:classes28.dex": 2,
+   "df_a_dex:classes3.dex": 2,
+   "df_a_dex:classes4.dex": 4
+  },
+  "WifiManager": {
+   "base:classes.dex": 1,
+   "base:classes2.dex": 1,
+   "base:classes3.dex": 9,
+   "base:classes4.dex": 2,
+   "base:classes8.dex": 1,
+   "df_a_dex:classes3.dex": 1,
+   "df_a_dex:classes4.dex": 1
+  },
+  "WifiInfo": {
+   "base:classes.dex": 1,
+   "base:classes3.dex": 10,
+   "base:classes4.dex": 4,
+   "base:classes8.dex": 1,
+   "df_a_dex:classes3.dex": 1
+  },
+  "Pitaya": {
+   "base:classes.dex": 7,
+   "base:classes10.dex": 43,
+   "base:classes11.dex": 22,
+   "base:classes12.dex": 6,
+   "base:classes13.dex": 7,
+   "base:classes14.dex": 35,
+   "base:classes15.dex": 3,
+   "base:classes2.dex": 47,
+   "base:classes3.dex": 21,
+   "base:classes4.dex": 56,
+   "base:classes5.dex": 32,
+   "base:classes6.dex": 25,
+   "base:classes7.dex": 23,
+   "base:classes8.dex": 16,
+   "base:classes9.dex": 55,
+   "df_a_dex:classes.dex": 1,
+   "df_a_dex:classes12.dex": 1,
+   "df_a_dex:classes13.dex": 8,
+   "df_a_dex:classes15.dex": 6,
+   "df_a_dex:classes16.dex": 36,
+   "df_a_dex:classes19.dex": 9,
+   "df_a_dex:classes2.dex": 26,
+   "df_a_dex:classes20.dex": 4,
+   "df_a_dex:classes21.dex": 34,
+   "df_a_dex:classes22.dex": 4,
+   "df_a_dex:classes23.dex": 14,
+   "df_a_dex:classes24.dex": 7,
+   "df_a_dex:classes25.dex": 11,
+   "df_a_dex:classes26.dex": 59,
+   "df_a_dex:classes27.dex": 5,
+   "df_a_dex:classes28.dex": 3,
+   "df_a_dex:classes29.dex": 12,
+   "df_a_dex:classes3.dex": 34,
+   "df_a_dex:classes4.dex": 29,
+   "df_a_dex:classes5.dex": 1,
+   "df_a_dex:classes6.dex": 15,
+   "df_a_dex:classes7.dex": 1,
+   "df_a_dex:classes9.dex": 2
+  },
+  "pitaya": {
+   "base:classes.dex": 11,
+   "base:classes10.dex": 57,
+   "base:classes11.dex": 32,
+   "base:classes12.dex": 6,
+   "base:classes13.dex": 19,
+   "base:classes14.dex": 44,
+   "base:classes15.dex": 12,
+   "base:classes2.dex": 59,
+   "base:classes3.dex": 21,
+   "base:classes4.dex": 126,
+   "base:classes5.dex": 65,
+   "base:classes6.dex": 44,
+   "base:classes7.dex": 58,
+   "base:classes8.dex": 26,
+   "base:classes9.dex": 113,
+   "df_a_dex:classes.dex": 1,
+   "df_a_dex:classes13.dex": 8,
+   "df_a_dex:classes15.dex": 10,
+   "df_a_dex:classes16.dex": 25,
+   "df_a_dex:classes17.dex": 1,
+   "df_a_dex:classes18.dex": 4,
+   "df_a_dex:classes19.dex": 9,
+   "df_a_dex:classes2.dex": 14,
+   "df_a_dex:classes20.dex": 13,
+   "df_a_dex:classes21.dex": 40,
+   "df_a_dex:classes22.dex": 3,
+   "df_a_dex:classes23.dex": 18,
+   "df_a_dex:classes24.dex": 4,
+   "df_a_dex:classes25.dex": 10,
+   "df_a_dex:classes26.dex": 55,
+   "df_a_dex:classes27.dex": 19,
+   "df_a_dex:classes29.dex": 65,
+   "df_a_dex:classes3.dex": 21,
+   "df_a_dex:classes4.dex": 46,
+   "df_a_dex:classes5.dex": 3,
+   "df_a_dex:classes6.dex": 3,
+   "df_a_dex:classes9.dex": 12
+  },
+  "bytenn": {
+   "base:classes.dex": 5,
+   "base:classes14.dex": 2,
+   "base:classes15.dex": 3,
+   "base:classes2.dex": 7,
+   "base:classes5.dex": 2,
+   "base:classes6.dex": 19,
+   "base:classes7.dex": 1,
+   "base:classes9.dex": 6,
+   "df_a_dex:classes21.dex": 2,
+   "df_a_dex:classes26.dex": 3,
+   "df_a_dex:classes27.dex": 4,
+   "df_a_dex:classes28.dex": 3,
+   "df_a_dex:classes29.dex": 6,
+   "df_a_dex:classes3.dex": 1,
+   "df_a_dex:classes4.dex": 6
+  },
+  "accelerometer": {
+   "base:classes10.dex": 1,
+   "base:classes11.dex": 2,
+   "base:classes12.dex": 5,
+   "base:classes3.dex": 1,
+   "base:classes4.dex": 1,
+   "base:classes6.dex": 2,
+   "base:classes9.dex": 1,
+   "df_a_dex:classes15.dex": 6,
+   "df_a_dex:classes26.dex": 5,
+   "df_a_dex:classes28.dex": 1,
+   "df_a_dex:classes3.dex": 1
+  },
+  "RECORD_AUDIO": {
+   "base:classes10.dex": 1,
+   "base:classes11.dex": 1,
+   "base:classes12.dex": 1,
+   "base:classes13.dex": 1,
+   "base:classes14.dex": 1,
+   "base:classes15.dex": 1,
+   "base:classes3.dex": 1,
+   "base:classes4.dex": 1,
+   "base:classes7.dex": 1,
+   "base:classes8.dex": 3,
+   "base:classes9.dex": 1,
+   "df_a_dex:classes.dex": 1,
+   "df_a_dex:classes10.dex": 1,
+   "df_a_dex:classes12.dex": 2,
+   "df_a_dex:classes17.dex": 1,
+   "df_a_dex:classes19.dex": 3,
+   "df_a_dex:classes23.dex": 1,
+   "df_a_dex:classes24.dex": 2,
+   "df_a_dex:classes26.dex": 9,
+   "df_a_dex:classes27.dex": 1,
+   "df_a_dex:classes28.dex": 16,
+   "df_a_dex:classes3.dex": 1,
+   "df_a_dex:classes4.dex": 1,
+   "df_a_dex:classes5.dex": 1,
+   "df_a_dex:classes6.dex": 1,
+   "df_a_dex:classes7.dex": 1,
+   "df_a_dex:classes8.dex": 1
+  },
+  "typing": {
+   "base:classes10.dex": 1,
+   "base:classes12.dex": 27,
+   "base:classes13.dex": 10,
+   "base:classes14.dex": 7,
+   "base:classes15.dex": 5,
+   "base:classes2.dex": 11,
+   "base:classes3.dex": 2,
+   "base:classes5.dex": 22,
+   "base:classes8.dex": 13,
+   "df_a_dex:classes.dex": 21,
+   "df_a_dex:classes10.dex": 1,
+   "df_a_dex:classes11.dex": 2,
+   "df_a_dex:classes14.dex": 6,
+   "df_a_dex:classes15.dex": 4,
+   "df_a_dex:classes16.dex": 1,
+   "df_a_dex:classes17.dex": 10,
+   "df_a_dex:classes18.dex": 1,
+   "df_a_dex:classes19.dex": 12,
+   "df_a_dex:classes20.dex": 28,
+   "df_a_dex:classes21.dex": 3,
+   "df_a_dex:classes22.dex": 3,
+   "df_a_dex:classes27.dex": 2,
+   "df_a_dex:classes29.dex": 5,
+   "df_a_dex:classes3.dex": 1,
+   "df_a_dex:classes5.dex": 3,
+   "df_a_dex:classes6.dex": 16,
+   "df_a_dex:classes7.dex": 3
+  },
+  "is_charging": {
+   "base:classes10.dex": 2,
+   "base:classes12.dex": 1,
+   "base:classes2.dex": 2,
+   "base:classes9.dex": 1,
+   "df_a_dex:classes19.dex": 1,
+   "df_a_dex:classes26.dex": 1,
+   "df_a_dex:classes27.dex": 1,
+   "df_a_dex:classes28.dex": 1,
+   "df_a_dex:classes29.dex": 1,
+   "df_a_dex:classes3.dex": 1,
+   "df_a_dex:classes4.dex": 1
+  },
+  "getStreamVolume": {
+   "base:classes10.dex": 1,
+   "base:classes11.dex": 1,
+   "base:classes13.dex": 1,
+   "base:classes2.dex": 1,
+   "base:classes3.dex": 1,
+   "base:classes4.dex": 1,
+   "base:classes5.dex": 1,
+   "df_a_dex:classes10.dex": 1,
+   "df_a_dex:classes13.dex": 1,
+   "df_a_dex:classes16.dex": 1,
+   "df_a_dex:classes24.dex": 1,
+   "df_a_dex:classes26.dex": 1,
+   "df_a_dex:classes27.dex": 1,
+   "df_a_dex:classes28.dex": 1,
+   "df_a_dex:classes3.dex": 1,
+   "df_a_dex:classes4.dex": 1
+  },
+  "is_mute": {
+   "base:classes10.dex": 3,
+   "base:classes11.dex": 2,
+   "base:classes12.dex": 1,
+   "base:classes13.dex": 2,
+   "base:classes2.dex": 1,
+   "base:classes3.dex": 5,
+   "base:classes4.dex": 5,
+   "base:classes6.dex": 3,
+   "base:classes7.dex": 1,
+   "base:classes8.dex": 1,
+   "base:classes9.dex": 2,
+   "df_a_dex:classes.dex": 1,
+   "df_a_dex:classes11.dex": 1,
+   "df_a_dex:classes17.dex": 1,
+   "df_a_dex:classes18.dex": 2,
+   "df_a_dex:classes19.dex": 1,
+   "df_a_dex:classes22.dex": 2,
+   "df_a_dex:classes28.dex": 3,
+   "df_a_dex:classes29.dex": 1,
+   "df_a_dex:classes3.dex": 3,
+   "df_a_dex:classes4.dex": 1,
+   "df_a_dex:classes7.dex": 1,
+   "df_a_dex:classes8.dex": 1
+  },
+  "volume_level": {
+   "base:classes10.dex": 2,
+   "base:classes11.dex": 1,
+   "base:classes14.dex": 1,
+   "base:classes3.dex": 2,
+   "base:classes5.dex": 2,
+   "base:classes6.dex": 1,
+   "base:classes7.dex": 1,
+   "df_a_dex:classes20.dex": 2,
+   "df_a_dex:classes24.dex": 6,
+   "df_a_dex:classes9.dex": 1
+  },
+  "isWiredHeadsetOn": {
+   "base:classes10.dex": 1,
+   "base:classes2.dex": 1,
+   "df_a_dex:classes3.dex": 1,
+   "df_a_dex:classes4.dex": 2
+  },
+  "isBluetoothA2dpOn": {
+   "base:classes10.dex": 1,
+   "base:classes2.dex": 1,
+   "df_a_dex:classes3.dex": 1
+  },
+  "SmartHARService": {
+   "base:classes10.dex": 2,
+   "base:classes13.dex": 2,
+   "base:classes2.dex": 4,
+   "base:classes3.dex": 2,
+   "base:classes4.dex": 3,
+   "base:classes5.dex": 5,
+   "base:classes6.dex": 2,
+   "df_a_dex:classes21.dex": 2,
+   "df_a_dex:classes3.dex": 1,
+   "df_a_dex:classes4.dex": 3
+  },
+  "har_status": {
+   "base:classes10.dex": 1,
+   "base:classes11.dex": 1,
+   "base:classes14.dex": 1,
+   "base:classes6.dex": 1,
+   "df_a_dex:classes13.dex": 1,
+   "df_a_dex:classes24.dex": 1
+  },
+  "ambient_light": {
+   "base:classes11.dex": 1
+  },
+  "SCREEN_BRIGHTNESS": {
+   "base:classes11.dex": 1
+  },
+  "is_silent": {
+   "base:classes11.dex": 1,
+   "base:classes13.dex": 1,
+   "base:classes9.dex": 1,
+   "df_a_dex:classes26.dex": 1,
+   "df_a_dex:classes27.dex": 1
+  },
+  "kairos": {
+   "base:classes11.dex": 1,
+   "base:classes14.dex": 3,
+   "base:classes3.dex": 1,
+   "base:classes4.dex": 3,
+   "base:classes5.dex": 3,
+   "base:classes6.dex": 20,
+   "base:classes9.dex": 2,
+   "df_a_dex:classes22.dex": 1
+  },
+  "CameraManager": {
+   "base:classes12.dex": 1,
+   "base:classes3.dex": 2,
+   "base:classes4.dex": 2,
+   "df_a_dex:classes20.dex": 1,
+   "df_a_dex:classes21.dex": 1,
+   "df_a_dex:classes25.dex": 4,
+   "df_a_dex:classes26.dex": 5,
+   "df_a_dex:classes28.dex": 1,
+   "df_a_dex:classes4.dex": 1
+  },
+  "Landroid/hardware/camera2": {
+   "base:classes12.dex": 4,
+   "base:classes4.dex": 4,
+   "df_a_dex:classes20.dex": 4,
+   "df_a_dex:classes21.dex": 1,
+   "df_a_dex:classes23.dex": 3,
+   "df_a_dex:classes26.dex": 19,
+   "df_a_dex:classes28.dex": 26,
+   "df_a_dex:classes4.dex": 4
+  },
+  "AudioRecord": {
+   "base:classes13.dex": 1,
+   "base:classes15.dex": 12,
+   "base:classes3.dex": 5,
+   "base:classes4.dex": 6,
+   "base:classes8.dex": 5,
+   "base:classes9.dex": 2,
+   "df_a_dex:classes.dex": 1,
+   "df_a_dex:classes10.dex": 11,
+   "df_a_dex:classes12.dex": 26,
+   "df_a_dex:classes16.dex": 25,
+   "df_a_dex:classes17.dex": 3,
+   "df_a_dex:classes21.dex": 19,
+   "df_a_dex:classes24.dex": 7,
+   "df_a_dex:classes26.dex": 23,
+   "df_a_dex:classes27.dex": 4,
+   "df_a_dex:classes28.dex": 17,
+   "df_a_dex:classes3.dex": 10,
+   "df_a_dex:classes4.dex": 84,
+   "df_a_dex:classes5.dex": 1,
+   "df_a_dex:classes6.dex": 11,
+   "df_a_dex:classes7.dex": 19
+  },
+  "battery_pct": {
+   "base:classes13.dex": 1,
+   "base:classes2.dex": 1,
+   "base:classes4.dex": 2,
+   "base:classes6.dex": 1,
+   "df_a_dex:classes24.dex": 1,
+   "df_a_dex:classes28.dex": 1,
+   "df_a_dex:classes29.dex": 1,
+   "df_a_dex:classes3.dex": 1,
+   "df_a_dex:classes4.dex": 1
+  },
+  "SmartPlaytime": {
+   "base:classes13.dex": 2,
+   "base:classes2.dex": 4,
+   "base:classes5.dex": 4,
+   "base:classes6.dex": 5
+  },
+  "predicted_age_group": {
+   "base:classes13.dex": 1,
+   "base:classes3.dex": 1,
+   "base:classes4.dex": 1,
+   "df_a_dex:classes29.dex": 2
+  },
+  "age_group": {
+   "base:classes13.dex": 1,
+   "base:classes14.dex": 2,
+   "base:classes2.dex": 2,
+   "base:classes3.dex": 3,
+   "base:classes4.dex": 1,
+   "base:classes6.dex": 1,
+   "base:classes7.dex": 1,
+   "base:classes8.dex": 3,
+   "base:classes9.dex": 1,
+   "df_a_dex:classes.dex": 1,
+   "df_a_dex:classes11.dex": 2,
+   "df_a_dex:classes13.dex": 1,
+   "df_a_dex:classes19.dex": 1,
+   "df_a_dex:classes20.dex": 1,
+   "df_a_dex:classes23.dex": 1,
+   "df_a_dex:classes28.dex": 1,
+   "df_a_dex:classes29.dex": 2,
+   "df_a_dex:classes4.dex": 1,
+   "df_a_dex:classes6.dex": 2
+  },
+  "SmartIdleDetectionServiceImpl": {
+   "base:classes14.dex": 1,
+   "base:classes2.dex": 1,
+   "base:classes6.dex": 5
+  },
+  "SmartIdle": {
+   "base:classes14.dex": 1,
+   "base:classes2.dex": 4,
+   "base:classes4.dex": 2,
+   "base:classes5.dex": 2,
+   "base:classes6.dex": 9,
+   "df_a_dex:classes21.dex": 1,
+   "df_a_dex:classes29.dex": 2
+  },
+  "kairos_casper_next_open_predict": {
+   "base:classes14.dex": 1,
+   "base:classes9.dex": 1
+  },
+  "next_open_predict": {
+   "base:classes14.dex": 2,
+   "base:classes4.dex": 2,
+   "base:classes5.dex": 1,
+   "base:classes6.dex": 2,
+   "base:classes9.dex": 1
+  },
+  "SYSTEM_ALERT_WINDOW": {
+   "base:classes15.dex": 1,
+   "base:classes2.dex": 1,
+   "base:classes4.dex": 1,
+   "base:classes9.dex": 1,
+   "df_a_dex:classes23.dex": 1
+  },
+  "battery_status": {
+   "base:classes2.dex": 1
+  },
+  "is_headset": {
+   "base:classes2.dex": 1
+  },
+  "HEADSET_PLUG": {
+   "base:classes2.dex": 1,
+   "base:classes3.dex": 1,
+   "base:classes6.dex": 1,
+   "base:classes7.dex": 1,
+   "df_a_dex:classes10.dex": 1,
+   "df_a_dex:classes19.dex": 1,
+   "df_a_dex:classes24.dex": 1,
+   "df_a_dex:classes25.dex": 1,
+   "df_a_dex:classes27.dex": 1,
+   "df_a_dex:classes3.dex": 1,
+   "df_a_dex:classes4.dex": 5
+  },
+  "SSID": {
+   "base:classes2.dex": 4,
+   "base:classes3.dex": 7,
+   "base:classes4.dex": 5,
+   "base:classes5.dex": 1,
+   "base:classes8.dex": 2,
+   "base:classes9.dex": 1,
+   "df_a_dex:classes21.dex": 1,
+   "df_a_dex:classes4.dex": 1
+  },
+  "SmartPlaytimePredictServiceImpl": {
+   "base:classes2.dex": 1,
+   "base:classes6.dex": 1
+  },
+  "ByteNN": {
+   "base:classes2.dex": 4,
+   "base:classes6.dex": 2,
+   "df_a_dex:classes4.dex": 1
+  },
+  "IByteNNSpi": {
+   "base:classes2.dex": 2,
+   "df_a_dex:classes4.dex": 1
+  },
+  "getDefaultSensor": {
+   "base:classes3.dex": 1,
+   "base:classes4.dex": 1,
+   "base:classes6.dex": 1
+  },
+  "getSensorList": {
+   "base:classes3.dex": 1,
+   "base:classes4.dex": 1
+  },
+  "getLastKnownLocation": {
+   "base:classes3.dex": 1,
+   "base:classes4.dex": 1,
+   "base:classes8.dex": 2
+  },
+  "requestLocationUpdates": {
+   "base:classes3.dex": 1,
+   "base:classes8.dex": 2,
+   "df_a_dex:classes2.dex": 1
+  },
+  "MediaRecorder": {
+   "base:classes3.dex": 4,
+   "df_a_dex:classes28.dex": 1,
+   "df_a_dex:classes4.dex": 8
+  },
+  "getScanResults": {
+   "base:classes3.dex": 1,
+   "base:classes4.dex": 1
+  },
+  "BSSID": {
+   "base:classes3.dex": 3,
+   "base:classes4.dex": 1,
+   "base:classes8.dex": 1
+  },
+  "BluetoothAdapter": {
+   "base:classes3.dex": 1,
+   "df_a_dex:classes10.dex": 1,
+   "df_a_dex:classes27.dex": 1,
+   "df_a_dex:classes28.dex": 1,
+   "df_a_dex:classes3.dex": 1,
+   "df_a_dex:classes8.dex": 1
+  },
+  "rec_finish": {
+   "base:classes3.dex": 4,
+   "base:classes4.dex": 1,
+   "df_a_dex:classes24.dex": 2
+  },
+  "gyroscope": {
+   "base:classes4.dex": 3,
+   "base:classes6.dex": 2,
+   "base:classes8.dex": 2,
+   "base:classes9.dex": 19,
+   "df_a_dex:classes10.dex": 1,
+   "df_a_dex:classes21.dex": 11,
+   "df_a_dex:classes28.dex": 1,
+   "df_a_dex:classes3.dex": 1
+  },
+  "ACCESS_WIFI_STATE": {
+   "base:classes4.dex": 1,
+   "df_a_dex:classes4.dex": 1
+  },
+  "har_predict": {
+   "base:classes4.dex": 2
+  },
+  "lie_down": {
+   "base:classes4.dex": 1
+  },
+  "rec_skip": {
+   "base:classes4.dex": 2,
+   "df_a_dex:classes22.dex": 2,
+   "df_a_dex:classes24.dex": 1
+  },
+  "playtime_ml": {
+   "base:classes5.dex": 2,
+   "base:classes6.dex": 1,
+   "df_a_dex:classes25.dex": 1,
+   "df_a_dex:classes7.dex": 1
+  },
+  "rec_follow": {
+   "base:classes5.dex": 1,
+   "df_a_dex:classes22.dex": 1,
+   "df_a_dex:classes24.dex": 1
+  },
+  "light_sensor": {
+   "base:classes6.dex": 1,
+   "base:classes9.dex": 4,
+   "df_a_dex:classes10.dex": 1,
+   "df_a_dex:classes19.dex": 1,
+   "df_a_dex:classes21.dex": 3,
+   "df_a_dex:classes26.dex": 2,
+   "df_a_dex:classes7.dex": 1
+  },
+  "enhance_drowsy": {
+   "base:classes6.dex": 2
+  },
+  "prediction_minutes": {
+   "base:classes6.dex": 1
+  },
+  "TYPE_LIGHT": {
+   "base:classes8.dex": 1,
+   "df_a_dex:classes.dex": 1
+  },
+  "DETECT_SCREEN_RECORDING": {
+   "base:classes9.dex": 1
+  },
+  "idle_ms": {
+   "df_a_dex:classes.dex": 1,
+   "df_a_dex:classes24.dex": 1,
+   "df_a_dex:classes28.dex": 1
+  },
+  "BLUETOOTH_CONNECT": {
+   "df_a_dex:classes10.dex": 1,
+   "df_a_dex:classes19.dex": 1,
+   "df_a_dex:classes27.dex": 1,
+   "df_a_dex:classes3.dex": 1
+  },
+  "ACCESS_LOCAL_NETWORK": {
+   "df_a_dex:classes17.dex": 1
+  },
+  "BLUETOOTH_SCAN": {
+   "df_a_dex:classes19.dex": 1
+  },
+  "FusedLocationProvider": {
+   "df_a_dex:classes23.dex": 1
+  },
+  "ringer_mode": {
+   "df_a_dex:classes24.dex": 1
+  },
+  "rec_like": {
+   "df_a_dex:classes24.dex": 1
+  },
+  "rec_comment": {
+   "df_a_dex:classes24.dex": 1
+  },
+  "takePicture": {
+   "df_a_dex:classes26.dex": 2,
+   "df_a_dex:classes28.dex": 13
+  },
+  "BluetoothLeScanner": {
+   "df_a_dex:classes28.dex": 2
+  },
+  "BluetoothManager": {
+   "df_a_dex:classes28.dex": 1,
+   "df_a_dex:classes3.dex": 1,
+   "df_a_dex:classes4.dex": 9,
+   "df_a_dex:classes8.dex": 1
+  },
+  "magnetic_field": {
+   "df_a_dex:classes4.dex": 1
+  },
+  "STREAM_MUSIC": {
+   "df_a_dex:classes4.dex": 1
+  },
+  "raw_keyword": {
+   "df_a_dex:classes6.dex": 1
+  }
+ },
+ "samples": {
+  "Accelerometer": {
+   "dex": "base:classes.dex",
+   "context": "AccelerometerChange"
+  },
+  "Gyroscope": {
+   "dex": "base:classes.dex",
+   "context": "GyroscopeChange"
+  },
+  "SensorManager": {
+   "dex": "base:classes.dex",
+   "context": " Landroid/hardware/SensorManager;"
+  },
+  "registerListener": {
+   "dex": "base:classes.dex",
+   "context": "registerListeners error"
+  },
+  "SensorEvent": {
+   "dex": "base:classes.dex",
+   "context": "Landroid/hardware/SensorEvent;"
+  },
+  "Landroid/hardware/Sensor;": {
+   "dex": "base:classes.dex",
+   "context": "Landroid/hardware/Sensor;"
+  },
+  "ACCESS_FINE_LOCATION": {
+   "dex": "base:classes.dex",
+   "context": "'android.permission.ACCESS_FINE_LOCATION"
+  },
+  "ACCESS_COARSE_LOCATION": {
+   "dex": "base:classes.dex",
+   "context": ")android.permission.ACCESS_COARSE_LOCATION"
+  },
+  "LocationManager": {
+   "dex": "base:classes.dex",
+   "context": "\"Landroid/location/LocationManager;"
+  },
+  "MotionEvent": {
+   "dex": "base:classes.dex",
+   "context": "1GestureThroughProcessor@6e9c.replayMotionEvents$1"
+  },
+  "onTouchEvent": {
+   "dex": "base:classes.dex",
+   "context": "BEFGameView@9f31.onTouchEvent$1"
+  },
+  "VelocityTracker": {
+   "dex": "base:classes.dex",
+   "context": "Landroid/view/VelocityTracker;"
+  },
+  "InputMethodManager": {
+   "dex": "base:classes.dex",
+   "context": "-Landroid/view/inputmethod/InputMethodManager;"
+  },
+  "KeyEvent": {
+   "dex": "base:classes.dex",
+   "context": "FocusOwnerImpl:dispatchKeyEvent"
+  },
+  "onKeyDown": {
+   "dex": "base:classes.dex",
+   "context": "onKeyDown"
+  },
+  "BatteryManager": {
+   "dex": "base:classes.dex",
+   "context": "Landroid/os/BatteryManager;"
+  },
+  "charging": {
+   "dex": "base:classes.dex",
+   "context": ", charging="
+  },
+  "screen_brightness": {
+   "dex": "base:classes.dex",
+   "context": "screen_brightness"
+  },
+  "brightness": {
+   "dex": "base:classes.dex",
+   "context": "screen_brightness"
+  },
+  "AudioManager": {
+   "dex": "base:classes.dex",
+   "context": "7Landroid/media/AudioManager$OnAudioFocusChangeListener;"
+  },
+  "AudioDeviceInfo": {
+   "dex": "base:classes.dex",
+   "context": "Landroid/media/AudioDeviceInfo;"
+  },
+  "WifiManager": {
+   "dex": "base:classes.dex",
+   "context": "Landroid/net/wifi/WifiManager;"
+  },
+  "WifiInfo": {
+   "dex": "base:classes.dex",
+   "context": "Landroid/net/wifi/WifiInfo;"
+  },
+  "Pitaya": {
+   "dex": "base:classes.dex",
+   "context": "InitPitayaHandler"
+  },
+  "pitaya": {
+   "dex": "base:classes.dex",
+   "context": "&Lcom/bytedance/pitaya/api/IPitayaCore;"
+  },
+  "bytenn": {
+   "dex": "base:classes.dex",
+   "context": ")\"description\": \"bytenn ab test interface\""
+  },
+  "accelerometer": {
+   "dex": "base:classes10.dex",
+   "context": "live_gift_accelerometer_setting"
+  },
+  "RECORD_AUDIO": {
+   "dex": "base:classes10.dex",
+   "context": "android.permission.RECORD_AUDIO"
+  },
+  "typing": {
+   "dex": "base:classes10.dex",
+   "context": "share_panel_typing"
+  },
+  "is_charging": {
+   "dex": "base:classes10.dex",
+   "context": "is_charging"
+  },
+  "getStreamVolume": {
+   "dex": "base:classes10.dex",
+   "context": "getStreamVolume"
+  },
+  "is_mute": {
+   "dex": "base:classes10.dex",
+   "context": "is_mute"
+  },
+  "volume_level": {
+   "dex": "base:classes10.dex",
+   "context": "\"link_mic_enable_talk_volume_levels"
+  },
+  "isWiredHeadsetOn": {
+   "dex": "base:classes10.dex",
+   "context": "isWiredHeadsetOn"
+  },
+  "isBluetoothA2dpOn": {
+   "dex": "base:classes10.dex",
+   "context": "isBluetoothA2dpOn"
+  },
+  "SmartHARService": {
+   "dex": "base:classes10.dex",
+   "context": "2Lcom/ss/android/ugc/aweme/ml/api/ISmartHARService;"
+  },
+  "har_status": {
+   "dex": "base:classes10.dex",
+   "context": "livesdk_har_status"
+  },
+  "ambient_light": {
+   "dex": "base:classes11.dex",
+   "context": "ambient_light"
+  },
+  "SCREEN_BRIGHTNESS": {
+   "dex": "base:classes11.dex",
+   "context": " LIVE_SCREEN_BRIGHTNESS_DOWNGRADE"
+  },
+  "is_silent": {
+   "dex": "base:classes11.dex",
+   "context": "is_silent_install"
+  },
+  "kairos": {
+   "dex": "base:classes11.dex",
+   "context": "kairos_service_enable"
+  },
+  "CameraManager": {
+   "dex": "base:classes12.dex",
+   "context": "(Landroid/hardware/camera2/CameraManager;"
+  },
+  "Landroid/hardware/camera2": {
+   "dex": "base:classes12.dex",
+   "context": "4Landroid/hardware/camera2/CameraCharacteristics$Key;"
+  },
+  "AudioRecord": {
+   "dex": "base:classes13.dex",
+   "context": "9Lcom/ss/android/ugc/aweme/audiorecord/AudioRecorderParam;"
+  },
+  "battery_pct": {
+   "dex": "base:classes13.dex",
+   "context": "battery_pct"
+  },
+  "SmartPlaytime": {
+   "dex": "base:classes13.dex",
+   "context": "?Lcom/ss/android/ugc/aweme/ml/infra/SmartPlaytimePredictService;"
+  },
+  "predicted_age_group": {
+   "dex": "base:classes13.dex",
+   "context": "predicted_age_group"
+  },
+  "age_group": {
+   "dex": "base:classes13.dex",
+   "context": "predicted_age_group"
+  },
+  "SmartIdleDetectionServiceImpl": {
+   "dex": "base:classes14.dex",
+   "context": "ELcom/ss/android/ugc/aweme/ml/impl/idle/SmartIdleDetectionServiceImpl;"
+  },
+  "SmartIdle": {
+   "dex": "base:classes14.dex",
+   "context": "ELcom/ss/android/ugc/aweme/ml/impl/idle/SmartIdleDetectionServiceImpl;"
+  },
+  "kairos_casper_next_open_predict": {
+   "dex": "base:classes14.dex",
+   "context": "kairos_casper_next_open_predict"
+  },
+  "next_open_predict": {
+   "dex": "base:classes14.dex",
+   "context": "kairos_casper_next_open_predict"
+  },
+  "SYSTEM_ALERT_WINDOW": {
+   "dex": "base:classes15.dex",
+   "context": "&android.permission.SYSTEM_ALERT_WINDOW"
+  },
+  "battery_status": {
+   "dex": "base:classes2.dex",
+   "context": "cur_battery_status"
+  },
+  "is_headset": {
+   "dex": "base:classes2.dex",
+   "context": "is_headset"
+  },
+  "HEADSET_PLUG": {
+   "dex": "base:classes2.dex",
+   "context": "\"android.intent.action.HEADSET_PLUG"
+  },
+  "SSID": {
+   "dex": "base:classes2.dex",
+   "context": "droid_common_applog_AppLog_com_ss_android_ugc_aweme_legoImp_task_InitModules_getSSIDs"
+  },
+  "SmartPlaytimePredictServiceImpl": {
+   "dex": "base:classes2.dex",
+   "context": "CLcom/ss/android/ugc/aweme/ml/infra/SmartPlaytimePredictServiceImpl;"
+  },
+  "ByteNN": {
+   "dex": "base:classes2.dex",
+   "context": "(com.tiktok.android.bytenn.llm.IByteNNSpi"
+  },
+  "IByteNNSpi": {
+   "dex": "base:classes2.dex",
+   "context": "(com.tiktok.android.bytenn.llm.IByteNNSpi"
+  },
+  "getDefaultSensor": {
+   "dex": "base:classes3.dex",
+   "context": "/android.hardware.SensorManager.getDefaultSensor"
+  },
+  "getSensorList": {
+   "dex": "base:classes3.dex",
+   "context": ",android.hardware.SensorManager.getSensorList"
+  },
+  "getLastKnownLocation": {
+   "dex": "base:classes3.dex",
+   "context": "5android.location.LocationManager.getLastKnownLocation"
+  },
+  "requestLocationUpdates": {
+   "dex": "base:classes3.dex",
+   "context": "7android.location.LocationManager.requestLocationUpdates"
+  },
+  "MediaRecorder": {
+   "dex": "base:classes3.dex",
+   "context": "#android.media.MediaRecorder.prepare"
+  },
+  "getScanResults": {
+   "dex": "base:classes3.dex",
+   "context": "+android.net.wifi.WifiManager.getScanResults"
+  },
+  "BSSID": {
+   "dex": "base:classes3.dex",
+   "context": "!android.net.wifi.ScanResult.BSSID"
+  },
+  "BluetoothAdapter": {
+   "dex": "base:classes3.dex",
+   "context": "-android.bluetooth.BluetoothAdapter.getAddress"
+  },
+  "rec_finish": {
+   "dex": "base:classes3.dex",
+   "context": "SALTER TABLE cold_cache_mode_feed_pb ADD COLUMN rec_finish REAL NOT NULL DEFAULT 0.0"
+  },
+  "gyroscope": {
+   "dex": "base:classes4.dex",
+   "context": "on\": \"enable camera2 abort session capture\"},{\"key\": \"ve_enable_camera2_monitor_gyroscope\",\"dataType\": 0,\"defaultVal\": false,\"description\": \"enable monitor gyroscope for camera2 focus\"},{\"key\": \"ve_enable_force_close_camera_opt\",\"dataType\":"
+  },
+  "ACCESS_WIFI_STATE": {
+   "dex": "base:classes4.dex",
+   "context": "$android.permission.ACCESS_WIFI_STATE"
+  },
+  "har_predict": {
+   "dex": "base:classes4.dex",
+   "context": "enable_har_predict"
+  },
+  "lie_down": {
+   "dex": "base:classes4.dex",
+   "context": "lie_down_percent"
+  },
+  "rec_skip": {
+   "dex": "base:classes4.dex",
+   "context": "onPlayPrepare: rec_skip:"
+  },
+  "playtime_ml": {
+   "dex": "base:classes5.dex",
+   "context": "playtime_ml"
+  },
+  "rec_follow": {
+   "dex": "base:classes5.dex",
+   "context": "rec_follow"
+  },
+  "light_sensor": {
+   "dex": "base:classes6.dex",
+   "context": "*bpea-social_avatar_auto_flash_light_sensor"
+  },
+  "enhance_drowsy": {
+   "dex": "base:classes6.dex",
+   "context": "enhance_drowsy"
+  },
+  "prediction_minutes": {
+   "dex": "base:classes6.dex",
+   "context": "prediction_minutes"
+  },
+  "TYPE_LIGHT": {
+   "dex": "base:classes8.dex",
+   "context": "(TYPE_LIGHT_INTERACTION_FREQUENCY_CONTROL"
+  },
+  "DETECT_SCREEN_RECORDING": {
+   "dex": "base:classes9.dex",
+   "context": "*android.permission.DETECT_SCREEN_RECORDING"
+  },
+  "idle_ms": {
+   "dex": "df_a_dex:classes.dex",
+   "context": "mall_idle_ms"
+  },
+  "BLUETOOTH_CONNECT": {
+   "dex": "df_a_dex:classes10.dex",
+   "context": "$android.permission.BLUETOOTH_CONNECT"
+  },
+  "ACCESS_LOCAL_NETWORK": {
+   "dex": "df_a_dex:classes17.dex",
+   "context": "'android.permission.ACCESS_LOCAL_NETWORK"
+  },
+  "BLUETOOTH_SCAN": {
+   "dex": "df_a_dex:classes19.dex",
+   "context": "!android.permission.BLUETOOTH_SCAN"
+  },
+  "FusedLocationProvider": {
+   "dex": "df_a_dex:classes23.dex",
+   "context": "Gcom.google.android.gms.location.internal.IFusedLocationProviderCallback"
+  },
+  "ringer_mode": {
+   "dex": "df_a_dex:classes24.dex",
+   "context": "ringer_mode"
+  },
+  "rec_like": {
+   "dex": "df_a_dex:classes24.dex",
+   "context": "rec_like_model_score"
+  },
+  "rec_comment": {
+   "dex": "df_a_dex:classes24.dex",
+   "context": "rec_comment"
+  },
+  "takePicture": {
+   "dex": "df_a_dex:classes26.dex",
+   "context": "7KYCCameraManager@32ab.takePicture$1$onConfigureFailed$1"
+  },
+  "BluetoothLeScanner": {
+   "dex": "df_a_dex:classes28.dex",
+   "context": ")Landroid/bluetooth/le/BluetoothLeScanner;"
+  },
+  "BluetoothManager": {
+   "dex": "df_a_dex:classes28.dex",
+   "context": "$Landroid/bluetooth/BluetoothManager;"
+  },
+  "magnetic_field": {
+   "dex": "df_a_dex:classes4.dex",
+   "context": "android.sensor.magnetic_field"
+  },
+  "STREAM_MUSIC": {
+   "dex": "df_a_dex:classes4.dex",
+   "context": "STREAM_MUSIC"
+  },
+  "raw_keyword": {
+   "dex": "df_a_dex:classes6.dex",
+   "context": "raw_keyword"
+  }
+ }
+}

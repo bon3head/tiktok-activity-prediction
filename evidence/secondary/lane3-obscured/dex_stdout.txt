@@ -1,0 +1,867 @@
+zip_so unique 26
+lib/arm64-v8a/libdex_df_pns_biz.so 2371 nested [('classes.dex', 2248)] anchor_cnt 0
+lib/arm64-v8a/libdex_df_location.so 177639 nested [('classes.dex', 177516)] anchor_cnt 0
+lib/arm64-v8a/libdex_df_line.so 59319 nested [('classes.dex', 59196)] anchor_cnt 0
+lib/arm64-v8a/libdex_df_kakao.so 172439 nested [('classes.dex', 172316)] anchor_cnt 0
+lib/arm64-v8a/libdex_df_im_enterchat.so 1327 nested [('classes.dex', 1204)] anchor_cnt 0
+lib/arm64-v8a/libdex_df_livesdk_module.so 1335 nested [('classes.dex', 1212)] anchor_cnt 0
+lib/arm64-v8a/libdex_df_social_fi.so 1311 nested [('classes.dex', 1188)] anchor_cnt 0
+lib/arm64-v8a/libdex_df_kids_mode.so 549407 nested [('classes.dex', 549284)] anchor_cnt 0
+lib/arm64-v8a/libdex_df_oppo_hyperboost.so 99831 nested [('classes.dex', 99708)] anchor_cnt 1
+lib/arm64-v8a/libdex_df_music_dsp.so 1345751 nested [('classes.dex', 1345628)] anchor_cnt 0
+lib/arm64-v8a/libdex_df_ship.so 14040349 nested [('classes2.dex', 4658672), ('classes.dex', 9381452)] anchor_cnt 63
+lib/arm64-v8a/libdex_df_live_cast.so 2153503 nested [('classes.dex', 2153380)] anchor_cnt 0
+lib/arm64-v8a/libdex_df_camera_biz.so 13975953 nested [('classes2.dex', 3572748), ('classes.dex', 10402980)] anchor_cnt 10
+lib/arm64-v8a/libdex_df_pipo_bnpl.so 2913175 nested [('classes.dex', 2913052)] anchor_cnt 0
+lib/arm64-v8a/libdex_df_ccdc_impl_ocr.so 455591 nested [('classes.dex', 455468)] anchor_cnt 0
+lib/arm64-v8a/libdex_df_search_biz.so 4584791 nested [('classes.dex', 4584668)] anchor_cnt 1
+lib/arm64-v8a/libdex_df_pipo_external_payments.so 285319 nested [('classes.dex', 285196)] anchor_cnt 1
+lib/arm64-v8a/libdex_df_wallpaper_main.so 93347 nested [('classes.dex', 93224)] anchor_cnt 0
+lib/arm64-v8a/libdex_df_im_bootfinish.so 5993479 nested [('classes.dex', 5993356)] anchor_cnt 4
+lib/arm64-v8a/libdex_df_camera.so 2671 nested [('classes.dex', 2548)] anchor_cnt 0
+lib/arm64-v8a/libdex_df_pitaya.so 247747 nested [('classes.dex', 247624)] anchor_cnt 1
+lib/arm64-v8a/libdex_df_gemini_nano.so 492087 nested [('classes.dex', 491964)] anchor_cnt 1
+lib/arm64-v8a/libdex_df_transsion.so 2619 nested [('classes.dex', 2496)] anchor_cnt 0
+lib/arm64-v8a/libdex_df_player.so 1799 nested [('classes.dex', 1676)] anchor_cnt 0
+lib/arm64-v8a/libdex_df_ttwebview.so 73499 nested [('classes.dex', 73376)] anchor_cnt 0
+lib/armeabi-v7a/libdex_df_c2pa_fake.so 54307 nested [('classes.dex', 54184)] anchor_cnt 0
+
+elf ai-ish so [
+ {
+  "apk": "df_pitaya.config.arm64_v8a.apk",
+  "entry": "lib/arm64-v8a/libByteAIDT.so",
+  "size": 34648
+ },
+ {
+  "apk": "df_pitaya.config.arm64_v8a.apk",
+  "entry": "lib/arm64-v8a/libByteAINN.so",
+  "size": 51096
+ },
+ {
+  "apk": "config.arm64_v8a.apk",
+  "entry": "lib/arm64-v8a/libbytenn.so",
+  "size": 3131264
+ },
+ {
+  "apk": "df_ship.config.arm64_v8a.apk",
+  "entry": "lib/arm64-v8a/libbytennllm-jni.so",
+  "size": 149560
+ },
+ {
+  "apk": "df_ship.config.arm64_v8a.apk",
+  "entry": "lib/arm64-v8a/libbytennllm.so",
+  "size": 1672960
+ },
+ {
+  "apk": "config.arm64_v8a.apk",
+  "entry": "lib/arm64-v8a/libbytennwrapper.so",
+  "size": 51232
+ },
+ {
+  "apk": "config.arm64_v8a.apk",
+  "entry": "lib/arm64-v8a/libc++_shared.so",
+  "size": 919888
+ },
+ {
+  "apk": "df_ship.config.arm64_v8a.apk",
+  "entry": "lib/arm64-v8a/libclient_ai_impl_df_jni.so",
+  "size": 198712
+ },
+ {
+  "apk": "config.arm64_v8a.apk",
+  "entry": "lib/arm64-v8a/libfly-main-color-lib.so",
+  "size": 50872
+ },
+ {
+  "apk": "config.arm64_v8a.apk",
+  "entry": "lib/arm64-v8a/libgaia_lib.so",
+  "size": 477312
+ },
+ {
+  "apk": "config.arm64_v8a.apk",
+  "entry": "lib/arm64-v8a/libhprof_tailor.so",
+  "size": 96944
+ },
+ {
+  "apk": "config.arm64_v8a.apk",
+  "entry": "lib/arm64-v8a/libnpth_repair.so",
+  "size": 27896
+ },
+ {
+  "apk": "config.arm64_v8a.apk",
+  "entry": "lib/arm64-v8a/libtailor.so",
+  "size": 67664
+ },
+ {
+  "apk": "df_m2_player_combo.config.arm64_v8a.apk",
+  "entry": "lib/arm64-v8a/libttmediaiocore_plugin.so",
+  "size": 18184
+ },
+ {
+  "apk": "df_ship.config.arm64_v8a.apk",
+  "entry": "lib/arm64-v8a/libug_share_sort.so",
+  "size": 510064
+ },
+ {
+  "apk": "df_pitaya.config.armeabi_v7a.apk",
+  "entry": "lib/armeabi-v7a/libByteAIDT.so",
+  "size": 17964
+ },
+ {
+  "apk": "df_pitaya.config.armeabi_v7a.apk",
+  "entry": "lib/armeabi-v7a/libByteAINN.so",
+  "size": 34392
+ },
+ {
+  "apk": "config.armeabi_v7a.apk",
+  "entry": "lib/armeabi-v7a/libbytenn.so",
+  "size": 2270908
+ },
+ {
+  "apk": "df_ship.config.armeabi_v7a.apk",
+  "entry": "lib/armeabi-v7a/libbytennllm-jni.so",
+  "size": 95844
+ },
+ {
+  "apk": "df_ship.config.armeabi_v7a.apk",
+  "entry": "lib/armeabi-v7a/libbytennllm.so",
+  "size": 1316532
+ },
+ {
+  "apk": "config.armeabi_v7a.apk",
+  "entry": "lib/armeabi-v7a/libbytennwrapper.so",
+  "size": 38488
+ },
+ {
+  "apk": "config.armeabi_v7a.apk",
+  "entry": "lib/armeabi-v7a/libc++_shared.so",
+  "size": 558904
+ },
+ {
+  "apk": "df_ship.config.armeabi_v7a.apk",
+  "entry": "lib/armeabi-v7a/libclient_ai_impl_df_jni.so",
+  "size": 153228
+ },
+ {
+  "apk": "config.armeabi_v7a.apk",
+  "entry": "lib/armeabi-v7a/libfly-main-color-lib.so",
+  "size": 38488
+ },
+ {
+  "apk": "config.armeabi_v7a.apk",
+  "entry": "lib/armeabi-v7a/libgaia_lib.so",
+  "size": 345912
+ },
+ {
+  "apk": "config.armeabi_v7a.apk",
+  "entry": "lib/armeabi-v7a/libhprof_tailor.so",
+  "size": 50320
+ },
+ {
+  "apk": "config.armeabi_v7a.apk",
+  "entry": "lib/armeabi-v7a/libnpth_repair.so",
+  "size": 21004
+ },
+ {
+  "apk": "config.armeabi_v7a.apk",
+  "entry": "lib/armeabi-v7a/libtailor.so",
+  "size": 34420
+ },
+ {
+  "apk": "df_m2_player_combo.config.armeabi_v7a.apk",
+  "entry": "lib/armeabi-v7a/libttmediaiocore_plugin.so",
+  "size": 13916
+ },
+ {
+  "apk": "df_ship.config.armeabi_v7a.apk",
+  "entry": "lib/armeabi-v7a/libug_share_sort.so",
+  "size": 513716
+ }
+]
+
+config_hits 7 [
+ {
+  "apk": "com.zhiliaoapp.musically.apk",
+  "entry": "assets/dynamic_feature_install/df_gemini_nano.json",
+  "match": "bytenn",
+  "context": "no\"     ],     \"serviceKeys\": [         \"com.tiktok.android.bytenn.llm.IGeminiNanoSpi\"     ] } "
+ },
+ {
+  "apk": "com.zhiliaoapp.musically.apk",
+  "entry": "assets/dynamic_feature_install/df_ship.json",
+  "match": "bytenn",
+  "context": "ss.android.ugc.xtrace.IXtrace\",         \"com.tiktok.android.bytenn.llm.IByteNNSpi\",         \"com.ugc.android.clientai.lang.ILa"
+ },
+ {
+  "apk": "com.zhiliaoapp.musically.apk",
+  "entry": "assets/dynamic_feature_install/df_ship.json",
+  "match": "ByteNN",
+  "context": "gc.xtrace.IXtrace\",         \"com.tiktok.android.bytenn.llm.IByteNNSpi\",         \"com.ugc.android.clientai.lang.ILangExecutionB"
+ },
+ {
+  "apk": "com.zhiliaoapp.musically.apk",
+  "entry": "assets/tiktok_live_link_mic_local/tracker_config.json",
+  "match": "lying",
+  "context": "oom_id\":\"\",\"anchor_id\":\"\",\"live_type\":\"\",\"guest_cnt\":\"\",\"applying_guest_cnt\":\"\",\"is_applying\":\"\",\"layout_id\":\"\",\"link_page_en"
+ },
+ {
+  "apk": "com.zhiliaoapp.musically.apk",
+  "entry": "assets/tiktok_live_link_mic_local/tracker_config.json",
+  "match": "lying",
+  "context": "live_type\":\"\",\"guest_cnt\":\"\",\"applying_guest_cnt\":\"\",\"is_applying\":\"\",\"layout_id\":\"\",\"link_page_entrance\":\"\",\"guest_permissio"
+ },
+ {
+  "apk": "df_pipo_bnpl.apk",
+  "entry": "assets/pipo_default_country.json",
+  "match": "lying",
+  "context": "   },     {         \"country_name\": \"United States Minor Outlying Islands\",         \"country_code\": \"UM\",         \"country_of"
+ },
+ {
+  "apk": "df_pipo_bnpl.apk",
+  "entry": "assets/pipo_default_country.json",
+  "match": "lying",
+  "context": "M\",         \"country_of_residence\": \"United States Minor Outlying Islands\",         \"nationality_and_citizenship\": \"American\""
+ }
+]
+
+DEX com.zhiliaoapp.musically.apk classes10.dex strings 82155 types 26847 short_ratio 0.007 anchor_strings 21 ml_types 26
+ anchors: ['Array<FlyingGiftConfig>', 'Lcom/bytedance/android/livesdk/gift/model/FlyingMicResources;', 'Lcom/ss/android/ugc/aweme/ml/api/ISmartHARService;', 'Lcom/ss/android/ugc/aweme/ml/api/SmartHARService;', 'LiveHarService', 'LiveHarService@8248.harPredictRunnable$1', 'board_applying_period', 'cloneUnderlyingBitmapReference', 'com.bytedance.android.livesdk.livesetting.linkmic.LivesdkMultiGuestFlyingGiftConfigSetting', 'flyingMicResources', 'flyingMicResourcesV2', 'flying_mic_resources', 'flying_mic_resources_v2', 'getUnderlyingBitmap', 'has_applying_board', 'live_flying_mic_config', 'livesdk_multi_guest_flying_gift_config', 'timerTriggerSmartHarPredict start:', 'triggerSmartHarPredict', 'triggerSmartHarPredict result: ', 'triggerSmartHarPredict start']
+ siblings: [
+ {
+  "package": "Lcom/ss/android/ugc/aweme/ml/api",
+  "types": 14,
+  "short_le2": 0,
+  "examples": [
+   "Lcom/ss/android/ugc/aweme/ml/api/IMLCommonService;",
+   "Lcom/ss/android/ugc/aweme/ml/api/IMLDataCenterService;",
+   "Lcom/ss/android/ugc/aweme/ml/api/ISmartDataTrackerService;",
+   "Lcom/ss/android/ugc/aweme/ml/api/ISmartHARService;",
+   "Lcom/ss/android/ugc/aweme/ml/api/MLCommonService;",
+   "Lcom/ss/android/ugc/aweme/ml/api/MLDataCenterService;",
+   "Lcom/ss/android/ugc/aweme/ml/api/SearchDescClientAITranslationConfig;",
+   "Lcom/ss/android/ugc/aweme/ml/api/SearchDescClientAITranslationContext;",
+   "Lcom/ss/android/ugc/aweme/ml/api/SearchDescClientAITranslationDecision;",
+   "Lcom/ss/android/ugc/aweme/ml/api/SearchDescClientAITranslationSpi;",
+   "Lcom/ss/android/ugc/aweme/ml/api/SmartDataTrackerService;",
+   "Lcom/ss/android/ugc/aweme/ml/api/SmartFeedLoadMoreService;",
+   "Lcom/ss/android/ugc/aweme/ml/api/SmartHARService;",
+   "Lcom/ss/android/ugc/aweme/ml/api/SmartOHRService;"
+  ]
+ },
+ {
+  "package": "Lcom/bytedance/android/livesdk/gift/model",
+  "types": 20,
+  "short_le2": 0,
+  "examples": [
+   "Lcom/bytedance/android/livesdk/gift/model/AssetBundle;",
+   "Lcom/bytedance/android/livesdk/gift/model/CpcPromptResponse;",
+   "Lcom/bytedance/android/livesdk/gift/model/CrossScreenSeiInfo;",
+   "Lcom/bytedance/android/livesdk/gift/model/DynamicRestriction;",
+   "Lcom/bytedance/android/livesdk/gift/model/FlyingMicResources;",
+   "Lcom/bytedance/android/livesdk/gift/model/GiftEffect;",
+   "Lcom/bytedance/android/livesdk/gift/model/GiftListResult;",
+   "Lcom/bytedance/android/livesdk/gift/model/GiftNotice;",
+   "Lcom/bytedance/android/livesdk/gift/model/GiftsInfo$LevelUpGiftInfo;",
+   "Lcom/bytedance/android/livesdk/gift/model/LiveCoinConsumptionInput;",
+   "Lcom/bytedance/android/livesdk/gift/model/LiveStreamGoal;",
+   "Lcom/bytedance/android/livesdk/gift/model/LiveStreamGoalIndicator;",
+   "Lcom/bytedance/android/livesdk/gift/model/LiveStreamGoalServerMessage;",
+   "Lcom/bytedance/android/livesdk/gift/model/LiveStreamSubGoal;",
+   "Lcom/bytedance/android/livesdk/gift/model/MatchInfo;",
+   "Lcom/bytedance/android/livesdk/gift/model/Prop;",
+   "Lcom/bytedance/android/livesdk/gift/model/SecondaryEffectInfo;",
+   "Lcom/bytedance/android/livesdk/gift/model/SendGiftResult;",
+   "Lcom/bytedance/android/livesdk/gift/model/WishListResponse$WishList;",
+   "Lcom/bytedance/android/livesdk/gift/model/WishListUpdateMessage;"
+  ]
+ }
+]
+
+DEX com.zhiliaoapp.musically.apk classes13.dex strings 61362 types 24894 short_ratio 0.0036 anchor_strings 13 ml_types 44
+ anchors: [', applyingGuide=', ', from localApplyingUserMap ', ', isApplyingByMe=', ', myCoHostUser state of APPLYING preserved by 2v2 apply', 'APPLYING', 'Lcom/ss/android/ugc/aweme/ml/api/ISmartHARService;', 'Lcom/ss/android/ugc/aweme/ml/api/SmartHARService;', 'addLocalApplyingUser, uid = ', 'applying', 'applying_auto_accept_request_guest_cnt', 'isApplying', 'shouldPlayTopLiveHangoutExitAnim false, hasApplyingRequest exception', 'skip be-invited dialog during hangout drop-in countdown/applying']
+ siblings: [
+ {
+  "package": "Lcom/ss/android/ugc/aweme/ml/api",
+  "types": 12,
+  "short_le2": 0,
+  "examples": [
+   "Lcom/ss/android/ugc/aweme/ml/api/ClientAIConfigCenter;",
+   "Lcom/ss/android/ugc/aweme/ml/api/IClientAIStrategyCenterService;",
+   "Lcom/ss/android/ugc/aweme/ml/api/IMLCommonService;",
+   "Lcom/ss/android/ugc/aweme/ml/api/IPitayaFeatureCenterService;",
+   "Lcom/ss/android/ugc/aweme/ml/api/ISmartHARService;",
+   "Lcom/ss/android/ugc/aweme/ml/api/MLCommonService;",
+   "Lcom/ss/android/ugc/aweme/ml/api/PitayaFeatureCenterService;",
+   "Lcom/ss/android/ugc/aweme/ml/api/SmartDataCollectorService;",
+   "Lcom/ss/android/ugc/aweme/ml/api/SmartDataTrackerService;",
+   "Lcom/ss/android/ugc/aweme/ml/api/SmartFeedLoadMoreService;",
+   "Lcom/ss/android/ugc/aweme/ml/api/SmartFeedLoadMoreServiceDefault;",
+   "Lcom/ss/android/ugc/aweme/ml/api/SmartHARService;"
+  ]
+ }
+]
+
+DEX com.zhiliaoapp.musically.apk classes2.dex strings 72188 types 29956 short_ratio 0.0059 anchor_strings 18 ml_types 112
+ anchors: ['//anti_bullying_protection/common', '//anti_bullying_protection/extreme', 'Lcom/ss/android/ugc/aweme/im/sdk/chat/ui/base/assems/input/reply/ReplyingMessageServiceImpl;', 'Lcom/ss/android/ugc/aweme/ml/api/ISmartHARService;', 'Lcom/ss/android/ugc/aweme/ml/api/ISmartIdleDetectionService;', 'Lcom/ss/android/ugc/aweme/ml/api/SmartHARService;', 'Lcom/ss/android/ugc/aweme/ml/api/SmartIdleDetectionService;', 'Lcom/ss/android/ugc/aweme/ml/impl/har/SmartHARServiceImpl;', 'Lcom/ss/android/ugc/aweme/ml/impl/idle/SmartIdleDetectionServiceImpl;', 'bytenn', 'com.ss.android.ugc.aweme.im.chatroom.api.reply.IReplyingMessageService', 'com.ss.android.ugc.aweme.ml.api.ISmartHARService', 'com.ss.android.ugc.aweme.ml.api.ISmartIdleDetectionService', 'com.tiktok.android.bytenn.llm.IByteNNSpi', 'com.tiktok.android.bytenn.llm.IByteNNSpi#com/tiktok/android/bytenn/llm/jni/ByteNNSpiImpl', 'com.tiktok.android.bytenn.llm.IGeminiNanoSpi', 'com.tiktok.android.bytenn.llm.IGeminiNanoSpi#com/ss/android/ugc/aweme/ml/tars/execution/GeminiNanoExecution', 'com.tiktok.android.bytenn.llm.jni.ByteNNSpiImpl']
+ siblings: [
+ {
+  "package": "Lcom/ss/android/ugc/aweme/ml/api",
+  "types": 24,
+  "short_le2": 0,
+  "examples": [
+   "Lcom/ss/android/ugc/aweme/ml/api/ClientAIConfigCenter;",
+   "Lcom/ss/android/ugc/aweme/ml/api/IClientAIStrategyCenterService;",
+   "Lcom/ss/android/ugc/aweme/ml/api/IMLCommonService;",
+   "Lcom/ss/android/ugc/aweme/ml/api/IMLDataCenterService;",
+   "Lcom/ss/android/ugc/aweme/ml/api/IPitayaFeatureCenterService;",
+   "Lcom/ss/android/ugc/aweme/ml/api/ISmartDataTrackerService;",
+   "Lcom/ss/android/ugc/aweme/ml/api/ISmartFeedAdUIService;",
+   "Lcom/ss/android/ugc/aweme/ml/api/ISmartFeedLoadMoreService;",
+   "Lcom/ss/android/ugc/aweme/ml/api/ISmartFeedPreloadService;",
+   "Lcom/ss/android/ugc/aweme/ml/api/ISmartHARService;",
+   "Lcom/ss/android/ugc/aweme/ml/api/ISmartIdleDetectionService;",
+   "Lcom/ss/android/ugc/aweme/ml/api/IWeakNetworkPortraitService;",
+   "Lcom/ss/android/ugc/aweme/ml/api/MLCommonService;",
+   "Lcom/ss/android/ugc/aweme/ml/api/MLDataCenterService;",
+   "Lcom/ss/android/ugc/aweme/ml/api/PitayaFeatureCenterService;",
+   "Lcom/ss/android/ugc/aweme/ml/api/SmartCommentConfig;",
+   "Lcom/ss/android/ugc/aweme/ml/api/SmartDataCollectorService;",
+   "Lcom/ss/android/ugc/aweme/ml/api/SmartDataTrackerService;",
+   "Lcom/ss/android/ugc/aweme/ml/api/SmartFeedAdUIService;",
+   "Lcom/ss/android/ugc/aweme/ml/api/SmartFeedLoadMoreService;",
+   "Lcom/ss/android/ugc/aweme/ml/api/SmartFeedPreloadService;",
+   "Lcom/ss/android/ugc/aweme/ml/api/SmartHARService;",
+   "Lcom/ss/android/ugc/aweme/ml/api/SmartIdleDetectionService;",
+   "Lcom/ss/android/ugc/aweme/ml/api/WeakNetworkPortraitService;"
+  ]
+ },
+ {
+  "package": "Lcom/ss/android/ugc/aweme/im/sdk/chat/ui/base/assems/input/reply",
+  "types": 1,
+  "short_le2": 0,
+  "examples": [
+   "Lcom/ss/android/ugc/aweme/im/sdk/chat/ui/base/assems/input/reply/ReplyingMessageServiceImpl;"
+  ]
+ },
+ {
+  "package": "Lcom/ss/android/ugc/aweme/ml/impl/har",
+  "types": 1,
+  "short_le2": 0,
+  "examples": [
+   "Lcom/ss/android/ugc/aweme/ml/impl/har/SmartHARServiceImpl;"
+  ]
+ },
+ {
+  "package": "Lcom/ss/android/ugc/aweme/ml/impl/idle",
+  "types": 1,
+  "short_le2": 0,
+  "examples": [
+   "Lcom/ss/android/ugc/aweme/ml/impl/idle/SmartIdleDetectionServiceImpl;"
+  ]
+ }
+]
+
+DEX com.zhiliaoapp.musically.apk classes3.dex strings 77167 types 25493 short_ratio 0.0051 anchor_strings 3 ml_types 21
+ anchors: ['Lcom/ss/android/ugc/aweme/ml/api/ISmartHARService;', 'Lcom/ss/android/ugc/aweme/ml/api/SmartHARService;', "The task was rejected, the handler underlying the dispatcher '"]
+ siblings: [
+ {
+  "package": "Lcom/ss/android/ugc/aweme/ml/api",
+  "types": 15,
+  "short_le2": 0,
+  "examples": [
+   "Lcom/ss/android/ugc/aweme/ml/api/IMLCommonService;",
+   "Lcom/ss/android/ugc/aweme/ml/api/IMLDataCenterService;",
+   "Lcom/ss/android/ugc/aweme/ml/api/ISmartFeedAdUIService;",
+   "Lcom/ss/android/ugc/aweme/ml/api/ISmartFeedLoadMoreService;",
+   "Lcom/ss/android/ugc/aweme/ml/api/ISmartFeedPreloadService;",
+   "Lcom/ss/android/ugc/aweme/ml/api/ISmartHARService;",
+   "Lcom/ss/android/ugc/aweme/ml/api/ISmartPreloadCommentV3Service;",
+   "Lcom/ss/android/ugc/aweme/ml/api/MLCommonService;",
+   "Lcom/ss/android/ugc/aweme/ml/api/MLDataCenterService;",
+   "Lcom/ss/android/ugc/aweme/ml/api/SmartCommentConfig;",
+   "Lcom/ss/android/ugc/aweme/ml/api/SmartFeedAdUIService;",
+   "Lcom/ss/android/ugc/aweme/ml/api/SmartFeedLoadMoreService;",
+   "Lcom/ss/android/ugc/aweme/ml/api/SmartFeedPreloadService;",
+   "Lcom/ss/android/ugc/aweme/ml/api/SmartHARService;",
+   "Lcom/ss/android/ugc/aweme/ml/api/SmartOHRService;"
+  ]
+ }
+]
+
+DEX com.zhiliaoapp.musically.apk classes4.dex strings 69494 types 26989 short_ratio 0.0135 anchor_strings 46 ml_types 47
+ anchors: ['Fix EffectGraph data callback, makeup segmentation, and makeup background being dropped before subgraph init by applying them through InitConfig', 'HARService addPredictListener listener:', 'HARService not canPredict!!!! hasInit:', 'HARService.changeStatus from ', 'HARService.checkAndPutContinuousPredictMsg continuousPredictIntervalMs:', 'HARService.checkAndStopOncePredicting hasInit:', 'HARService.getLastEnvIntStatus result:', 'HARService.getLastEnvResult result:', 'HARService.getLastIntStatus result:', 'HARService.getLastOrientationIntStatus result:', 'HARService.getLastOrientationResult result:', 'HARService.getLastRangeMostIntStatus status:', 'HARService.getLastRangeStatus out:', 'HARService.getLastResult result:', 'HARService.getLastScreenStatus screenStatusArray:', 'HARService.getLastSensorMeanValueArray sensorValueArray:', 'HARService.getLastStatus result:', 'HARService.getRangeHistoryHarStatus outList:', 'HARService.getSupportStatus supportStatus:', 'HARService.init begin config:', 'HARService.init create handler cost:', 'HARService.init end cost:', 'HARService.init engine init cost:', 'HARService.isPredicting:', 'HARService.lastStatus :', 'HARService.onPredictResultChanged success:', 'HARService.onSensorValuesChanged sensorMeanValue:', 'HARService.recordHistoryHarStatus statusInfo:', 'HARService.startOncePredictingWithSensorKeepRegister hasInit:', 'HARService.startOncePredictingWithSensorUnRegister hasInit:', 'HARService.startPredicting continuousPredictIntervalMs:', 'HARService.startPredicting hasInit:', 'HARService.stopPredicting hasInit:', 'HARService@6c94.<field>$1', 'Lcom/ss/android/ugc/aweme/ml/ab/SmartHARExperiment$SmartHarModel;', 'Lcom/ss/android/ugc/aweme/ml/ab/SmartHARExperiment;', 'Lcom/ss/android/ugc/aweme/ml/api/ISmartHARService;', 'Lcom/ss/android/ugc/aweme/ml/api/ISmartIdleDetectionService;', 'Lcom/ss/android/ugc/aweme/ml/api/SmartHARService;', 'Lcom/ss/android/ugc/aweme/ml/api/SmartIdleDetectionService;']
+ siblings: [
+ {
+  "package": "Lcom/ss/android/ugc/aweme/ml/api",
+  "types": 14,
+  "short_le2": 0,
+  "examples": [
+   "Lcom/ss/android/ugc/aweme/ml/api/BertTokenizerService;",
+   "Lcom/ss/android/ugc/aweme/ml/api/IMLCommonService;",
+   "Lcom/ss/android/ugc/aweme/ml/api/IMLDataCenterService;",
+   "Lcom/ss/android/ugc/aweme/ml/api/ISmartHARService;",
+   "Lcom/ss/android/ugc/aweme/ml/api/ISmartIdleDetectionService;",
+   "Lcom/ss/android/ugc/aweme/ml/api/IWeakNetworkPortraitService;",
+   "Lcom/ss/android/ugc/aweme/ml/api/MLCommonService;",
+   "Lcom/ss/android/ugc/aweme/ml/api/MLDataCenterService;",
+   "Lcom/ss/android/ugc/aweme/ml/api/SmartCDNRankService;",
+   "Lcom/ss/android/ugc/aweme/ml/api/SmartHARService;",
+   "Lcom/ss/android/ugc/aweme/ml/api/SmartIdleDetectionService;",
+   "Lcom/ss/android/ugc/aweme/ml/api/SmartOHRService;",
+   "Lcom/ss/android/ugc/aweme/ml/api/WeakNetworkBucketValue;",
+   "Lcom/ss/android/ugc/aweme/ml/api/WeakNetworkPortraitService;"
+  ]
+ },
+ {
+  "package": "Lcom/ss/android/ugc/aweme/ml/ab",
+  "types": 8,
+  "short_le2": 0,
+  "examples": [
+   "Lcom/ss/android/ugc/aweme/ml/ab/ExitReasonScoreCacheConfig;",
+   "Lcom/ss/android/ugc/aweme/ml/ab/PythiaConfig;",
+   "Lcom/ss/android/ugc/aweme/ml/ab/SmartCDNRankMLModel;",
+   "Lcom/ss/android/ugc/aweme/ml/ab/SmartCDNStrategyConfig;",
+   "Lcom/ss/android/ugc/aweme/ml/ab/SmartHARExperiment$SmartHarModel;",
+   "Lcom/ss/android/ugc/aweme/ml/ab/SmartHARExperiment;",
+   "Lcom/ss/android/ugc/aweme/ml/ab/SmartOHRExperiment$SmartOhrModel;",
+   "Lcom/ss/android/ugc/aweme/ml/ab/SmartPreloadProfileV2Experiment$PreloadProfileMLModel;"
+  ]
+ },
+ {
+  "package": "Lcom/ss/android/ugc/aweme/ml/impl/har",
+  "types": 1,
+  "short_le2": 0,
+  "examples": [
+   "Lcom/ss/android/ugc/aweme/ml/impl/har/SmartHARServiceImpl;"
+  ]
+ }
+]
+
+DEX com.zhiliaoapp.musically.apk classes5.dex strings 84193 types 27888 short_ratio 0.0071 anchor_strings 18 ml_types 104
+ anchors: ['Lcom/ss/android/ugc/aweme/ml/ab/SmartHARExperiment$SmartHarModel;', 'Lcom/ss/android/ugc/aweme/ml/api/ISmartHARService;', 'Lcom/ss/android/ugc/aweme/ml/api/SmartHARService;', 'Lcom/ss/android/ugc/aweme/ml/api/SmartIdleDetectionServiceDefault;', 'Lcom/ss/android/ugc/aweme/ml/impl/har/SmartHARServiceImpl;', 'SmartHARServiceImpl@63c6.checkAndInitHarService$background$1', 'SmartHARServiceImpl@63c6.triggerSmartHarPredict$1', 'bytenn', 'client_ai_idle_detection_config', 'client_ai_idle_detection_track', 'com.ss.android.ugc.aweme.ml.api.ISmartIdleDetectionService', 'getUnderlyingBitmap', 'har_service_android', 'https://www.tiktok.com/safety/en/bullying-prevention', 'libbytenn.so', 'search_fix_video_search_flying_task', 'smart_har_ml', 'triggerSmartHarPredict real in task and envReady:']
+ siblings: [
+ {
+  "package": "Lcom/ss/android/ugc/aweme/ml/api",
+  "types": 38,
+  "short_le2": 0,
+  "examples": [
+   "Lcom/ss/android/ugc/aweme/ml/api/AwemeFeatureConfigBridgeDefault;",
+   "Lcom/ss/android/ugc/aweme/ml/api/ClientAIConfigCenterDefault;",
+   "Lcom/ss/android/ugc/aweme/ml/api/CreationFeatureBridgeDefault;",
+   "Lcom/ss/android/ugc/aweme/ml/api/IMLCommonService;",
+   "Lcom/ss/android/ugc/aweme/ml/api/IMLDataCenterService;",
+   "Lcom/ss/android/ugc/aweme/ml/api/ISmartDataTrackerService;",
+   "Lcom/ss/android/ugc/aweme/ml/api/ISmartFeedAdUIService;",
+   "Lcom/ss/android/ugc/aweme/ml/api/ISmartFeedLoadMoreService;",
+   "Lcom/ss/android/ugc/aweme/ml/api/ISmartFeedPreloadResultListener;",
+   "Lcom/ss/android/ugc/aweme/ml/api/ISmartFeedPreloadService;",
+   "Lcom/ss/android/ugc/aweme/ml/api/ISmartHARService;",
+   "Lcom/ss/android/ugc/aweme/ml/api/ISmartPreloadCommentV2Service;",
+   "Lcom/ss/android/ugc/aweme/ml/api/ISmartPreloadCommentV3Service;",
+   "Lcom/ss/android/ugc/aweme/ml/api/ISmartPreloadProfileV2Service;",
+   "Lcom/ss/android/ugc/aweme/ml/api/MLCommonService;",
+   "Lcom/ss/android/ugc/aweme/ml/api/MLCommonServiceDefault;",
+   "Lcom/ss/android/ugc/aweme/ml/api/MLDataCenterService;",
+   "Lcom/ss/android/ugc/aweme/ml/api/MLDataCenterServiceDefault;",
+   "Lcom/ss/android/ugc/aweme/ml/api/PitayaFeatureCenterServiceDefault;",
+   "Lcom/ss/android/ugc/aweme/ml/api/SmartCDNRankServiceDefault;",
+   "Lcom/ss/android/ugc/aweme/ml/api/SmartCommentConfig;",
+   "Lcom/ss/android/ugc/aweme/ml/api/SmartDataCollectorService;",
+   "Lcom/ss/android/ugc/aweme/ml/api/SmartDataCollectorServiceDefault;",
+   "Lcom/ss/android/ugc/aweme/ml/api/SmartDataTrackerService;",
+   "Lcom/ss/android/ugc/aweme/ml/api/SmartDataTrackerServiceDefault;"
+  ]
+ },
+ {
+  "package": "Lcom/ss/android/ugc/aweme/ml/ab",
+  "types": 9,
+  "short_le2": 0,
+  "examples": [
+   "Lcom/ss/android/ugc/aweme/ml/ab/CommerceSmartUIModelV2;",
+   "Lcom/ss/android/ugc/aweme/ml/ab/ExpandSmartCommentConfig;",
+   "Lcom/ss/android/ugc/aweme/ml/ab/OnePlaytimePredictConfig;",
+   "Lcom/ss/android/ugc/aweme/ml/ab/OnePlaytimePredictRealConfig;",
+   "Lcom/ss/android/ugc/aweme/ml/ab/OneSmartDataTrackConfig;",
+   "Lcom/ss/android/ugc/aweme/ml/ab/SmartFeedLoadMoreExperiment$FeedLoadMoreMLModel;",
+   "Lcom/ss/android/ugc/aweme/ml/ab/SmartHARExperiment$SmartHarModel;",
+   "Lcom/ss/android/ugc/aweme/ml/ab/SmartPreloadExperiment$SmartPreloadModel;",
+   "Lcom/ss/android/ugc/aweme/ml/ab/SmartPreloadProfileV2Experiment$PreloadProfileMLModel;"
+  ]
+ },
+ {
+  "package": "Lcom/ss/android/ugc/aweme/ml/impl/har",
+  "types": 1,
+  "short_le2": 0,
+  "examples": [
+   "Lcom/ss/android/ugc/aweme/ml/impl/har/SmartHARServiceImpl;"
+  ]
+ }
+]
+
+DEX com.zhiliaoapp.musically.apk classes6.dex strings 67210 types 27313 short_ratio 0.0041 anchor_strings 67 ml_types 94
+ anchors: [' createEngine bytenn initCode:', ', bytenn_forward_type=', ', enhanceDrowsyConfirmCount=', 'APPLYING', 'BYTENN.API', 'HARService.onOnePredictSensorDataReady inputs.size:', 'INVOKESTATIC_com_ss_bytenn_API_com_ss_android_ugc_aweme_lancet_LoadSoLancet_loadLibrary', 'Lcom/ss/android/ugc/aweme/ml/ab/SmartHARExperiment$SmartHarModel;', 'Lcom/ss/android/ugc/aweme/ml/ab/SmartHARExperiment;', 'Lcom/ss/android/ugc/aweme/ml/ab/SmartIdleDetectionConfig;', 'Lcom/ss/android/ugc/aweme/ml/api/ISmartHARService;', 'Lcom/ss/android/ugc/aweme/ml/api/ISmartIdleDetectionService;', 'Lcom/ss/android/ugc/aweme/ml/api/SmartHARService;', 'Lcom/ss/android/ugc/aweme/ml/api/SmartIdleDetectionService;', 'Lcom/ss/android/ugc/aweme/ml/impl/idle/IdleDetectionTrackConfig;', 'Lcom/ss/android/ugc/aweme/ml/impl/idle/SmartIdleDetectionServiceImpl;', 'Lcom/ss/bytenn/API;', 'Lcom/ss/bytenn/ByteNNConfig;', 'Lcom/ss/bytenn/LossInfo;', 'Lcom/ss/bytenn/Tensor$DataFormat;', 'Lcom/ss/bytenn/Tensor$DataType;', 'Lcom/ss/bytenn/Tensor;', 'MultiGuestSuspendJoinedHelper initApplyingRequestCount = ', 'SmartHarModel', 'SmartIdleDetectionConfig(enabled=', 'SmartIdleDetectionServiceImpl.kt', 'SmartIdleDetectionServiceImpl@2b8e.startPollingIfNeeded$1$1', 'SmartIdleDetectionServiceImpl@2b8e.subscribeAppLifecycle$1$1', '[Lcom/ss/bytenn/ByteNNConfig;', '[Lcom/ss/bytenn/LossInfo;', '[Lcom/ss/bytenn/Tensor$DataFormat;', '[Lcom/ss/bytenn/Tensor$DataType;', '[Lcom/ss/bytenn/Tensor;', 'byteNN create engine failed with code ', 'byteNN get engine input failed with code ', 'byteNN inference get output failed with code ', 'byteNN init engine failed with code ', 'bytenn', 'bytenn holder output ', 'bytenn inference error, outBuffer.size != resultBuffer.size, result.size:']
+ siblings: [
+ {
+  "package": "Lcom/ss/bytenn",
+  "types": 5,
+  "short_le2": 0,
+  "examples": [
+   "Lcom/ss/bytenn/API;",
+   "Lcom/ss/bytenn/ByteNNConfig;",
+   "Lcom/ss/bytenn/Tensor$DataFormat;",
+   "Lcom/ss/bytenn/Tensor$DataType;",
+   "Lcom/ss/bytenn/Tensor;"
+  ]
+ },
+ {
+  "package": "[Lcom/ss/bytenn",
+  "types": 5,
+  "short_le2": 0,
+  "examples": [
+   "[Lcom/ss/bytenn/ByteNNConfig;",
+   "[Lcom/ss/bytenn/LossInfo;",
+   "[Lcom/ss/bytenn/Tensor$DataFormat;",
+   "[Lcom/ss/bytenn/Tensor$DataType;",
+   "[Lcom/ss/bytenn/Tensor;"
+  ]
+ },
+ {
+  "package": "Lcom/ss/android/ugc/aweme/ml/api",
+  "types": 18,
+  "short_le2": 0,
+  "examples": [
+   "Lcom/ss/android/ugc/aweme/ml/api/ClientAIConfigCenter;",
+   "Lcom/ss/android/ugc/aweme/ml/api/CreationFeatureBridge;",
+   "Lcom/ss/android/ugc/aweme/ml/api/CreationFeatureBridgeDefault;",
+   "Lcom/ss/android/ugc/aweme/ml/api/ICreationFeatureBridge;",
+   "Lcom/ss/android/ugc/aweme/ml/api/IMLCommonService;",
+   "Lcom/ss/android/ugc/aweme/ml/api/ISmartFeedPreloadResultListener;",
+   "Lcom/ss/android/ugc/aweme/ml/api/ISmartFeedPreloadService;",
+   "Lcom/ss/android/ugc/aweme/ml/api/ISmartHARService;",
+   "Lcom/ss/android/ugc/aweme/ml/api/ISmartIdleDetectionService;",
+   "Lcom/ss/android/ugc/aweme/ml/api/IWeakNetworkPortraitService;",
+   "Lcom/ss/android/ugc/aweme/ml/api/MLCommonService;",
+   "Lcom/ss/android/ugc/aweme/ml/api/SmartFeedPreloadService;",
+   "Lcom/ss/android/ugc/aweme/ml/api/SmartHARService;",
+   "Lcom/ss/android/ugc/aweme/ml/api/SmartIdleDetectionService;",
+   "Lcom/ss/android/ugc/aweme/ml/api/SmartOHRService;",
+   "Lcom/ss/android/ugc/aweme/ml/api/WeakNetworkBucketValue;",
+   "Lcom/ss/android/ugc/aweme/ml/api/WeakNetworkPortraitService;",
+   "Lcom/ss/android/ugc/aweme/ml/api/WeakNetworkPortraitServiceDefault;"
+  ]
+ },
+ {
+  "package": "Lcom/ss/android/ugc/aweme/ml/ab",
+  "types": 24,
+  "short_le2": 0,
+  "examples": [
+   "Lcom/ss/android/ugc/aweme/ml/ab/CommerceSmartUIModelV2;",
+   "Lcom/ss/android/ugc/aweme/ml/ab/FeedLoadMorePlan;",
+   "Lcom/ss/android/ugc/aweme/ml/ab/OnePlaytimePredictConfig;",
+   "Lcom/ss/android/ugc/aweme/ml/ab/OnePlaytimePredictRealConfig;",
+   "Lcom/ss/android/ugc/aweme/ml/ab/OneSmartDataTrackConfig;",
+   "Lcom/ss/android/ugc/aweme/ml/ab/PitayaFirstFlashFeedFeatureConfig;",
+   "Lcom/ss/android/ugc/aweme/ml/ab/PythiaConfig;",
+   "Lcom/ss/android/ugc/aweme/ml/ab/SmartFeedLoadMoreExperiment$FeedLoadMoreMLModel;",
+   "Lcom/ss/android/ugc/aweme/ml/ab/SmartFeedLoadMoreStrategyConfig;",
+   "Lcom/ss/android/ugc/aweme/ml/ab/SmartHARExperiment$SmartHarModel;",
+   "Lcom/ss/android/ugc/aweme/ml/ab/SmartHARExperiment;",
+   "Lcom/ss/android/ugc/aweme/ml/ab/SmartIdleDetectionConfig;",
+   "Lcom/ss/android/ugc/aweme/ml/ab/SmartLivePreviewStreamConfig;",
+   "Lcom/ss/android/ugc/aweme/ml/ab/SmartLivePreviewStreamExperiment;",
+   "Lcom/ss/android/ugc/aweme/ml/ab/SmartOHRExperiment$SmartOhrModel;",
+   "Lcom/ss/android/ugc/aweme/ml/ab/SmartPlaytimePredictConfig;",
+   "Lcom/ss/android/ugc/aweme/ml/ab/SmartPlaytimePredi
+
+DEX df_a_dex.apk classes21.dex strings 56689 types 19255 short_ratio 0.0204 anchor_strings 11 ml_types 24
+ anchors: ['BYTENN', 'BYTENNLLM', 'GUEST_APPLYING', 'Lcom/ss/android/ugc/aweme/ml/ab/SmartIdleDetectionConfig;', 'Lcom/ss/android/ugc/aweme/ml/api/ISmartHARService;', 'Lcom/ss/android/ugc/aweme/ml/api/SmartHARService;', 'bytenn', 'bytennllm', 'getUnderlying', 'getUnderlyingBitmap', 'triggerSmartHarPredict']
+ siblings: [
+ {
+  "package": "Lcom/ss/android/ugc/aweme/ml/api",
+  "types": 6,
+  "short_le2": 0,
+  "examples": [
+   "Lcom/ss/android/ugc/aweme/ml/api/ISmartHARService;",
+   "Lcom/ss/android/ugc/aweme/ml/api/MLCommonService;",
+   "Lcom/ss/android/ugc/aweme/ml/api/MLCommonServiceDefault;",
+   "Lcom/ss/android/ugc/aweme/ml/api/MLDataCenterService;",
+   "Lcom/ss/android/ugc/aweme/ml/api/MLDataCenterServiceDefault;",
+   "Lcom/ss/android/ugc/aweme/ml/api/SmartHARService;"
+  ]
+ },
+ {
+  "package": "Lcom/ss/android/ugc/aweme/ml/ab",
+  "types": 2,
+  "short_le2": 0,
+  "examples": [
+   "Lcom/ss/android/ugc/aweme/ml/ab/OneSmartDataTrackConfig;",
+   "Lcom/ss/android/ugc/aweme/ml/ab/SmartIdleDetectionConfig;"
+  ]
+ }
+]
+
+DEX df_a_dex.apk classes3.dex strings 55358 types 19021 short_ratio 0.0037 anchor_strings 5 ml_types 2
+ anchors: ['APPLYING', 'Lcom/ss/android/ugc/aweme/ml/api/ISmartHARService;', 'LiveHarModelForDrivingHelper@92ec.triggerSmartHarPredict$1', 'bytenn', 'has_applying_board']
+ siblings: [
+ {
+  "package": "Lcom/ss/android/ugc/aweme/ml/api",
+  "types": 1,
+  "short_le2": 0,
+  "examples": [
+   "Lcom/ss/android/ugc/aweme/ml/api/ISmartHARService;"
+  ]
+ }
+]
+
+DEX df_a_dex.apk classes4.dex strings 66093 types 17709 short_ratio 0.0093 anchor_strings 13 ml_types 7
+ anchors: ['.bytenn', '.bytennllm', 'Failed to get SmartHARService instance: ', 'Lcom/tiktok/android/bytenn/llm/IByteNNSpi;', 'TTLHSmartHARServiceReflect', 'Unable to acquire a lock on the underlying file channel.', 'bytenn', 'com.ss.android.ugc.aweme.ml.api.SmartHARService', "getCause(%s) doesn't match underlying exception", 'libbytenn.so', 'now being replayed. These are subject to the filtering rules of the underlying logging system.', 'scene_bytenn', 'triggerSmartHarPredict']
+ siblings: [
+ {
+  "package": "Lcom/tiktok/android/bytenn/llm",
+  "types": 1,
+  "short_le2": 0,
+  "examples": [
+   "Lcom/tiktok/android/bytenn/llm/IByteNNSpi;"
+  ]
+ }
+]
+
+UTF16 [
+ {
+  "apk": "com.zhiliaoapp.musically.apk",
+  "entry": "classes10.dex",
+  "utf16le_strings_ge6": 21,
+  "not_in_string_table": 21,
+  "anchor_utf16": [],
+  "examples_not_in_table": [
+   " ( 2 < F P Z d n x ",
+   "'&'8'L'u'",
+   "()(0(6(>(E(M(R(_(n(t({(",
+   "202E2l2",
+   "333?3X3j3x3",
+   "4+4;4G4S4m4{4",
+   "5,5A5Z5s5~5",
+   "6*6I6k6",
+   "7(7O7u7",
+   "8!8/878>8B8G8M8Y8`8o8|8",
+   "989E9P9e9t9",
+   ":+:2:::E:X:e:s:",
+   ";\";/;;;R;e;t;",
+   "<%<3<?<O<U<c<w<",
+   "=$=0=D=Y=k=x=",
+   "0123456789abcdef",
+   "!`n; \"",
+   "&5\\fcj",
+   "8[ch9W",
+   " \"'/<=>",
+   " \"&'<=>`"
+  ]
+ },
+ {
+  "apk": "com.zhiliaoapp.musically.apk",
+  "entry": "classes13.dex",
+  "utf16le_strings_ge6": 12,
+  "not_in_string_table": 12,
+  "anchor_utf16": [],
+  "examples_not_in_table": [
+   "'&(:(q(",
+   ")5)V)d)v)",
+   "*!*;*I*X*h*|*",
+   "+)+5+L+]+i+t+",
+   ",$,5,V,n,",
+   "-E-R-d-q-",
+   ".'.8.H.`.y.",
+   "/+/</Q/a/v/",
+   "0+040>0N0Y0c0n0r0",
+   "@2J2T2",
+   "0123456789abcdef",
+   "cubiTtTk8DR"
+  ]
+ },
+ {
+  "apk": "com.zhiliaoapp.musically.apk",
+  "entry": "classes2.dex",
+  "utf16le_strings_ge6": 13,
+  "not_in_string_table": 13,
+  "anchor_utf16": [],
+  "examples_not_in_table": [
+   "&$'J'a'h'p'",
+   "'((C(g(",
+   "/4/Q/j/z/",
+   "0+0>0Q0\\0l0y0",
+   "1&1=1I1X1n1|1",
+   "232O2h2",
+   "3)3=3U3{3",
+   "4(4;4C4`4",
+   "5%5<5V5d5",
+   "0123456789abcdef",
+   "8B!8?b",
+   "0123456789abcdefF",
+   "10,/49"
+  ]
+ },
+ {
+  "apk": "com.zhiliaoapp.musically.apk",
+  "entry": "classes3.dex",
+  "utf16le_strings_ge6": 19,
+  "not_in_string_table": 18,
+  "anchor_utf16": [],
+  "examples_not_in_table": [
+   "&)&>&S&a&",
+   "&>'W'h'w'",
+   "(#()(D(e(w(",
+   ")9)\\)k)x)",
+   ",3,A,J,^,m,",
+   "-6-J-_-}-",
+   ".%.;.K.Z.g.r.~.",
+   "/2/D/[/l/}/",
+   "0.0@0Y0p0~0",
+   "1 1;1C1S1c1u1",
+   "212A2_2t2",
+   "3X4h4{4",
+   "b68!b6T48",
+   "jhNLJlfdb`^",
+   "1/-+'%#C!A?=;",
+   "/5<ENV",
+   "bf8.Th",
+   "cU8;cV97"
+  ]
+ },
+ {
+  "apk": "com.zhiliaoapp.musically.apk",
+  "entry": "classes4.dex",
+  "utf16le_strings_ge6": 24,
+  "not_in_string_table": 20,
+  "anchor_utf16": [],
+  "examples_not_in_table": [
+   "%5%;%D%k%",
+   "&*&2&A&R&g&",
+   "'('R'r'",
+   "(0(C(T(f(v(",
+   ")<)L)[)p)",
+   "*%*5*G*^*p*",
+   "+#+1+?+h+",
+   ",.,D,\\,{,",
+   "-,-F-X-j-",
+   ".#.8.=.Z.n.y.",
+   "/)/5/F/S/a/w/",
+   "0.0P0z0",
+   "(&*\"%/4",
+   "-+)&?=;8QOMJZ",
+   "xvtrdb`]ZWE",
+   "TQNpnl",
+   "je9$c39 b",
+   "8yb$R%",
+   "85b$R%",
+   "87b$R%"
+  ]
+ },
+ {
+  "apk": "com.zhiliaoapp.musically.apk",
+  "entry": "classes5.dex",
+  "utf16le_strings_ge6": 16,
+  "not_in_string_table": 16,
+  "anchor_utf16": [],
+  "examples_not_in_table": [
+   "'&(1(A(Y(](",
+   ")()F)h)",
+   "+/+R+i+~+",
+   ",3,P,s,",
+   "-#-@-[-{-",
+   ".\".>.Z.s.w.~.",
+   "/0/E/`/i/v/",
+   "191F1Z1s1y1",
+   "2(3:3X3{3",
+   "4$4E4X4n4",
+   "6,696D6U6i6x6",
+   "9\"9<9K9b9|9",
+   "0123456789abcdef",
+   "piZ\\kr",
+   "0123456789ABCDEF",
+   "0123456789abcdef"
+  ]
+ },
+ {
+  "apk": "com.zhiliaoapp.musically.apk",
+  "entry": "classes6.dex",
+  "utf16le_strings_ge6": 12,
+  "not_in_string_table": 12,
+  "anchor_utf16": [],
+  "examples_not_in_table": [
+   "($)1)K)f)~)",
+   "*1*;*w*",
+   ", ,*,3,<,T,e,{,",
+   "-3-G-d-|-",
+   ".%.2.E.S.b.p.~.",
+   "/+/>/]/z/",
+   "0*0A0P0e0{0",
+   "1*1A1X1o1",
+   "272B2M2]2u2",
+   "0123456789abcdef",
+   "0123456789ABCDEF",
+   "C<5.07>"
+  ]
+ },
+ {
+  "apk": "df_a_dex.apk",
+  "entry": "classes21.dex",
+  "utf16le_strings_ge6": 8,
+  "not_in_string_table": 8,
+  "anchor_utf16": [],
+  "examples_not_in_table": [
+   "\"-\"B\"J\"U\"Y\"a\"p\"~\"",
+   "$1$D$S$g$z$",
+   "'+'9'E'X'n'",
+   ").)I)S)^)c)n)|)",
+   "))*9*J*^*z*",
+   "+8+I+U+b+w+",
+   ",%,6,H,a,t,",
+   "8#!8 \""
+  ]
+ },
+ {
+  "apk": "df_a_dex.apk",
+  "entry": "classes3.dex",
+  "utf16le_strings_ge6": 10,
+  "not_in_string_table": 10,
+  "anchor_utf16": [],
+  "examples_not_in_table": [
+   "$,$A$[$r$",
+   "&(&1&8&@&L&X&b&j&s&}&",
+   "'6'G'_'s'",
+   "***8*M*d*u*",
+   "+1+@+G+]+m+",
+   ",>,T,w,",
+   "-#-2-L-_-n-|-",
+   "/&/</I/W/`/q/",
+   "0#0'0-040J0W0p0~0",
+   "b1b0i6b1"
+  ]
+ },
+ {
+  "apk": "df_a_dex.apk",
+  "entry": "classes4.dex",
+  "utf16le_strings_ge6": 27,
+  "not_in_string_table": 14,
+  "anchor_utf16": [],
+  "examples_not_in_table": [
+   "%/%L%i%",
+   "&J&g&s&",
+   "'4'S'`'z'",
+   ",!,0,=,V,a,x,",
+   "-\"-/-<-`-n-}-",
+   ".:.H.Z.q.}.",
+   "/5/K/Y/i/",
+   "0-0H0`0x0",
+   "1$151A1Q1_1n1}1",
+   "1\"2V2i2|2",
+   "K=:KHQ",
+   "86:dbf",
+   "fc=`}z",
+   "$/6LWbi"
+  ]
+ }
+]
+
+assets 762 by ext [('json', 486), ('xrsc', 99), ('ttf', 47), ('png', 37), ('txt', 19), ('js', 11), ('rtttl', 11), ('(none)', 10), ('zip', 7), ('otf', 7), ('xml', 5), ('sh', 4), ('properties', 3), ('glsl', 3), ('model', 2), ('cvr', 1), ('prof', 1), ('profm', 1), ('aac', 1), ('pem', 1), ('czl', 1), ('p12', 1), ('2_3107db81_060826', 1), ('mp4', 1), ('epmock', 1)]
+largest assets [{'apk': 'config.my.apk', 'entry': 'assets/strings#lang_my/nxstring_my-MM.xrsc', 'size': 4512196}, {'apk': 'config.hi.apk', 'entry': 'assets/strings#lang_hi/nxstring_hi-IN.xrsc', 'size': 3670079}, {'apk': 'config.th.apk', 'entry': 'assets/strings#lang_th/nxstring_th-TH.xrsc', 'size': 3421652}, {'apk': 'config.ru.apk', 'entry': 'assets/strings#lang_ru/nxstring_ru-RU.xrsc', 'size': 2873884}, {'apk': 'config.uk.apk', 'entry': 'assets/strings#lang_uk/nxstring_uk-UA.xrsc', 'size': 2852566}, {'apk': 'config.kk.apk', 'entry': 'assets/strings#lang_kk/nxstring_kk.xrsc', 'size': 2742707}, {'apk': 'config.bg.apk', 'entry': 'assets/strings#lang_bg/nxstring_bg.xrsc', 'size': 2713974}, {'apk': 'df_camera_biz.apk', 'entry': 'assets/ep_plugin_mock.epmock', 'size': 2621440}, {'apk': 'config.ur.apk', 'entry': 'assets/strings#lang_ur/nxstring_ur.xrsc', 'size': 2565752}, {'apk': 'config.ar.apk', 'entry': 'assets/strings#lang_ar/nxstring_ar.xrsc', 'size': 2554128}, {'apk': 'config.fa.apk', 'entry': 'assets/strings#lang_fa/nxstring_fa-IR.xrsc', 'size': 2405921}, {'apk': 'df_ccdc_impl_ocr.apk', 'entry': 'assets/microblink/blinkcard/Model_ee471cb6e7b68287281f761c2b05221043b9b059c6cea9132523ab2981f9a7ca.rtttl', 'size': 2245025}, {'apk': 'config.he.apk', 'entry': 'assets/strings#lang_he/nxstring_he-IL.xrsc', 'size': 2241173}, {'apk': 'config.iw.apk', 'entry': 'assets/strings#lang_iw/nxstring_iw-IL.xrsc', 'size': 2241173}, {'apk': 'config.ja.apk', 'entry': 'assets/strings#lang_ja/nxstring_ja-JP.xrsc', 'size': 1998684}, {'apk': 'config.vi.apk', 'entry': 'assets/strings#lang_vi/nxstring_vi-VN.xrsc', 'size': 1939389}, {'apk': 'config.pl.apk', 'entry': 'assets/strings#lang_pl/nxstring_pl-PL.xrsc', 'size': 1786784}, {'apk': 'config.fr.apk', 'entry': 'assets/strings#lang_fr/nxstring_fr.xrsc', 'size': 1786751}, {'apk': 'config.fr.apk', 'entry': 'assets/strings#lang_fr/nxstring_fr-CA.xrsc', 'size': 1785233}, {'apk': 'config.de.apk', 'entry': 'assets/strings#lang_de/nxstring_de-DE.xrsc', 'size': 1764028}, {'apk': 'config.hu.apk', 'entry': 'assets/strings#lang_hu/nxstring_hu-HU.xrsc', 'size': 1763617}, {'apk': 'config.ro.apk', 'entry': 'assets/strings#lang_ro/nxstring_ro-RO.xrsc', 'size': 1762497}, {'apk': 'config.ko.apk', 'entry': 'assets/strings#lang_ko/nxstring_ko-KR.xrsc', 'size': 1758549}, {'apk': 'config.az.apk', 'entry': 'assets/strings#lang_az/nxstring_az.xrsc', 'size': 1707385}, {'apk': 'config.lt.apk', 'entry': 'assets/strings#lang_lt/nxstring_lt.xrsc', 'size': 1697631}]

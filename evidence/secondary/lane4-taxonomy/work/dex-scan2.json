@@ -1,0 +1,5748 @@
+{
+ "android_sensor": {
+  "android.sensor.geomagnetic_rotation_vector": {
+   "count": 1,
+   "dex": [
+    "df_a_dex:classes4.dex"
+   ]
+  },
+  "android.sensor.magnetic_field": {
+   "count": 1,
+   "dex": [
+    "df_a_dex:classes4.dex"
+   ]
+  },
+  "android.sensor.rotation_vector": {
+   "count": 1,
+   "dex": [
+    "df_a_dex:classes4.dex"
+   ]
+  }
+ },
+ "percent_fields": {
+  "uide_percent": {
+   "count": 7,
+   "dex": [
+    "base:classes.dex",
+    "base:classes3.dex"
+   ]
+  },
+  "eight_percent": {
+   "count": 7,
+   "dex": [
+    "base:classes.dex",
+    "base:classes3.dex"
+   ]
+  },
+  "idth_percent": {
+   "count": 7,
+   "dex": [
+    "base:classes.dex",
+    "base:classes3.dex"
+   ]
+  },
+  "osition_percent": {
+   "count": 8,
+   "dex": [
+    "base:classes.dex",
+    "base:classes3.dex"
+   ]
+  },
+  "af_ad_displayed_percent": {
+   "count": 1,
+   "dex": [
+    "base:classes.dex"
+   ]
+  },
+  "loss_rate_percent": {
+   "count": 3,
+   "dex": [
+    "base:classes10.dex",
+    "base:classes2.dex"
+   ]
+  },
+  "aweim_prefer_push_in_panel_percent": {
+   "count": 5,
+   "dex": [
+    "base:classes10.dex",
+    "base:classes11.dex",
+    "base:classes14.dex",
+    "base:classes4.dex",
+    "base:classes8.dex"
+   ]
+  },
+  "height_percent": {
+   "count": 25,
+   "dex": [
+    "base:classes10.dex",
+    "base:classes11.dex",
+    "base:classes14.dex",
+    "base:classes5.dex",
+    "base:classes7.dex",
+    "base:classes8.dex",
+    "base:classes9.dex",
+    "df_a_dex:classes16.dex",
+    "df_a_dex:classes17.dex",
+    "df_a_dex:classes21.dex",
+    "df_a_dex:classes24.dex",
+    "df_a_dex:classes27.dex",
+    "df_a_dex:classes3.dex",
+    "df_a_dex:classes7.dex"
+   ]
+  },
+  "battery_percent": {
+   "count": 5,
+   "dex": [
+    "base:classes10.dex",
+    "base:classes14.dex",
+    "base:classes3.dex",
+    "df_a_dex:classes26.dex",
+    "df_a_dex:classes27.dex"
+   ]
+  },
+  "blank_percent": {
+   "count": 2,
+   "dex": [
+    "base:classes10.dex"
+   ]
+  },
+  "buffered_percent": {
+   "count": 1,
+   "dex": [
+    "base:classes10.dex"
+   ]
+  },
+  "cohost_match_audience_tea_monitor_sample_percent": {
+   "count": 3,
+   "dex": [
+    "base:classes10.dex",
+    "base:classes11.dex",
+    "base:classes13.dex"
+   ]
+  },
+  "effective_percent": {
+   "count": 5,
+   "dex": [
+    "base:classes10.dex",
+    "base:classes7.dex",
+    "base:classes9.dex"
+   ]
+  },
+  "last_game_live_high_ping_percent": {
+   "count": 1,
+   "dex": [
+    "base:classes10.dex"
+   ]
+  },
+  "live_caption_reveal_duration_percent": {
+   "count": 3,
+   "dex": [
+    "base:classes10.dex",
+    "base:classes11.dex",
+    "df_a_dex:classes6.dex"
+   ]
+  },
+  "live_cohost_take_stage_corner_radius_percent": {
+   "count": 3,
+   "dex": [
+    "base:classes10.dex",
+    "base:classes11.dex",
+    "df_a_dex:classes8.dex"
+   ]
+  },
+  "live_improve_host_keyword_schema_seven_percent": {
+   "count": 3,
+   "dex": [
+    "base:classes10.dex",
+    "base:classes11.dex",
+    "df_a_dex:classes3.dex"
+   ]
+  },
+  "live_wallet_recharge_pane_height_percent": {
+   "count": 3,
+   "dex": [
+    "base:classes10.dex",
+    "base:classes11.dex",
+    "df_a_dex:classes13.dex"
+   ]
+  },
+  "prepare_buffering_percent": {
+   "count": 1,
+   "dex": [
+    "base:classes10.dex"
+   ]
+  },
+  "drag_height_percent": {
+   "count": 5,
+   "dex": [
+    "base:classes10.dex",
+    "base:classes11.dex",
+    "base:classes7.dex",
+    "base:classes8.dex",
+    "df_a_dex:classes13.dex"
+   ]
+  },
+  "aigc_percent": {
+   "count": 2,
+   "dex": [
+    "base:classes11.dex",
+    "base:classes13.dex"
+   ]
+  },
+  "cashback_percent": {
+   "count": 3,
+   "dex": [
+    "base:classes11.dex",
+    "df_a_dex:classes13.dex"
+   ]
+  },
+  "discount_percent": {
+   "count": 9,
+   "dex": [
+    "base:classes11.dex",
+    "base:classes3.dex",
+    "df_a_dex:classes11.dex",
+    "df_a_dex:classes13.dex",
+    "df_a_dex:classes15.dex",
+    "df_a_dex:classes16.dex",
+    "df_a_dex:classes2.dex",
+    "df_a_dex:classes28.dex",
+    "df_a_dex:classes9.dex"
+   ]
+  },
+  "stall_rate_threshold_percent": {
+   "count": 1,
+   "dex": [
+    "base:classes11.dex"
+   ]
+  },
+  "sync_sdk_socket_percent": {
+   "count": 1,
+   "dex": [
+    "base:classes11.dex"
+   ]
+  },
+  "window_percent": {
+   "count": 1,
+   "dex": [
+    "base:classes11.dex"
+   ]
+  },
+  "current_battery_percent": {
+   "count": 1,
+   "dex": [
+    "base:classes12.dex"
+   ]
+  },
+  "view_percent": {
+   "count": 1,
+   "dex": [
+    "base:classes12.dex"
+   ]
+  },
+  "battery_thermal_higher_percent": {
+   "count": 1,
+   "dex": [
+    "base:classes13.dex"
+   ]
+  },
+  "low_battery_percent": {
+   "count": 1,
+   "dex": [
+    "base:classes13.dex"
+   ]
+  },
+  "real_bitrate_lower_percent": {
+   "count": 1,
+   "dex": [
+    "base:classes13.dex"
+   ]
+  },
+  "real_video_framerate_lower_percent": {
+   "count": 1,
+   "dex": [
+    "base:classes13.dex"
+   ]
+  },
+  "saver_mode_percent": {
+   "count": 1,
+   "dex": [
+    "base:classes13.dex"
+   ]
+  },
+  "all_anchor_finish_percent": {
+   "count": 1,
+   "dex": [
+    "base:classes14.dex"
+   ]
+  },
+  "completion_progress_percent": {
+   "count": 2,
+   "dex": [
+    "base:classes14.dex",
+    "df_a_dex:classes8.dex"
+   ]
+  },
+  "discount_amount_percent": {
+   "count": 1,
+   "dex": [
+    "base:classes14.dex"
+   ]
+  },
+  "ec_search_bottom_button_diversion_play_percent": {
+   "count": 2,
+   "dex": [
+    "base:classes14.dex",
+    "base:classes5.dex"
+   ]
+  },
+  "fix_iab_scroll_percent": {
+   "count": 2,
+   "dex": [
+    "base:classes14.dex",
+    "base:classes5.dex"
+   ]
+  },
+  "reward_consume_percent": {
+   "count": 2,
+   "dex": [
+    "base:classes14.dex",
+    "base:classes6.dex"
+   ]
+  },
+  "down_volume_percent": {
+   "count": 1,
+   "dex": [
+    "base:classes2.dex"
+   ]
+  },
+  "fyp_fps_monitor_jank_percent": {
+   "count": 3,
+   "dex": [
+    "base:classes2.dex"
+   ]
+  },
+  "player_pre_render_buffering_update_percent": {
+   "count": 2,
+   "dex": [
+    "base:classes2.dex",
+    "base:classes5.dex"
+   ]
+  },
+  "router_ev_track_percent": {
+   "count": 2,
+   "dex": [
+    "base:classes2.dex",
+    "base:classes5.dex"
+   ]
+  },
+  "ar_max_percent": {
+   "count": 1,
+   "dex": [
+    "base:classes3.dex"
+   ]
+  },
+  "exp_rate_percent": {
+   "count": 4,
+   "dex": [
+    "base:classes3.dex",
+    "df_a_dex:classes11.dex",
+    "df_a_dex:classes16.dex",
+    "df_a_dex:classes28.dex"
+   ]
+  },
+  "low_bitrate_sr_percent": {
+   "count": 1,
+   "dex": [
+    "base:classes3.dex"
+   ]
+  },
+  "mlock_percent": {
+   "count": 3,
+   "dex": [
+    "base:classes3.dex",
+    "base:classes4.dex",
+    "df_a_dex:classes28.dex"
+   ]
+  },
+  "reclaim_percent": {
+   "count": 3,
+   "dex": [
+    "base:classes3.dex",
+    "base:classes4.dex",
+    "df_a_dex:classes28.dex"
+   ]
+  },
+  "subtitle_pos_percent": {
+   "count": 2,
+   "dex": [
+    "base:classes3.dex",
+    "df_a_dex:classes29.dex"
+   ]
+  },
+  "video_time_percent": {
+   "count": 1,
+   "dex": [
+    "base:classes3.dex"
+   ]
+  },
+  "by_car_percent": {
+   "count": 1,
+   "dex": [
+    "base:classes4.dex"
+   ]
+  },
+  "default_download_cache_clean_percent": {
+   "count": 3,
+   "dex": [
+    "base:classes4.dex",
+    "base:classes5.dex",
+    "df_a_dex:classes10.dex"
+   ]
+  },
+  "left_percent": {
+   "count": 1,
+   "dex": [
+    "base:classes4.dex"
+   ]
+  },
+  "lie_down_percent": {
+   "count": 1,
+   "dex": [
+    "base:classes4.dex"
+   ]
+  },
+  "memory_control_percent": {
+   "count": 1,
+   "dex": [
+    "base:classes4.dex"
+   ]
+  },
+  "player_prerender_buffered_percent": {
+   "count": 2,
+   "dex": [
+    "base:classes4.dex",
+    "base:classes5.dex"
+   ]
+  },
+  "right_percent": {
+   "count": 1,
+   "dex": [
+    "base:classes4.dex"
+   ]
+  },
+  "static_percent": {
+   "count": 1,
+   "dex": [
+    "base:classes4.dex"
+   ]
+  },
+  "walking_percent": {
+   "count": 1,
+   "dex": [
+    "base:classes4.dex"
+   ]
+  },
+  "adj_gc_type_limit_percent": {
+   "count": 2,
+   "dex": [
+    "base:classes5.dex"
+   ]
+  },
+  "anole_percent": {
+   "count": 2,
+   "dex": [
+    "base:classes5.dex",
+    "df_a_dex:classes15.dex"
+   ]
+  },
+  "ec_search_general_extra_product_jump_percent": {
+   "count": 2,
+   "dex": [
+    "base:classes5.dex",
+    "df_a_dex:classes15.dex"
+   ]
+  },
+  "clear_soft_ref_limit_percent": {
+   "count": 2,
+   "dex": [
+    "base:classes5.dex"
+   ]
+  },
+  "comment_height_fix_screen_percent": {
+   "count": 2,
+   "dex": [
+    "base:classes5.dex",
+    "df_a_dex:classes15.dex"
+   ]
+  },
+  "ecom_pdp_display_discount_percent": {
+   "count": 1,
+   "dex": [
+    "base:classes5.dex"
+   ]
+  },
+  "enable_tiktok_percent": {
+   "count": 2,
+   "dex": [
+    "base:classes5.dex",
+    "df_a_dex:classes15.dex"
+   ]
+  },
+  "explore_accurate_card_exposure_percent": {
+   "count": 2,
+   "dex": [
+    "base:classes5.dex",
+    "base:classes7.dex"
+   ]
+  },
+  "d_render_thread_doframe_barrier_min_delay_percent": {
+   "count": 2,
+   "dex": [
+    "base:classes5.dex",
+    "df_a_dex:classes5.dex"
+   ]
+  },
+  "kita_percent": {
+   "count": 1,
+   "dex": [
+    "base:classes5.dex"
+   ]
+  },
+  "max_memory_usage_percent": {
+   "count": 1,
+   "dex": [
+    "base:classes5.dex"
+   ]
+  },
+  "mdp_pick_min_fill_percent": {
+   "count": 1,
+   "dex": [
+    "base:classes5.dex"
+   ]
+  },
+  "narrow_top_tab_text_percent": {
+   "count": 2,
+   "dex": [
+    "base:classes5.dex",
+    "df_a_dex:classes15.dex"
+   ]
+  },
+  "preload_percent": {
+   "count": 1,
+   "dex": [
+    "base:classes5.dex"
+   ]
+  },
+  "studio_draft_track_sampling_percent": {
+   "count": 2,
+   "dex": [
+    "base:classes5.dex",
+    "df_a_dex:classes7.dex"
+   ]
+  },
+  "resource_ready_percent": {
+   "count": 1,
+   "dex": [
+    "base:classes6.dex"
+   ]
+  },
+  "resume_percent": {
+   "count": 1,
+   "dex": [
+    "base:classes6.dex"
+   ]
+  },
+  "gradient_end_percent": {
+   "count": 1,
+   "dex": [
+    "base:classes7.dex"
+   ]
+  },
+  "gradient_start_percent": {
+   "count": 1,
+   "dex": [
+    "base:classes7.dex"
+   ]
+  },
+  "min_container_fill_percent": {
+   "count": 1,
+   "dex": [
+    "base:classes7.dex"
+   ]
+  },
+  "min_content_fill_percent": {
+   "count": 3,
+   "dex": [
+    "base:classes7.dex"
+   ]
+  },
+  "shop_exp_rate_percent": {
+   "count": 1,
+   "dex": [
+    "base:classes7.dex"
+   ]
+  },
+  "width_percent": {
+   "count": 3,
+   "dex": [
+    "base:classes7.dex",
+    "base:classes8.dex",
+    "df_a_dex:classes27.dex"
+   ]
+  },
+  "end_percent": {
+   "count": 1,
+   "dex": [
+    "base:classes8.dex"
+   ]
+  },
+  "half_express_height_percent": {
+   "count": 2,
+   "dex": [
+    "base:classes8.dex",
+    "df_a_dex:classes2.dex"
+   ]
+  },
+  "net_video_download_percent": {
+   "count": 1,
+   "dex": [
+    "base:classes8.dex"
+   ]
+  },
+  "progress_percent": {
+   "count": 4,
+   "dex": [
+    "base:classes8.dex",
+    "df_a_dex:classes.dex",
+    "df_a_dex:classes28.dex"
+   ]
+  },
+  "start_percent": {
+   "count": 1,
+   "dex": [
+    "base:classes8.dex"
+   ]
+  },
+  "valid_height_percent": {
+   "count": 2,
+   "dex": [
+    "base:classes8.dex",
+    "df_a_dex:classes27.dex"
+   ]
+  },
+  "video_play_percent": {
+   "count": 2,
+   "dex": [
+    "base:classes8.dex",
+    "df_a_dex:classes16.dex"
+   ]
+  },
+  "dynamic_percent": {
+   "count": 1,
+   "dex": [
+    "base:classes9.dex"
+   ]
+  },
+  "early_bias_percent": {
+   "count": 1,
+   "dex": [
+    "base:classes9.dex"
+   ]
+  },
+  "added_percent": {
+   "count": 1,
+   "dex": [
+    "df_a_dex:classes.dex"
+   ]
+  },
+  "max_percent": {
+   "count": 2,
+   "dex": [
+    "df_a_dex:classes.dex",
+    "df_a_dex:classes15.dex"
+   ]
+  },
+  "show_percent": {
+   "count": 1,
+   "dex": [
+    "df_a_dex:classes10.dex"
+   ]
+  },
+  "iap_cashback_percent": {
+   "count": 1,
+   "dex": [
+    "df_a_dex:classes13.dex"
+   ]
+  },
+  "next_possible_percent": {
+   "count": 1,
+   "dex": [
+    "df_a_dex:classes13.dex"
+   ]
+  },
+  "save_percent": {
+   "count": 1,
+   "dex": [
+    "df_a_dex:classes13.dex"
+   ]
+  },
+  "title_percent": {
+   "count": 1,
+   "dex": [
+    "df_a_dex:classes13.dex"
+   ]
+  },
+  "webapp_cashback_percent": {
+   "count": 1,
+   "dex": [
+    "df_a_dex:classes13.dex"
+   ]
+  },
+  "amount_percent": {
+   "count": 1,
+   "dex": [
+    "df_a_dex:classes15.dex"
+   ]
+  },
+  "anchor_percent": {
+   "count": 1,
+   "dex": [
+    "df_a_dex:classes15.dex"
+   ]
+  },
+  "budget_control_threshold_percent": {
+   "count": 1,
+   "dex": [
+    "df_a_dex:classes15.dex"
+   ]
+  },
+  "campaign_added_percent": {
+   "count": 1,
+   "dex": [
+    "df_a_dex:classes15.dex"
+   ]
+  },
+  "collapsed_max_height_percent": {
+   "count": 1,
+   "dex": [
+    "df_a_dex:classes15.dex"
+   ]
+  },
+  "current_percent": {
+   "count": 1,
+   "dex": [
+    "df_a_dex:classes15.dex"
+   ]
+  },
+  "current_user_percent": {
+   "count": 1,
+   "dex": [
+    "df_a_dex:classes15.dex"
+   ]
+  },
+  "effect_screen_height_percent": {
+   "count": 1,
+   "dex": [
+    "df_a_dex:classes15.dex"
+   ]
+  },
+  "invalid_percent": {
+   "count": 1,
+   "dex": [
+    "df_a_dex:classes15.dex"
+   ]
+  },
+  "live_percent": {
+   "count": 1,
+   "dex": [
+    "df_a_dex:classes15.dex"
+   ]
+  },
+  "live_reward_max_percent": {
+   "count": 1,
+   "dex": [
+    "df_a_dex:classes15.dex"
+   ]
+  },
+  "live_reward_percent": {
+   "count": 1,
+   "dex": [
+    "df_a_dex:classes15.dex"
+   ]
+  },
+  "max_per_live_reward_percent": {
+   "count": 1,
+   "dex": [
+    "df_a_dex:classes15.dex"
+   ]
+  },
+  "max_weekly_bonus_percent": {
+   "count": 1,
+   "dex": [
+    "df_a_dex:classes15.dex"
+   ]
+  },
+  "min_percent": {
+   "count": 1,
+   "dex": [
+    "df_a_dex:classes15.dex"
+   ]
+  },
+  "progress_bar_percent": {
+   "count": 1,
+   "dex": [
+    "df_a_dex:classes15.dex"
+   ]
+  },
+  "remain_budget_percent": {
+   "count": 1,
+   "dex": [
+    "df_a_dex:classes15.dex"
+   ]
+  },
+  "revenue_share_percent": {
+   "count": 1,
+   "dex": [
+    "df_a_dex:classes15.dex"
+   ]
+  },
+  "show_revenue_share_percent": {
+   "count": 1,
+   "dex": [
+    "df_a_dex:classes15.dex"
+   ]
+  },
+  "unit_price_increase_percent": {
+   "count": 1,
+   "dex": [
+    "df_a_dex:classes15.dex"
+   ]
+  },
+  "weekly_bonus_max_percent": {
+   "count": 1,
+   "dex": [
+    "df_a_dex:classes15.dex"
+   ]
+  },
+  "weekly_bonus_percent": {
+   "count": 1,
+   "dex": [
+    "df_a_dex:classes15.dex"
+   ]
+  },
+  "weekly_pass_added_percent": {
+   "count": 1,
+   "dex": [
+    "df_a_dex:classes15.dex"
+   ]
+  },
+  "play_percent": {
+   "count": 2,
+   "dex": [
+    "df_a_dex:classes16.dex",
+    "df_a_dex:classes9.dex"
+   ]
+  },
+  "review_aspect_percent": {
+   "count": 1,
+   "dex": [
+    "df_a_dex:classes16.dex"
+   ]
+  },
+  "download_percent": {
+   "count": 1,
+   "dex": [
+    "df_a_dex:classes17.dex"
+   ]
+  },
+  "rollout_percent": {
+   "count": 1,
+   "dex": [
+    "df_a_dex:classes17.dex"
+   ]
+  },
+  "manager_duration_percent": {
+   "count": 1,
+   "dex": [
+    "df_a_dex:classes18.dex"
+   ]
+  },
+  "publishing_percent": {
+   "count": 3,
+   "dex": [
+    "df_a_dex:classes19.dex",
+    "df_a_dex:classes21.dex",
+    "df_a_dex:classes25.dex"
+   ]
+  },
+  "description_percent": {
+   "count": 1,
+   "dex": [
+    "df_a_dex:classes2.dex"
+   ]
+  },
+  "discounted_percent": {
+   "count": 1,
+   "dex": [
+    "df_a_dex:classes2.dex"
+   ]
+  },
+  "fifty_percent": {
+   "count": 1,
+   "dex": [
+    "df_a_dex:classes2.dex"
+   ]
+  },
+  "first_screen_show_percent": {
+   "count": 1,
+   "dex": [
+    "df_a_dex:classes2.dex"
+   ]
+  },
+  "if_show_discounted_percent": {
+   "count": 1,
+   "dex": [
+    "df_a_dex:classes2.dex"
+   ]
+  },
+  "page_height_percent": {
+   "count": 1,
+   "dex": [
+    "df_a_dex:classes2.dex"
+   ]
+  },
+  "positive_review_tag_percent": {
+   "count": 1,
+   "dex": [
+    "df_a_dex:classes2.dex"
+   ]
+  },
+  "sku_panel_height_percent": {
+   "count": 1,
+   "dex": [
+    "df_a_dex:classes2.dex"
+   ]
+  },
+  "sns_discounted_percent": {
+   "count": 1,
+   "dex": [
+    "df_a_dex:classes2.dex"
+   ]
+  },
+  "end_x_percent": {
+   "count": 1,
+   "dex": [
+    "df_a_dex:classes20.dex"
+   ]
+  },
+  "end_y_percent": {
+   "count": 1,
+   "dex": [
+    "df_a_dex:classes20.dex"
+   ]
+  },
+  "start_x_percent": {
+   "count": 1,
+   "dex": [
+    "df_a_dex:classes20.dex"
+   ]
+  },
+  "start_y_percent": {
+   "count": 1,
+   "dex": [
+    "df_a_dex:classes20.dex"
+   ]
+  },
+  "bridge_animation_ms_per_percent": {
+   "count": 1,
+   "dex": [
+    "df_a_dex:classes21.dex"
+   ]
+  },
+  "default_cover_percent": {
+   "count": 1,
+   "dex": [
+    "df_a_dex:classes21.dex"
+   ]
+  },
+  "memory_avail_percent": {
+   "count": 1,
+   "dex": [
+    "df_a_dex:classes21.dex"
+   ]
+  },
+  "result_cover_percent": {
+   "count": 1,
+   "dex": [
+    "df_a_dex:classes21.dex"
+   ]
+  },
+  "sample_rate_percent": {
+   "count": 1,
+   "dex": [
+    "df_a_dex:classes21.dex"
+   ]
+  },
+  "cache_percent": {
+   "count": 1,
+   "dex": [
+    "df_a_dex:classes22.dex"
+   ]
+  },
+  "event_detail_6_percent": {
+   "count": 2,
+   "dex": [
+    "df_a_dex:classes22.dex"
+   ]
+  },
+  "event_detail_room_9_percent": {
+   "count": 1,
+   "dex": [
+    "df_a_dex:classes22.dex"
+   ]
+  },
+  "weak_network_7_percent": {
+   "count": 1,
+   "dex": [
+    "df_a_dex:classes22.dex"
+   ]
+  },
+  "android_memory_percent": {
+   "count": 1,
+   "dex": [
+    "df_a_dex:classes23.dex"
+   ]
+  },
+  "exposure_piv_on_other_percent": {
+   "count": 1,
+   "dex": [
+    "df_a_dex:classes23.dex"
+   ]
+  },
+  "exposure_piv_on_sheet_percent": {
+   "count": 1,
+   "dex": [
+    "df_a_dex:classes23.dex"
+   ]
+  },
+  "scroll_percent": {
+   "count": 2,
+   "dex": [
+    "df_a_dex:classes23.dex",
+    "df_a_dex:classes29.dex"
+   ]
+  },
+  "nine_percent": {
+   "count": 1,
+   "dex": [
+    "df_a_dex:classes25.dex"
+   ]
+  },
+  "sticker_percent": {
+   "count": 1,
+   "dex": [
+    "df_a_dex:classes25.dex"
+   ]
+  },
+  "views_percent": {
+   "count": 1,
+   "dex": [
+    "df_a_dex:classes25.dex"
+   ]
+  },
+  "activity_notice_percent": {
+   "count": 1,
+   "dex": [
+    "df_a_dex:classes26.dex"
+   ]
+  },
+  "activity_recommend_percent": {
+   "count": 1,
+   "dex": [
+    "df_a_dex:classes26.dex"
+   ]
+  },
+  "check_sei_area_percent": {
+   "count": 1,
+   "dex": [
+    "df_a_dex:classes26.dex"
+   ]
+  },
+  "clear_percent": {
+   "count": 1,
+   "dex": [
+    "df_a_dex:classes26.dex"
+   ]
+  },
+  "complete_percent": {
+   "count": 2,
+   "dex": [
+    "df_a_dex:classes26.dex",
+    "df_a_dex:classes7.dex"
+   ]
+  },
+  "player_preload_threshold_percent": {
+   "count": 1,
+   "dex": [
+    "df_a_dex:classes26.dex"
+   ]
+  },
+  "esults_label_percent": {
+   "count": 1,
+   "dex": [
+    "df_a_dex:classes26.dex"
+   ]
+  },
+  "battery_enter_percent": {
+   "count": 1,
+   "dex": [
+    "df_a_dex:classes27.dex"
+   ]
+  },
+  "battery_exit_percent": {
+   "count": 1,
+   "dex": [
+    "df_a_dex:classes27.dex"
+   ]
+  },
+  "valid_width_percent": {
+   "count": 1,
+   "dex": [
+    "df_a_dex:classes27.dex"
+   ]
+  },
+  "cpu_percent": {
+   "count": 1,
+   "dex": [
+    "df_a_dex:classes28.dex"
+   ]
+  },
+  "start_cpu_percent": {
+   "count": 1,
+   "dex": [
+    "df_a_dex:classes28.dex"
+   ]
+  },
+  "unuse_percent": {
+   "count": 1,
+   "dex": [
+    "df_a_dex:classes28.dex"
+   ]
+  },
+  "dex_mlock_percent": {
+   "count": 1,
+   "dex": [
+    "df_a_dex:classes29.dex"
+   ]
+  },
+  "dex_reclaim_percent": {
+   "count": 1,
+   "dex": [
+    "df_a_dex:classes29.dex"
+   ]
+  },
+  "left_slide_lynx_page_preload_progress_percent": {
+   "count": 1,
+   "dex": [
+    "df_a_dex:classes29.dex"
+   ]
+  },
+  "left_slide_lynx_page_track_progress_percent": {
+   "count": 1,
+   "dex": [
+    "df_a_dex:classes29.dex"
+   ]
+  },
+  "left_slide_webpage_preload_progress_percent": {
+   "count": 1,
+   "dex": [
+    "df_a_dex:classes29.dex"
+   ]
+  },
+  "left_slide_webpage_track_progress_percent": {
+   "count": 1,
+   "dex": [
+    "df_a_dex:classes29.dex"
+   ]
+  },
+  "live_end_ui_float_time_percent": {
+   "count": 1,
+   "dex": [
+    "df_a_dex:classes3.dex"
+   ]
+  },
+  "live_end_ui_snapped_time_percent": {
+   "count": 1,
+   "dex": [
+    "df_a_dex:classes3.dex"
+   ]
+  },
+  "completion_percent": {
+   "count": 1,
+   "dex": [
+    "df_a_dex:classes6.dex"
+   ]
+  },
+  "jvm_available_memory_percent": {
+   "count": 1,
+   "dex": [
+    "df_a_dex:classes7.dex"
+   ]
+  },
+  "mem_usage_percent": {
+   "count": 1,
+   "dex": [
+    "df_a_dex:classes7.dex"
+   ]
+  },
+  "quality_percent": {
+   "count": 1,
+   "dex": [
+    "df_a_dex:classes7.dex"
+   ]
+  },
+  "request_percent": {
+   "count": 1,
+   "dex": [
+    "df_a_dex:classes7.dex"
+   ]
+  },
+  "storage_app_percent": {
+   "count": 1,
+   "dex": [
+    "df_a_dex:classes7.dex"
+   ]
+  },
+  "storage_device_percent": {
+   "count": 1,
+   "dex": [
+    "df_a_dex:classes7.dex"
+   ]
+  },
+  "storage_draft_percent": {
+   "count": 1,
+   "dex": [
+    "df_a_dex:classes7.dex"
+   ]
+  },
+  "total_available_memory_percent": {
+   "count": 1,
+   "dex": [
+    "df_a_dex:classes7.dex"
+   ]
+  },
+  "background_fade_start_percent": {
+   "count": 1,
+   "dex": [
+    "df_a_dex:classes9.dex"
+   ]
+  }
+ },
+ "drowsy_tilt_thumb": {
+  "AppCompatSeekBar_android_thumb": {
+   "count": 2,
+   "dex": [
+    "base:classes.dex",
+    "base:classes3.dex"
+   ]
+  },
+  "im_item_media_thumbnail": {
+   "count": 1,
+   "dex": [
+    "base:classes.dex"
+   ]
+  },
+  "im_quick_live_reaction_media_thumbnail": {
+   "count": 1,
+   "dex": [
+    "base:classes.dex"
+   ]
+  },
+  "SwitchCompat_android_thumb": {
+   "count": 2,
+   "dex": [
+    "base:classes.dex",
+    "base:classes3.dex"
+   ]
+  },
+  "SwitchCompat_thumbTextPadding": {
+   "count": 2,
+   "dex": [
+    "base:classes.dex",
+    "base:classes3.dex"
+   ]
+  },
+  "SwitchCompat_thumbTint": {
+   "count": 2,
+   "dex": [
+    "base:classes.dex",
+    "base:classes3.dex"
+   ]
+  },
+  "SwitchCompat_thumbTintMode": {
+   "count": 2,
+   "dex": [
+    "base:classes.dex",
+    "base:classes3.dex"
+   ]
+  },
+  "thumbPos": {
+   "count": 2,
+   "dex": [
+    "base:classes.dex",
+    "df_a_dex:classes18.dex"
+   ]
+  },
+  "thumb_fetch": {
+   "count": 1,
+   "dex": [
+    "base:classes.dex"
+   ]
+  },
+  "thumbnailPath": {
+   "count": 3,
+   "dex": [
+    "base:classes10.dex",
+    "base:classes15.dex"
+   ]
+  },
+  "live_match_thumb_not_showing_fix": {
+   "count": 3,
+   "dex": [
+    "base:classes10.dex",
+    "base:classes11.dex",
+    "base:classes14.dex"
+   ]
+  },
+  "live_replay_enable_opt_query_thumbnails": {
+   "count": 3,
+   "dex": [
+    "base:classes10.dex",
+    "base:classes11.dex",
+    "df_a_dex:classes21.dex"
+   ]
+  },
+  "thumb_for_share": {
+   "count": 4,
+   "dex": [
+    "base:classes10.dex",
+    "df_a_dex:classes15.dex",
+    "df_a_dex:classes20.dex",
+    "df_a_dex:classes22.dex"
+   ]
+  },
+  "thumb_hash_decode_failed": {
+   "count": 1,
+   "dex": [
+    "base:classes10.dex"
+   ]
+  },
+  "thumb_url": {
+   "count": 9,
+   "dex": [
+    "base:classes10.dex",
+    "base:classes4.dex",
+    "df_a_dex:classes14.dex",
+    "df_a_dex:classes15.dex",
+    "df_a_dex:classes18.dex",
+    "df_a_dex:classes20.dex",
+    "df_a_dex:classes22.dex",
+    "df_a_dex:classes28.dex",
+    "df_a_dex:classes9.dex"
+   ]
+  },
+  "thumbnail": {
+   "count": 122,
+   "dex": [
+    "base:classes10.dex",
+    "base:classes11.dex",
+    "base:classes12.dex",
+    "base:classes13.dex",
+    "base:classes15.dex",
+    "base:classes2.dex",
+    "base:classes3.dex",
+    "base:classes5.dex",
+    "base:classes6.dex",
+    "base:classes7.dex",
+    "base:classes8.dex",
+    "df_a_dex:classes.dex",
+    "df_a_dex:classes10.dex",
+    "df_a_dex:classes11.dex",
+    "df_a_dex:classes12.dex",
+    "df_a_dex:classes16.dex",
+    "df_a_dex:classes18.dex",
+    "df_a_dex:classes20.dex",
+    "df_a_dex:classes21.dex",
+    "df_a_dex:classes22.dex",
+    "df_a_dex:classes26.dex",
+    "df_a_dex:classes27.dex",
+    "df_a_dex:classes28.dex",
+    "df_a_dex:classes29.dex",
+    "df_a_dex:classes4.dex",
+    "df_a_dex:classes5.dex",
+    "df_a_dex:classes6.dex",
+    "df_a_dex:classes7.dex",
+    "df_a_dex:classes9.dex"
+   ]
+  },
+  "thumbnailLabel": {
+   "count": 2,
+   "dex": [
+    "base:classes10.dex",
+    "base:classes5.dex"
+   ]
+  },
+  "thumbnailSrLevel": {
+   "count": 3,
+   "dex": [
+    "base:classes10.dex",
+    "df_a_dex:classes24.dex"
+   ]
+  },
+  "thumbAvatar": {
+   "count": 4,
+   "dex": [
+    "base:classes11.dex",
+    "df_a_dex:classes11.dex"
+   ]
+  },
+  "avatar_thumb": {
+   "count": 34,
+   "dex": [
+    "base:classes11.dex",
+    "base:classes12.dex",
+    "base:classes13.dex",
+    "base:classes14.dex",
+    "base:classes2.dex",
+    "base:classes3.dex",
+    "base:classes4.dex",
+    "base:classes5.dex",
+    "base:classes6.dex",
+    "base:classes7.dex",
+    "base:classes8.dex",
+    "base:classes9.dex",
+    "df_a_dex:classes11.dex",
+    "df_a_dex:classes13.dex",
+    "df_a_dex:classes14.dex",
+    "df_a_dex:classes15.dex",
+    "df_a_dex:classes17.dex",
+    "df_a_dex:classes18.dex",
+    "df_a_dex:classes2.dex",
+    "df_a_dex:classes20.dex",
+    "df_a_dex:classes22.dex",
+    "df_a_dex:classes24.dex",
+    "df_a_dex:classes25.dex",
+    "df_a_dex:classes26.dex",
+    "df_a_dex:classes27.dex",
+    "df_a_dex:classes28.dex",
+    "df_a_dex:classes3.dex",
+    "df_a_dex:classes5.dex",
+    "df_a_dex:classes6.dex",
+    "df_a_dex:classes7.dex",
+    "df_a_dex:classes8.dex",
+    "df_a_dex:classes9.dex"
+   ]
+  },
+  "badge_thumb": {
+   "count": 2,
+   "dex": [
+    "base:classes11.dex",
+    "base:classes6.dex"
+   ]
+  },
+  "is_thumbnail": {
+   "count": 1,
+   "dex": [
+    "base:classes11.dex"
+   ]
+  },
+  "thumbnails": {
+   "count": 10,
+   "dex": [
+    "base:classes12.dex",
+    "base:classes15.dex",
+    "df_a_dex:classes.dex",
+    "df_a_dex:classes10.dex",
+    "df_a_dex:classes23.dex",
+    "df_a_dex:classes7.dex"
+   ]
+  },
+  "back_image_thumbnail": {
+   "count": 4,
+   "dex": [
+    "base:classes12.dex",
+    "base:classes3.dex",
+    "base:classes5.dex",
+    "base:classes6.dex"
+   ]
+  },
+  "front_image_thumbnail": {
+   "count": 4,
+   "dex": [
+    "base:classes12.dex",
+    "base:classes3.dex",
+    "base:classes5.dex",
+    "base:classes6.dex"
+   ]
+  },
+  "fuzzy_front_image_thumbnail": {
+   "count": 4,
+   "dex": [
+    "base:classes12.dex",
+    "base:classes3.dex",
+    "base:classes5.dex",
+    "base:classes6.dex"
+   ]
+  },
+  "fuzzy_front_image_thumbnail_with_logo": {
+   "count": 4,
+   "dex": [
+    "base:classes12.dex",
+    "base:classes3.dex",
+    "base:classes5.dex",
+    "base:classes6.dex"
+   ]
+  },
+  "label_thumb": {
+   "count": 6,
+   "dex": [
+    "base:classes12.dex",
+    "base:classes2.dex",
+    "base:classes3.dex",
+    "base:classes6.dex",
+    "base:classes7.dex",
+    "df_a_dex:classes24.dex"
+   ]
+  },
+  "local_ext_game_effect_thumbnail": {
+   "count": 1,
+   "dex": [
+    "base:classes12.dex"
+   ]
+  },
+  "quote_thumbnail": {
+   "count": 1,
+   "dex": [
+    "base:classes12.dex"
+   ]
+  },
+  "sa_thumb": {
+   "count": 3,
+   "dex": [
+    "base:classes12.dex",
+    "df_a_dex:classes20.dex"
+   ]
+  },
+  "social_blink_thumbnail": {
+   "count": 1,
+   "dex": [
+    "base:classes12.dex"
+   ]
+  },
+  "thumbnailComponent": {
+   "count": 5,
+   "dex": [
+    "base:classes12.dex",
+    "base:classes7.dex",
+    "base:classes8.dex",
+    "df_a_dex:classes20.dex"
+   ]
+  },
+  "thumbnailUrl": {
+   "count": 16,
+   "dex": [
+    "base:classes13.dex",
+    "base:classes15.dex",
+    "base:classes2.dex",
+    "base:classes8.dex",
+    "df_a_dex:classes10.dex",
+    "df_a_dex:classes21.dex",
+    "df_a_dex:classes25.dex",
+    "df_a_dex:classes6.dex",
+    "df_a_dex:classes7.dex",
+    "df_a_dex:classes9.dex"
+   ]
+  },
+  "tiltify": {
+   "count": 5,
+   "dex": [
+    "base:classes13.dex",
+    "df_a_dex:classes24.dex",
+    "df_a_dex:classes3.dex"
+   ]
+  },
+  "is_photo_thumbnail": {
+   "count": 1,
+   "dex": [
+    "base:classes13.dex"
+   ]
+  },
+  "latest_viewer_avatar_thumb_list": {
+   "count": 2,
+   "dex": [
+    "base:classes13.dex",
+    "base:classes3.dex"
+   ]
+  },
+  "nickname_thumbnail": {
+   "count": 1,
+   "dex": [
+    "base:classes13.dex"
+   ]
+  },
+  "photo_thumb_uri": {
+   "count": 2,
+   "dex": [
+    "base:classes13.dex",
+    "df_a_dex:classes28.dex"
+   ]
+  },
+  "thumbnail_component_list": {
+   "count": 1,
+   "dex": [
+    "base:classes13.dex"
+   ]
+  },
+  "thumbnail_url": {
+   "count": 7,
+   "dex": [
+    "base:classes13.dex",
+    "base:classes8.dex",
+    "df_a_dex:classes19.dex",
+    "df_a_dex:classes25.dex",
+    "df_a_dex:classes28.dex",
+    "df_a_dex:classes6.dex",
+    "df_a_dex:classes7.dex"
+   ]
+  },
+  "anchor_empty_thumbnail": {
+   "count": 1,
+   "dex": [
+    "base:classes14.dex"
+   ]
+  },
+  "cover_thumb_url": {
+   "count": 1,
+   "dex": [
+    "base:classes14.dex"
+   ]
+  },
+  "game_thumbnail": {
+   "count": 3,
+   "dex": [
+    "base:classes14.dex",
+    "df_a_dex:classes20.dex"
+   ]
+  },
+  "longpress_aweme_fragment_thumbnail_path": {
+   "count": 2,
+   "dex": [
+    "base:classes14.dex",
+    "df_a_dex:classes17.dex"
+   ]
+  },
+  "sender_avatar_thumb": {
+   "count": 1,
+   "dex": [
+    "base:classes14.dex"
+   ]
+  },
+  "thumbCoverImageUrl": {
+   "count": 2,
+   "dex": [
+    "base:classes14.dex",
+    "df_a_dex:classes18.dex"
+   ]
+  },
+  "thumbUri": {
+   "count": 10,
+   "dex": [
+    "base:classes14.dex",
+    "base:classes3.dex",
+    "base:classes7.dex",
+    "df_a_dex:classes16.dex",
+    "df_a_dex:classes2.dex",
+    "df_a_dex:classes20.dex",
+    "df_a_dex:classes27.dex",
+    "df_a_dex:classes28.dex"
+   ]
+  },
+  "thumbUrls": {
+   "count": 8,
+   "dex": [
+    "base:classes14.dex",
+    "base:classes3.dex",
+    "base:classes7.dex",
+    "df_a_dex:classes16.dex",
+    "df_a_dex:classes2.dex",
+    "df_a_dex:classes20.dex"
+   ]
+  },
+  "thumb_cover_image_url": {
+   "count": 1,
+   "dex": [
+    "base:classes14.dex"
+   ]
+  },
+  "thumb_uri": {
+   "count": 7,
+   "dex": [
+    "base:classes14.dex",
+    "base:classes3.dex",
+    "base:classes7.dex",
+    "base:classes9.dex",
+    "df_a_dex:classes16.dex",
+    "df_a_dex:classes27.dex",
+    "df_a_dex:classes28.dex"
+   ]
+  },
+  "thumb_url_list": {
+   "count": 6,
+   "dex": [
+    "base:classes14.dex",
+    "base:classes3.dex",
+    "base:classes7.dex",
+    "base:classes9.dex",
+    "df_a_dex:classes16.dex",
+    "df_a_dex:classes28.dex"
+   ]
+  },
+  "thumbnailUri": {
+   "count": 1,
+   "dex": [
+    "base:classes14.dex"
+   ]
+  },
+  "thumbnail_uri": {
+   "count": 1,
+   "dex": [
+    "base:classes14.dex"
+   ]
+  },
+  "thumbnailLimits": {
+   "count": 2,
+   "dex": [
+    "base:classes15.dex"
+   ]
+  },
+  "search_thumbs": {
+   "count": 1,
+   "dex": [
+    "base:classes15.dex"
+   ]
+  },
+  "thumbs": {
+   "count": 5,
+   "dex": [
+    "base:classes15.dex",
+    "base:classes2.dex",
+    "base:classes3.dex",
+    "base:classes9.dex"
+   ]
+  },
+  "LiveMusicProgressSeekBar_np_thumbColor": {
+   "count": 2,
+   "dex": [
+    "base:classes15.dex",
+    "base:classes3.dex"
+   ]
+  },
+  "LiveMusicProgressSeekBar_np_thumbDragHeight": {
+   "count": 2,
+   "dex": [
+    "base:classes15.dex",
+    "base:classes3.dex"
+   ]
+  },
+  "LiveMusicProgressSeekBar_np_thumbDragSize": {
+   "count": 2,
+   "dex": [
+    "base:classes15.dex",
+    "base:classes3.dex"
+   ]
+  },
+  "LiveMusicProgressSeekBar_np_thumbRadius": {
+   "count": 2,
+   "dex": [
+    "base:classes15.dex",
+    "base:classes3.dex"
+   ]
+  },
+  "LiveMusicProgressSeekBar_np_thumbRegHeight": {
+   "count": 2,
+   "dex": [
+    "base:classes15.dex",
+    "base:classes3.dex"
+   ]
+  },
+  "LiveMusicProgressSeekBar_np_thumbShadowColor": {
+   "count": 2,
+   "dex": [
+    "base:classes15.dex",
+    "base:classes3.dex"
+   ]
+  },
+  "LiveMusicProgressSeekBar_np_thumbSize": {
+   "count": 2,
+   "dex": [
+    "base:classes15.dex",
+    "base:classes3.dex"
+   ]
+  },
+  "thumb": {
+   "count": 19,
+   "dex": [
+    "base:classes15.dex",
+    "base:classes3.dex",
+    "base:classes6.dex",
+    "df_a_dex:classes10.dex",
+    "df_a_dex:classes16.dex",
+    "df_a_dex:classes20.dex",
+    "df_a_dex:classes21.dex",
+    "df_a_dex:classes28.dex",
+    "df_a_dex:classes4.dex",
+    "df_a_dex:classes5.dex",
+    "df_a_dex:classes6.dex",
+    "df_a_dex:classes7.dex"
+   ]
+  },
+  "autocut_anchor_thumbnail_url": {
+   "count": 1,
+   "dex": [
+    "base:classes15.dex"
+   ]
+  },
+  "3creative_tools_album_thumbnail_optimization_enabled": {
+   "count": 2,
+   "dex": [
+    "base:classes15.dex",
+    "base:classes5.dex"
+   ]
+  },
+  "creative_tools_local_file_thumbnail_decode": {
+   "count": 2,
+   "dex": [
+    "base:classes15.dex",
+    "base:classes5.dex"
+   ]
+  },
+  "from_album_thumbnail": {
+   "count": 1,
+   "dex": [
+    "base:classes15.dex"
+   ]
+  },
+  "image_thumb": {
+   "count": 5,
+   "dex": [
+    "base:classes15.dex",
+    "base:classes3.dex",
+    "base:classes8.dex",
+    "df_a_dex:classes28.dex",
+    "df_a_dex:classes7.dex"
+   ]
+  },
+  "search_fix_thumb_decode_rect": {
+   "count": 2,
+   "dex": [
+    "base:classes15.dex",
+    "base:classes5.dex"
+   ]
+  },
+  "thumb_file_size": {
+   "count": 4,
+   "dex": [
+    "base:classes15.dex",
+    "base:classes3.dex",
+    "base:classes6.dex",
+    "df_a_dex:classes26.dex"
+   ]
+  },
+  "thumbnailOnlineUrl": {
+   "count": 2,
+   "dex": [
+    "base:classes15.dex",
+    "base:classes8.dex"
+   ]
+  },
+  "thumbnail_limits": {
+   "count": 1,
+   "dex": [
+    "base:classes15.dex"
+   ]
+  },
+  "tool_performance_fetch_thumbnail": {
+   "count": 1,
+   "dex": [
+    "base:classes15.dex"
+   ]
+  },
+  "tool_performance_loaded_thumbnail_time": {
+   "count": 1,
+   "dex": [
+    "base:classes15.dex"
+   ]
+  },
+  "cover_thumb": {
+   "count": 10,
+   "dex": [
+    "base:classes2.dex",
+    "base:classes3.dex",
+    "base:classes7.dex",
+    "df_a_dex:classes15.dex",
+    "df_a_dex:classes19.dex",
+    "df_a_dex:classes20.dex",
+    "df_a_dex:classes24.dex",
+    "df_a_dex:classes27.dex",
+    "df_a_dex:classes9.dex"
+   ]
+  },
+  "legacy_video_thumb": {
+   "count": 2,
+   "dex": [
+    "base:classes2.dex",
+    "df_a_dex:classes25.dex"
+   ]
+  },
+  "AVDmtView_thumbHeight": {
+   "count": 2,
+   "dex": [
+    "base:classes3.dex",
+    "df_a_dex:classes5.dex"
+   ]
+  },
+  "AVDmtView_thumbWidth": {
+   "count": 2,
+   "dex": [
+    "base:classes3.dex",
+    "df_a_dex:classes5.dex"
+   ]
+  },
+  "AVSwitchView_beauty_thumb": {
+   "count": 2,
+   "dex": [
+    "base:classes3.dex",
+    "df_a_dex:classes18.dex"
+   ]
+  },
+  "LiveTextSeekBar_seekbar_if_thumb_small": {
+   "count": 2,
+   "dex": [
+    "base:classes3.dex",
+    "df_a_dex:classes3.dex"
+   ]
+  },
+  "NewProgressSeekBar_np_thumbColor": {
+   "count": 2,
+   "dex": [
+    "base:classes3.dex",
+    "df_a_dex:classes5.dex"
+   ]
+  },
+  "NewProgressSeekBar_np_thumbDragHeight": {
+   "count": 2,
+   "dex": [
+    "base:classes3.dex",
+    "df_a_dex:classes5.dex"
+   ]
+  },
+  "NewProgressSeekBar_np_thumbDragSize": {
+   "count": 2,
+   "dex": [
+    "base:classes3.dex",
+    "df_a_dex:classes5.dex"
+   ]
+  },
+  "NewProgressSeekBar_np_thumbRadius": {
+   "count": 2,
+   "dex": [
+    "base:classes3.dex",
+    "df_a_dex:classes5.dex"
+   ]
+  },
+  "NewProgressSeekBar_np_thumbRegHeight": {
+   "count": 2,
+   "dex": [
+    "base:classes3.dex",
+    "df_a_dex:classes5.dex"
+   ]
+  },
+  "NewProgressSeekBar_np_thumbShadowColor": {
+   "count": 2,
+   "dex": [
+    "base:classes3.dex",
+    "df_a_dex:classes5.dex"
+   ]
+  },
+  "NewProgressSeekBar_np_thumbSize": {
+   "count": 2,
+   "dex": [
+    "base:classes3.dex",
+    "df_a_dex:classes5.dex"
+   ]
+  },
+  "Slider_thumbColor": {
+   "count": 1,
+   "dex": [
+    "base:classes3.dex"
+   ]
+  },
+  "Slider_thumbElevation": {
+   "count": 1,
+   "dex": [
+    "base:classes3.dex"
+   ]
+  },
+  "Slider_thumbRadius": {
+   "count": 1,
+   "dex": [
+    "base:classes3.dex"
+   ]
+  },
+  "Slider_thumbStrokeColor": {
+   "count": 1,
+   "dex": [
+    "base:classes3.dex"
+   ]
+  },
+  "Slider_thumbStrokeWidth": {
+   "count": 1,
+   "dex": [
+    "base:classes3.dex"
+   ]
+  },
+  "StyleSwitch_tools_thumb": {
+   "count": 1,
+   "dex": [
+    "base:classes3.dex"
+   ]
+  },
+  "ToolsStyleView_ts_thumb_height": {
+   "count": 1,
+   "dex": [
+    "base:classes3.dex"
+   ]
+  },
+  "ToolsStyleView_ts_thumb_width": {
+   "count": 1,
+   "dex": [
+    "base:classes3.dex"
+   ]
+  },
+  "TuxSlider_tux_thumbColor": {
+   "count": 2,
+   "dex": [
+    "base:classes3.dex",
+    "base:classes7.dex"
+   ]
+  },
+  "TuxSlider_tux_thumbMaxSizeScale": {
+   "count": 2,
+   "dex": [
+    "base:classes3.dex",
+    "base:classes7.dex"
+   ]
+  },
+  "TuxSlider_tux_thumbShadowColor": {
+   "count": 2,
+   "dex": [
+    "base:classes3.dex",
+    "base:classes7.dex"
+   ]
+  },
+  "TuxSlider_tux_thumbShadowOffsetX": {
+   "count": 2,
+   "dex": [
+    "base:classes3.dex",
+    "base:classes7.dex"
+   ]
+  },
+  "TuxSlider_tux_thumbShadowOffsetY": {
+   "count": 2,
+   "dex": [
+    "base:classes3.dex",
+    "base:classes7.dex"
+   ]
+  },
+  "TuxSlider_tux_thumbShadowRadius": {
+   "count": 2,
+   "dex": [
+    "base:classes3.dex",
+    "base:classes7.dex"
+   ]
+  },
+  "TuxSlider_tux_thumbSize": {
+   "count": 2,
+   "dex": [
+    "base:classes3.dex",
+    "base:classes7.dex"
+   ]
+  },
+  "avatar_pendant_thumb": {
+   "count": 2,
+   "dex": [
+    "base:classes3.dex",
+    "base:classes4.dex"
+   ]
+  },
+  "big_thumbs": {
+   "count": 3,
+   "dex": [
+    "base:classes3.dex",
+    "base:classes4.dex",
+    "df_a_dex:classes28.dex"
+   ]
+  },
+  "biz_thumbnail": {
+   "count": 3,
+   "dex": [
+    "base:classes3.dex",
+    "base:classes6.dex",
+    "base:classes7.dex"
+   ]
+  },
+  "mediabox_seekbar_seekbar_thumb_drawable": {
+   "count": 2,
+   "dex": [
+    "base:classes3.dex",
+    "df_a_dex:classes28.dex"
+   ]
+  },
+  "pm_pt_invited_by_card": {
+   "count": 2,
+   "dex": [
+    "base:classes3.dex",
+    "df_a_dex:classes.dex"
+   ]
+  },
+  "thumb_decode_duration": {
+   "count": 2,
+   "dex": [
+    "base:classes3.dex",
+    "base:classes6.dex"
+   ]
+  },
+  "thumb_download_duration": {
+   "count": 1,
+   "dex": [
+    "base:classes3.dex"
+   ]
+  },
+  "ttlive_AdjustPercentBar_ttlive_circle_thumb": {
+   "count": 2,
+   "dex": [
+    "base:classes3.dex",
+    "base:classes6.dex"
+   ]
+  },
+  "2ttlive_AdjustPercentBar_ttlive_default_thumb_color": {
+   "count": 2,
+   "dex": [
+    "base:classes3.dex",
+    "base:classes6.dex"
+   ]
+  },
+  "3ttlive_AdjustPercentBar_ttlive_default_thumb_height": {
+   "count": 2,
+   "dex": [
+    "base:classes3.dex",
+    "base:classes6.dex"
+   ]
+  },
+  "3ttlive_AdjustPercentBar_ttlive_default_thumb_radius": {
+   "count": 2,
+   "dex": [
+    "base:classes3.dex",
+    "base:classes6.dex"
+   ]
+  },
+  "2ttlive_AdjustPercentBar_ttlive_default_thumb_width": {
+   "count": 2,
+   "dex": [
+    "base:classes3.dex",
+    "base:classes6.dex"
+   ]
+  },
+  "ttlive_AdjustPercentBar_ttlive_thumb_color": {
+   "count": 2,
+   "dex": [
+    "base:classes3.dex",
+    "base:classes6.dex"
+   ]
+  },
+  "ttlive_AdjustPercentBar_ttlive_thumb_height": {
+   "count": 2,
+   "dex": [
+    "base:classes3.dex",
+    "base:classes6.dex"
+   ]
+  },
+  "ttlive_AdjustPercentBar_ttlive_thumb_radius": {
+   "count": 2,
+   "dex": [
+    "base:classes3.dex",
+    "base:classes6.dex"
+   ]
+  },
+  "ttlive_AdjustPercentBar_ttlive_thumb_width": {
+   "count": 2,
+   "dex": [
+    "base:classes3.dex",
+    "base:classes6.dex"
+   ]
+  },
+  "thumbColor": {
+   "count": 3,
+   "dex": [
+    "base:classes4.dex",
+    "df_a_dex:classes15.dex",
+    "df_a_dex:classes6.dex"
+   ]
+  },
+  "thumbHeight": {
+   "count": 2,
+   "dex": [
+    "base:classes4.dex",
+    "df_a_dex:classes15.dex"
+   ]
+  },
+  "thumbRadius": {
+   "count": 2,
+   "dex": [
+    "base:classes4.dex",
+    "df_a_dex:classes15.dex"
+   ]
+  },
+  "thumbWidth": {
+   "count": 2,
+   "dex": [
+    "base:classes4.dex",
+    "df_a_dex:classes15.dex"
+   ]
+  },
+  "by_car_percent": {
+   "count": 1,
+   "dex": [
+    "base:classes4.dex"
+   ]
+  },
+  "commerce_pdp_component_thumbnail": {
+   "count": 1,
+   "dex": [
+    "base:classes4.dex"
+   ]
+  },
+  "commerce_pdp_thumbnail_view": {
+   "count": 1,
+   "dex": [
+    "base:classes4.dex"
+   ]
+  },
+  "lie_down_percent": {
+   "count": 1,
+   "dex": [
+    "base:classes4.dex"
+   ]
+  },
+  "seekbar_show_thumbnail_when_drag": {
+   "count": 2,
+   "dex": [
+    "base:classes4.dex",
+    "base:classes5.dex"
+   ]
+  },
+  "seekbar_show_thumbnail_when_drag_v2": {
+   "count": 2,
+   "dex": [
+    "base:classes4.dex",
+    "base:classes5.dex"
+   ]
+  },
+  "studio_choose_cover_album_thumbnail_resize": {
+   "count": 2,
+   "dex": [
+    "base:classes4.dex",
+    "base:classes5.dex"
+   ]
+  },
+  "anchor_thumbnail_status": {
+   "count": 1,
+   "dex": [
+    "base:classes5.dex"
+   ]
+  },
+  "click_nearby_card": {
+   "count": 2,
+   "dex": [
+    "base:classes5.dex",
+    "df_a_dex:classes11.dex"
+   ]
+  },
+  "Mcreative_tools_music_thumbnail_loading_and_editing_effects_panel_optimization": {
+   "count": 2,
+   "dex": [
+    "base:classes5.dex",
+    "df_a_dex:classes16.dex"
+   ]
+  },
+  "ep_recommend_thumb_config": {
+   "count": 2,
+   "dex": [
+    "base:classes5.dex",
+    "df_a_dex:classes12.dex"
+   ]
+  },
+  "filter_thumbnail_opt": {
+   "count": 2,
+   "dex": [
+    "base:classes5.dex",
+    "df_a_dex:classes10.dex"
+   ]
+  },
+  "im_media_thumbnail_large_bitmap_fix": {
+   "count": 2,
+   "dex": [
+    "base:classes5.dex",
+    "df_a_dex:classes15.dex"
+   ]
+  },
+  "7photo_mode_top_banner_thumbnail_image_icon_optimization": {
+   "count": 2,
+   "dex": [
+    "base:classes5.dex",
+    "df_a_dex:classes15.dex"
+   ]
+  },
+  "photo_search_album_thumbnail_opt": {
+   "count": 1,
+   "dex": [
+    "base:classes5.dex"
+   ]
+  },
+  "photo_search_album_thumbnail_placeholder": {
+   "count": 1,
+   "dex": [
+    "base:classes5.dex"
+   ]
+  },
+  "photo_search_album_thumbnail_quality": {
+   "count": 1,
+   "dex": [
+    "base:classes5.dex"
+   ]
+  },
+  "seekbar_thumbnail_sample_interval_ms": {
+   "count": 2,
+   "dex": [
+    "base:classes5.dex",
+    "df_a_dex:classes15.dex"
+   ]
+  },
+  "seekbar_thumbnail_sprite_performance_opt": {
+   "count": 2,
+   "dex": [
+    "base:classes5.dex",
+    "base:classes9.dex"
+   ]
+  },
+  "show_distance_in_nearby_card": {
+   "count": 2,
+   "dex": [
+    "base:classes5.dex",
+    "df_a_dex:classes11.dex"
+   ]
+  },
+  "show_poi_anchor_in_nearby_card": {
+   "count": 2,
+   "dex": [
+    "base:classes5.dex",
+    "df_a_dex:classes11.dex"
+   ]
+  },
+  "show_poi_distance_in_nearby_card": {
+   "count": 2,
+   "dex": [
+    "base:classes5.dex",
+    "df_a_dex:classes11.dex"
+   ]
+  },
+  "show_poi_name_in_nearby_card": {
+   "count": 2,
+   "dex": [
+    "base:classes5.dex",
+    "df_a_dex:classes11.dex"
+   ]
+  },
+  "story_feed_effect_thumbnail_prelod": {
+   "count": 2,
+   "dex": [
+    "base:classes5.dex",
+    "df_a_dex:classes15.dex"
+   ]
+  },
+  "studio_album_prewarm_thumb_ttl_s": {
+   "count": 2,
+   "dex": [
+    "base:classes5.dex",
+    "df_a_dex:classes10.dex"
+   ]
+  },
+  "studio_enable_fix_thumbnail_swap_stale_index": {
+   "count": 2,
+   "dex": [
+    "base:classes5.dex",
+    "df_a_dex:classes21.dex"
+   ]
+  },
+  "1studio_half_width_hc_thumbnail_reporting_time_fix": {
+   "count": 2,
+   "dex": [
+    "base:classes5.dex",
+    "df_a_dex:classes10.dex"
+   ]
+  },
+  "thumbnail_label": {
+   "count": 1,
+   "dex": [
+    "base:classes5.dex"
+   ]
+  },
+  "tt_im_inapp_push_sticker_thumbnail_enable": {
+   "count": 3,
+   "dex": [
+    "base:classes5.dex",
+    "base:classes8.dex",
+    "base:classes9.dex"
+   ]
+  },
+  "ttls_nearby_card_stable_hashcode": {
+   "count": 1,
+   "dex": [
+    "base:classes5.dex"
+   ]
+  },
+  "avatar_thumb_url": {
+   "count": 1,
+   "dex": [
+    "base:classes6.dex"
+   ]
+  },
+  "by_subway": {
+   "count": 1,
+   "dex": [
+    "base:classes6.dex"
+   ]
+  },
+  "enhance_drowsy": {
+   "count": 1,
+   "dex": [
+    "base:classes6.dex"
+   ]
+  },
+  "enhance_drowsy_confirm_count": {
+   "count": 1,
+   "dex": [
+    "base:classes6.dex"
+   ]
+  },
+  "_thumb_image_scene": {
+   "count": 1,
+   "dex": [
+    "base:classes7.dex"
+   ]
+  },
+  "local_music_thumb": {
+   "count": 2,
+   "dex": [
+    "base:classes7.dex",
+    "df_a_dex:classes27.dex"
+   ]
+  },
+  "thumbUrlList": {
+   "count": 2,
+   "dex": [
+    "base:classes7.dex",
+    "df_a_dex:classes16.dex"
+   ]
+  },
+  "creator_avatar_thumb": {
+   "count": 3,
+   "dex": [
+    "base:classes8.dex",
+    "df_a_dex:classes23.dex",
+    "df_a_dex:classes6.dex"
+   ]
+  },
+  "default_thumbnail_url": {
+   "count": 1,
+   "dex": [
+    "base:classes8.dex"
+   ]
+  },
+  "content_thumb": {
+   "count": 1,
+   "dex": [
+    "base:classes9.dex"
+   ]
+  },
+  "poi_image_preview_thumbs": {
+   "count": 2,
+   "dex": [
+    "base:classes9.dex",
+    "df_a_dex:classes11.dex"
+   ]
+  },
+  "thumbnailUrls": {
+   "count": 1,
+   "dex": [
+    "base:classes9.dex"
+   ]
+  },
+  "thumbnail_urls": {
+   "count": 2,
+   "dex": [
+    "base:classes9.dex",
+    "df_a_dex:classes11.dex"
+   ]
+  },
+  "click_playground_thumbnail": {
+   "count": 1,
+   "dex": [
+    "df_a_dex:classes.dex"
+   ]
+  },
+  "long_press_playground_thumbnail": {
+   "count": 1,
+   "dex": [
+    "df_a_dex:classes.dex"
+   ]
+  },
+  "transition_name_thumbnail": {
+   "count": 3,
+   "dex": [
+    "df_a_dex:classes.dex",
+    "df_a_dex:classes12.dex",
+    "df_a_dex:classes21.dex"
+   ]
+  },
+  "duet_thumbnail_url": {
+   "count": 1,
+   "dex": [
+    "df_a_dex:classes10.dex"
+   ]
+  },
+  "payload_thumbnail_refresh": {
+   "count": 1,
+   "dex": [
+    "df_a_dex:classes10.dex"
+   ]
+  },
+  "thumbnail_load_cost": {
+   "count": 1,
+   "dex": [
+    "df_a_dex:classes10.dex"
+   ]
+  },
+  "thumbnail_load_duration": {
+   "count": 1,
+   "dex": [
+    "df_a_dex:classes10.dex"
+   ]
+  },
+  "thumbnail_loaded_count": {
+   "count": 1,
+   "dex": [
+    "df_a_dex:classes10.dex"
+   ]
+  },
+  "thumbnail_sticker": {
+   "count": 1,
+   "dex": [
+    "df_a_dex:classes10.dex"
+   ]
+  },
+  "nearby_card_long_press": {
+   "count": 1,
+   "dex": [
+    "df_a_dex:classes11.dex"
+   ]
+  },
+  "poi_detail_nearby_card": {
+   "count": 1,
+   "dex": [
+    "df_a_dex:classes11.dex"
+   ]
+  },
+  "poi_detail_nearby_card_img": {
+   "count": 1,
+   "dex": [
+    "df_a_dex:classes11.dex"
+   ]
+  },
+  "poi_image_preview_thumb": {
+   "count": 1,
+   "dex": [
+    "df_a_dex:classes11.dex"
+   ]
+  },
+  "show_nearby_card": {
+   "count": 1,
+   "dex": [
+    "df_a_dex:classes11.dex"
+   ]
+  },
+  "show_publish_time_in_nearby_card": {
+   "count": 1,
+   "dex": [
+    "df_a_dex:classes11.dex"
+   ]
+  },
+  "tilt": {
+   "count": 4,
+   "dex": [
+    "df_a_dex:classes11.dex",
+    "df_a_dex:classes14.dex",
+    "df_a_dex:classes16.dex",
+    "df_a_dex:classes23.dex"
+   ]
+  },
+  "thumbPtsToleranceInMs": {
+   "count": 2,
+   "dex": [
+    "df_a_dex:classes12.dex"
+   ]
+  },
+  "edit_filter_thumb_nle": {
+   "count": 1,
+   "dex": [
+    "df_a_dex:classes12.dex"
+   ]
+  },
+  "max_thumb_count": {
+   "count": 1,
+   "dex": [
+    "df_a_dex:classes12.dex"
+   ]
+  },
+  "thumb_pts_tolerance_in_ms": {
+   "count": 1,
+   "dex": [
+    "df_a_dex:classes12.dex"
+   ]
+  },
+  "thumbnailApi": {
+   "count": 1,
+   "dex": [
+    "df_a_dex:classes12.dex"
+   ]
+  },
+  "thumbnail_click": {
+   "count": 1,
+   "dex": [
+    "df_a_dex:classes12.dex"
+   ]
+  },
+  "thumbnail_recycle_": {
+   "count": 1,
+   "dex": [
+    "df_a_dex:classes12.dex"
+   ]
+  },
+  "thumbnail_tap": {
+   "count": 2,
+   "dex": [
+    "df_a_dex:classes12.dex",
+    "df_a_dex:classes5.dex"
+   ]
+  },
+  "nearby_card_debug": {
+   "count": 1,
+   "dex": [
+    "df_a_dex:classes13.dex"
+   ]
+  },
+  "thumbUrl": {
+   "count": 3,
+   "dex": [
+    "df_a_dex:classes14.dex",
+    "df_a_dex:classes20.dex"
+   ]
+  },
+  "thumbnailUrlList": {
+   "count": 2,
+   "dex": [
+    "df_a_dex:classes14.dex"
+   ]
+  },
+  "tako_generate_multi_image_thumbnail": {
+   "count": 1,
+   "dex": [
+    "df_a_dex:classes14.dex"
+   ]
+  },
+  "tako_share_video_thumb": {
+   "count": 1,
+   "dex": [
+    "df_a_dex:classes14.dex"
+   ]
+  },
+  "tako_video_gen_progress_thumb": {
+   "count": 1,
+   "dex": [
+    "df_a_dex:classes14.dex"
+   ]
+  },
+  "thumbnail_url_list": {
+   "count": 1,
+   "dex": [
+    "df_a_dex:classes14.dex"
+   ]
+  },
+  "thumbs_up": {
+   "count": 1,
+   "dex": [
+    "df_a_dex:classes14.dex"
+   ]
+  },
+  "appear_thumbnail_animation": {
+   "count": 1,
+   "dex": [
+    "df_a_dex:classes15.dex"
+   ]
+  },
+  "disappear_thumbnail_animation": {
+   "count": 1,
+   "dex": [
+    "df_a_dex:classes15.dex"
+   ]
+  },
+  "max_consecutive_by_car_count": {
+   "count": 1,
+   "dex": [
+    "df_a_dex:classes15.dex"
+   ]
+  },
+  "pin_thumbnail_fly": {
+   "count": 1,
+   "dex": [
+    "df_a_dex:classes15.dex"
+   ]
+  },
+  "pin_thumbnail_pop_alpha": {
+   "count": 1,
+   "dex": [
+    "df_a_dex:classes15.dex"
+   ]
+  },
+  "pin_thumbnail_pop_move": {
+   "count": 1,
+   "dex": [
+    "df_a_dex:classes15.dex"
+   ]
+  },
+  "pin_thumbnail_shrink": {
+   "count": 1,
+   "dex": [
+    "df_a_dex:classes15.dex"
+   ]
+  },
+  "thumb_path": {
+   "count": 2,
+   "dex": [
+    "df_a_dex:classes15.dex",
+    "df_a_dex:classes28.dex"
+   ]
+  },
+  "video_thumbnail_url": {
+   "count": 1,
+   "dex": [
+    "df_a_dex:classes15.dex"
+   ]
+  },
+  "review_media_thumbnail_optimize": {
+   "count": 1,
+   "dex": [
+    "df_a_dex:classes16.dex"
+   ]
+  },
+  "longpress_aweme_fragment_has_saved_thumbnail": {
+   "count": 1,
+   "dex": [
+    "df_a_dex:classes17.dex"
+   ]
+  },
+  "thumbCoverImageUri": {
+   "count": 1,
+   "dex": [
+    "df_a_dex:classes18.dex"
+   ]
+  },
+  "thumb_cover_image_uri": {
+   "count": 1,
+   "dex": [
+    "df_a_dex:classes18.dex"
+   ]
+  },
+  "coverthumburi": {
+   "count": 2,
+   "dex": [
+    "df_a_dex:classes19.dex",
+    "df_a_dex:classes24.dex"
+   ]
+  },
+  "trajectory_thumbnail_map": {
+   "count": 1,
+   "dex": [
+    "df_a_dex:classes2.dex"
+   ]
+  },
+  "thumbEmpty": {
+   "count": 1,
+   "dex": [
+    "df_a_dex:classes20.dex"
+   ]
+  },
+  "template_thumbnail_url": {
+   "count": 2,
+   "dex": [
+    "df_a_dex:classes20.dex"
+   ]
+  },
+  "thumbBottom": {
+   "count": 1,
+   "dex": [
+    "df_a_dex:classes20.dex"
+   ]
+  },
+  "thumbTop": {
+   "count": 1,
+   "dex": [
+    "df_a_dex:classes20.dex"
+   ]
+  },
+  "thumbnail_mint": {
+   "count": 2,
+   "dex": [
+    "df_a_dex:classes20.dex"
+   ]
+  },
+  "after_thumb_preload": {
+   "count": 1,
+   "dex": [
+    "df_a_dex:classes20.dex"
+   ]
+  },
+  "content_thumbnail": {
+   "count": 1,
+   "dex": [
+    "df_a_dex:classes20.dex"
+   ]
+  },
+  "getCover_thumb": {
+   "count": 1,
+   "dex": [
+    "df_a_dex:classes20.dex"
+   ]
+  },
+  "receive_thumbnail_empty": {
+   "count": 1,
+   "dex": [
+    "df_a_dex:classes20.dex"
+   ]
+  },
+  "setCover_thumb": {
+   "count": 1,
+   "dex": [
+    "df_a_dex:classes20.dex"
+   ]
+  },
+  "thumbnail_list_empty": {
+   "count": 1,
+   "dex": [
+    "df_a_dex:classes20.dex"
+   ]
+  },
+  "upgradedthumbnail": {
+   "count": 1,
+   "dex": [
+    "df_a_dex:classes21.dex"
+   ]
+  },
+  "mobile_effect_thumbnail_edit_sdk_34": {
+   "count": 1,
+   "dex": [
+    "df_a_dex:classes21.dex"
+   ]
+  },
+  "publish_effect_page_edit_thumbnail": {
+   "count": 1,
+   "dex": [
+    "df_a_dex:classes21.dex"
+   ]
+  },
+  "thumbs_up_fill": {
+   "count": 1,
+   "dex": [
+    "df_a_dex:classes21.dex"
+   ]
+  },
+  "crossplatform_webview_thumbnail": {
+   "count": 1,
+   "dex": [
+    "df_a_dex:classes23.dex"
+   ]
+  },
+  "show_thumb_guide": {
+   "count": 1,
+   "dex": [
+    "df_a_dex:classes23.dex"
+   ]
+  },
+  "adjustable_wtv_thumb_feedback": {
+   "count": 1,
+   "dex": [
+    "df_a_dex:classes24.dex"
+   ]
+  },
+  "enable_thumbnail_argb8888": {
+   "count": 1,
+   "dex": [
+    "df_a_dex:classes24.dex"
+   ]
+  },
+  "enable_thumbnail_downsample": {
+   "count": 1,
+   "dex": [
+    "df_a_dex:classes24.dex"
+   ]
+  },
+  "helpful_thumb_down": {
+   "count": 1,
+   "dex": [
+    "df_a_dex:classes24.dex"
+   ]
+  },
+  "helpful_thumb_up": {
+   "count": 1,
+   "dex": [
+    "df_a_dex:classes24.dex"
+   ]
+  },
+  "thumbnail_sr_level": {
+   "count": 1,
+   "dex": [
+    "df_a_dex:classes24.dex"
+   ]
+  },
+  "tiltify_about_click": {
+   "count": 1,
+   "dex": [
+    "df_a_dex:classes24.dex"
+   ]
+  },
+  "tiltify_page": {
+   "count": 1,
+   "dex": [
+    "df_a_dex:classes24.dex"
+   ]
+  },
+  "thumb_up_hashtag": {
+   "count": 1,
+   "dex": [
+    "df_a_dex:classes26.dex"
+   ]
+  },
+  "thumbUriList": {
+   "count": 2,
+   "dex": [
+    "df_a_dex:classes27.dex",
+    "df_a_dex:classes28.dex"
+   ]
+  },
+  "thumb_uri_list": {
+   "count": 2,
+   "dex": [
+    "df_a_dex:classes27.dex",
+    "df_a_dex:classes28.dex"
+   ]
+  },
+  "thumbSize": {
+   "count": 1,
+   "dex": [
+    "df_a_dex:classes28.dex"
+   ]
+  },
+  "thumbsup": {
+   "count": 1,
+   "dex": [
+    "df_a_dex:classes29.dex"
+   ]
+  },
+  "inline_banner_thumbnail": {
+   "count": 1,
+   "dex": [
+    "df_a_dex:classes29.dex"
+   ]
+  },
+  "thumbnail_prepare_lead_ms": {
+   "count": 1,
+   "dex": [
+    "df_a_dex:classes5.dex"
+   ]
+  },
+  "click_thumbnail_bar": {
+   "count": 1,
+   "dex": [
+    "df_a_dex:classes5.dex"
+   ]
+  },
+  "image_edit_show_thumbnail_keva": {
+   "count": 1,
+   "dex": [
+    "df_a_dex:classes5.dex"
+   ]
+  },
+  "number_of_visible_video_thumbnails": {
+   "count": 1,
+   "dex": [
+    "df_a_dex:classes5.dex"
+   ]
+  },
+  "thumbnailCache": {
+   "count": 1,
+   "dex": [
+    "df_a_dex:classes5.dex"
+   ]
+  },
+  "thumbnailStatusInit": {
+   "count": 1,
+   "dex": [
+    "df_a_dex:classes5.dex"
+   ]
+  },
+  "thumbnail_has_shown_times": {
+   "count": 1,
+   "dex": [
+    "df_a_dex:classes5.dex"
+   ]
+  },
+  "thumbHeightDp": {
+   "count": 1,
+   "dex": [
+    "df_a_dex:classes6.dex"
+   ]
+  },
+  "thumbRadiusDp": {
+   "count": 1,
+   "dex": [
+    "df_a_dex:classes6.dex"
+   ]
+  },
+  "thumbWidthDp": {
+   "count": 1,
+   "dex": [
+    "df_a_dex:classes6.dex"
+   ]
+  },
+  "thumbnailImageList": {
+   "count": 2,
+   "dex": [
+    "df_a_dex:classes6.dex"
+   ]
+  },
+  "thumbnailLoadedFlow": {
+   "count": 2,
+   "dex": [
+    "df_a_dex:classes6.dex"
+   ]
+  },
+  "iv_mini_thumbnail": {
+   "count": 1,
+   "dex": [
+    "df_a_dex:classes6.dex"
+   ]
+  },
+  "iv_thumbnail": {
+   "count": 1,
+   "dex": [
+    "df_a_dex:classes6.dex"
+   ]
+  },
+  "product_spu_thumbnail_image_list": {
+   "count": 1,
+   "dex": [
+    "df_a_dex:classes6.dex"
+   ]
+  },
+  "show_dm_sticker_thumbnail": {
+   "count": 1,
+   "dex": [
+    "df_a_dex:classes6.dex"
+   ]
+  },
+  "thumbnailCacheKey": {
+   "count": 1,
+   "dex": [
+    "df_a_dex:classes6.dex"
+   ]
+  },
+  "QthumbnailCacheKey": {
+   "count": 1,
+   "dex": [
+    "df_a_dex:classes6.dex"
+   ]
+  },
+  "thumbnailBackgroundImage": {
+   "count": 2,
+   "dex": [
+    "df_a_dex:classes7.dex"
+   ]
+  },
+  "thumbnailBackgroundImageDk": {
+   "count": 2,
+   "dex": [
+    "df_a_dex:classes7.dex"
+   ]
+  },
+  "thumbnailImageKey": {
+   "count": 2,
+   "dex": [
+    "df_a_dex:classes7.dex"
+   ]
+  },
+  "thumbnailLocalFilePath": {
+   "count": 2,
+   "dex": [
+    "df_a_dex:classes7.dex"
+   ]
+  },
+  "_thumb": {
+   "count": 1,
+   "dex": [
+    "df_a_dex:classes7.dex"
+   ]
+  },
+  "autopick_template_cover_thumb": {
+   "count": 1,
+   "dex": [
+    "df_a_dex:classes7.dex"
+   ]
+  },
+  "display_thumb_path": {
+   "count": 1,
+   "dex": [
+    "df_a_dex:classes7.dex"
+   ]
+  },
+  "ignore_thumbnail_failure": {
+   "count": 1,
+   "dex": [
+    "df_a_dex:classes7.dex"
+   ]
+  },
+  "thumbnail_background_image": {
+   "count": 1,
+   "dex": [
+    "df_a_dex:classes7.dex"
+   ]
+  },
+  "thumbnail_background_image_dk": {
+   "count": 1,
+   "dex": [
+    "df_a_dex:classes7.dex"
+   ]
+  },
+  "thumbnail_image": {
+   "count": 1,
+   "dex": [
+    "df_a_dex:classes7.dex"
+   ]
+  },
+  "click_animated_thumbnail": {
+   "count": 1,
+   "dex": [
+    "df_a_dex:classes8.dex"
+   ]
+  },
+  "story_remix_exit_thumbnail": {
+   "count": 1,
+   "dex": [
+    "df_a_dex:classes9.dex"
+   ]
+  }
+ },
+ "rec_fields": {
+  "rec_user_card_rect_end_area": {
+   "count": 1,
+   "dex": [
+    "base:classes.dex"
+   ]
+  },
+  "rec_user_card_rect_middle_area": {
+   "count": 1,
+   "dex": [
+    "base:classes.dex"
+   ]
+  },
+  "rec_user_card_rectangle_video": {
+   "count": 2,
+   "dex": [
+    "base:classes.dex"
+   ]
+  },
+  "rec_user_card_sqaure": {
+   "count": 2,
+   "dex": [
+    "base:classes.dex"
+   ]
+  },
+  "rec_user_card_square_bottom_area": {
+   "count": 1,
+   "dex": [
+    "base:classes.dex"
+   ]
+  },
+  "rec_user_card_square_middle_area": {
+   "count": 1,
+   "dex": [
+    "base:classes.dex"
+   ]
+  },
+  "rec_user_card_square_top_area": {
+   "count": 1,
+   "dex": [
+    "base:classes.dex"
+   ]
+  },
+  "rec_user_rect_start_area": {
+   "count": 1,
+   "dex": [
+    "base:classes.dex"
+   ]
+  },
+  "rec_user_card_rectangle": {
+   "count": 2,
+   "dex": [
+    "base:classes.dex",
+    "base:classes5.dex"
+   ]
+  },
+  "rec_label": {
+   "count": 5,
+   "dex": [
+    "base:classes10.dex",
+    "base:classes6.dex",
+    "df_a_dex:classes17.dex",
+    "df_a_dex:classes22.dex",
+    "df_a_dex:classes9.dex"
+   ]
+  },
+  "rec_reason": {
+   "count": 29,
+   "dex": [
+    "base:classes10.dex",
+    "base:classes13.dex",
+    "base:classes14.dex",
+    "base:classes2.dex",
+    "base:classes3.dex",
+    "base:classes5.dex",
+    "base:classes6.dex",
+    "df_a_dex:classes.dex",
+    "df_a_dex:classes10.dex",
+    "df_a_dex:classes14.dex",
+    "df_a_dex:classes17.dex",
+    "df_a_dex:classes19.dex",
+    "df_a_dex:classes21.dex",
+    "df_a_dex:classes22.dex",
+    "df_a_dex:classes24.dex",
+    "df_a_dex:classes27.dex",
+    "df_a_dex:classes28.dex",
+    "df_a_dex:classes7.dex",
+    "df_a_dex:classes8.dex"
+   ]
+  },
+  "rec_type": {
+   "count": 48,
+   "dex": [
+    "base:classes10.dex",
+    "base:classes12.dex",
+    "base:classes13.dex",
+    "base:classes3.dex",
+    "base:classes4.dex",
+    "base:classes5.dex",
+    "base:classes6.dex",
+    "base:classes7.dex",
+    "base:classes8.dex",
+    "base:classes9.dex",
+    "df_a_dex:classes.dex",
+    "df_a_dex:classes10.dex",
+    "df_a_dex:classes11.dex",
+    "df_a_dex:classes14.dex",
+    "df_a_dex:classes15.dex",
+    "df_a_dex:classes17.dex",
+    "df_a_dex:classes19.dex",
+    "df_a_dex:classes20.dex",
+    "df_a_dex:classes21.dex",
+    "df_a_dex:classes22.dex",
+    "df_a_dex:classes24.dex",
+    "df_a_dex:classes27.dex",
+    "df_a_dex:classes28.dex",
+    "df_a_dex:classes4.dex",
+    "df_a_dex:classes5.dex",
+    "df_a_dex:classes6.dex",
+    "df_a_dex:classes7.dex",
+    "df_a_dex:classes8.dex",
+    "df_a_dex:classes9.dex"
+   ]
+  },
+  "rec_template_id": {
+   "count": 7,
+   "dex": [
+    "base:classes10.dex",
+    "base:classes11.dex",
+    "base:classes12.dex",
+    "df_a_dex:classes13.dex",
+    "df_a_dex:classes3.dex"
+   ]
+  },
+  "rec_info_update_pty": {
+   "count": 5,
+   "dex": [
+    "base:classes10.dex",
+    "base:classes11.dex",
+    "base:classes12.dex"
+   ]
+  },
+  "rec_json_info": {
+   "count": 12,
+   "dex": [
+    "base:classes10.dex",
+    "base:classes12.dex",
+    "base:classes3.dex",
+    "base:classes4.dex",
+    "base:classes6.dex",
+    "base:classes7.dex",
+    "base:classes8.dex",
+    "base:classes9.dex",
+    "df_a_dex:classes14.dex",
+    "df_a_dex:classes22.dex",
+    "df_a_dex:classes25.dex",
+    "df_a_dex:classes28.dex"
+   ]
+  },
+  "rec_friends_on_share_panel": {
+   "count": 1,
+   "dex": [
+    "base:classes10.dex"
+   ]
+  },
+  "rec_session_id": {
+   "count": 9,
+   "dex": [
+    "base:classes10.dex",
+    "base:classes11.dex",
+    "base:classes3.dex",
+    "base:classes4.dex",
+    "base:classes7.dex",
+    "base:classes8.dex",
+    "df_a_dex:classes16.dex",
+    "df_a_dex:classes2.dex",
+    "df_a_dex:classes22.dex"
+   ]
+  },
+  "rec_uid": {
+   "count": 10,
+   "dex": [
+    "base:classes10.dex",
+    "base:classes13.dex",
+    "base:classes6.dex",
+    "base:classes7.dex",
+    "base:classes8.dex",
+    "base:classes9.dex",
+    "df_a_dex:classes17.dex",
+    "df_a_dex:classes21.dex",
+    "df_a_dex:classes22.dex",
+    "df_a_dex:classes9.dex"
+   ]
+  },
+  "rec_more": {
+   "count": 1,
+   "dex": [
+    "base:classes11.dex"
+   ]
+  },
+  "rec_pin": {
+   "count": 2,
+   "dex": [
+    "base:classes11.dex",
+    "df_a_dex:classes3.dex"
+   ]
+  },
+  "rec_friends_has_shown_": {
+   "count": 1,
+   "dex": [
+    "base:classes11.dex"
+   ]
+  },
+  "rec_info": {
+   "count": 11,
+   "dex": [
+    "base:classes11.dex",
+    "base:classes12.dex",
+    "base:classes14.dex",
+    "base:classes3.dex",
+    "base:classes6.dex",
+    "base:classes7.dex",
+    "df_a_dex:classes4.dex"
+   ]
+  },
+  "rec_sticker_show": {
+   "count": 1,
+   "dex": [
+    "base:classes11.dex"
+   ]
+  },
+  "rec_live_play": {
+   "count": 3,
+   "dex": [
+    "base:classes11.dex",
+    "base:classes12.dex"
+   ]
+  },
+  "rec_toplive_bubble": {
+   "count": 1,
+   "dex": [
+    "base:classes11.dex"
+   ]
+  },
+  "rec_loadmore": {
+   "count": 1,
+   "dex": [
+    "base:classes11.dex"
+   ]
+  },
+  "rec_refresh": {
+   "count": 2,
+   "dex": [
+    "base:classes11.dex",
+    "df_a_dex:classes18.dex"
+   ]
+  },
+  "rec_content_id": {
+   "count": 5,
+   "dex": [
+    "base:classes11.dex",
+    "df_a_dex:classes16.dex",
+    "df_a_dex:classes2.dex"
+   ]
+  },
+  "rec_content_type": {
+   "count": 5,
+   "dex": [
+    "base:classes11.dex",
+    "df_a_dex:classes16.dex",
+    "df_a_dex:classes2.dex"
+   ]
+  },
+  "rec_impr_users": {
+   "count": 3,
+   "dex": [
+    "base:classes11.dex",
+    "base:classes9.dex",
+    "df_a_dex:classes6.dex"
+   ]
+  },
+  "rec_main": {
+   "count": 2,
+   "dex": [
+    "base:classes11.dex",
+    "df_a_dex:classes13.dex"
+   ]
+  },
+  "rec_params": {
+   "count": 6,
+   "dex": [
+    "base:classes11.dex",
+    "df_a_dex:classes16.dex",
+    "df_a_dex:classes2.dex",
+    "df_a_dex:classes20.dex",
+    "df_a_dex:classes22.dex",
+    "df_a_dex:classes25.dex"
+   ]
+  },
+  "rec_resource_id": {
+   "count": 1,
+   "dex": [
+    "base:classes11.dex"
+   ]
+  },
+  "rec_score": {
+   "count": 3,
+   "dex": [
+    "base:classes11.dex",
+    "df_a_dex:classes11.dex"
+   ]
+  },
+  "rec_sticker_id": {
+   "count": 1,
+   "dex": [
+    "base:classes11.dex"
+   ]
+  },
+  "rec_sticker_name": {
+   "count": 1,
+   "dex": [
+    "base:classes11.dex"
+   ]
+  },
+  "rec_user_card_maf_filter_": {
+   "count": 1,
+   "dex": [
+    "base:classes11.dex"
+   ]
+  },
+  "rec_show_info": {
+   "count": 2,
+   "dex": [
+    "base:classes12.dex",
+    "df_a_dex:classes6.dex"
+   ]
+  },
+  "rec_matched_instruction": {
+   "count": 4,
+   "dex": [
+    "base:classes12.dex",
+    "base:classes3.dex",
+    "base:classes5.dex",
+    "base:classes6.dex"
+   ]
+  },
+  "rec_virtual_enable": {
+   "count": 11,
+   "dex": [
+    "base:classes12.dex",
+    "base:classes3.dex",
+    "base:classes4.dex",
+    "base:classes6.dex",
+    "base:classes7.dex",
+    "base:classes9.dex",
+    "df_a_dex:classes11.dex",
+    "df_a_dex:classes14.dex",
+    "df_a_dex:classes17.dex",
+    "df_a_dex:classes25.dex",
+    "df_a_dex:classes7.dex"
+   ]
+  },
+  "rec_id": {
+   "count": 9,
+   "dex": [
+    "base:classes12.dex",
+    "base:classes14.dex",
+    "df_a_dex:classes10.dex",
+    "df_a_dex:classes15.dex",
+    "df_a_dex:classes23.dex",
+    "df_a_dex:classes7.dex"
+   ]
+  },
+  "rec_map": {
+   "count": 7,
+   "dex": [
+    "base:classes12.dex",
+    "base:classes7.dex",
+    "base:classes9.dex",
+    "df_a_dex:classes.dex",
+    "df_a_dex:classes15.dex",
+    "df_a_dex:classes17.dex",
+    "df_a_dex:classes28.dex"
+   ]
+  },
+  "rec_req_id": {
+   "count": 3,
+   "dex": [
+    "base:classes12.dex",
+    "base:classes14.dex",
+    "df_a_dex:classes3.dex"
+   ]
+  },
+  "rec_user_ids": {
+   "count": 2,
+   "dex": [
+    "base:classes12.dex",
+    "df_a_dex:classes15.dex"
+   ]
+  },
+  "rec_notice_follow_page": {
+   "count": 3,
+   "dex": [
+    "base:classes12.dex",
+    "base:classes5.dex",
+    "df_a_dex:classes22.dex"
+   ]
+  },
+  "rec_user_inbox_first_page_avatar": {
+   "count": 1,
+   "dex": [
+    "base:classes13.dex"
+   ]
+  },
+  "rec_user_new_activities_avatar": {
+   "count": 1,
+   "dex": [
+    "base:classes13.dex"
+   ]
+  },
+  "rec_user_new_followers_avatar": {
+   "count": 1,
+   "dex": [
+    "base:classes13.dex"
+   ]
+  },
+  "rec_card_auto_expand": {
+   "count": 1,
+   "dex": [
+    "base:classes13.dex"
+   ]
+  },
+  "rec_card_cur_state": {
+   "count": 1,
+   "dex": [
+    "base:classes13.dex"
+   ]
+  },
+  "rec_card_do_expand": {
+   "count": 1,
+   "dex": [
+    "base:classes13.dex"
+   ]
+  },
+  "rec_card_state_update": {
+   "count": 1,
+   "dex": [
+    "base:classes13.dex"
+   ]
+  },
+  "rec_list_feedback": {
+   "count": 2,
+   "dex": [
+    "base:classes13.dex",
+    "base:classes5.dex"
+   ]
+  },
+  "rec_list_feedback_": {
+   "count": 1,
+   "dex": [
+    "base:classes13.dex"
+   ]
+  },
+  "rec_list_feedback_impression_limit": {
+   "count": 2,
+   "dex": [
+    "base:classes13.dex",
+    "base:classes5.dex"
+   ]
+  },
+  "rec_list_ui_redesign": {
+   "count": 2,
+   "dex": [
+    "base:classes13.dex",
+    "base:classes5.dex"
+   ]
+  },
+  "rec_more_round_trip_debug": {
+   "count": 1,
+   "dex": [
+    "base:classes13.dex"
+   ]
+  },
+  "rec_user": {
+   "count": 2,
+   "dex": [
+    "base:classes13.dex",
+    "base:classes6.dex"
+   ]
+  },
+  "rec_user_from": {
+   "count": 2,
+   "dex": [
+    "base:classes13.dex",
+    "base:classes8.dex"
+   ]
+  },
+  "rec_user_refresh_pref": {
+   "count": 1,
+   "dex": [
+    "base:classes13.dex"
+   ]
+  },
+  "rec_user_source_shared_key": {
+   "count": 1,
+   "dex": [
+    "base:classes13.dex"
+   ]
+  },
+  "rec_more_group": {
+   "count": 2,
+   "dex": [
+    "base:classes13.dex",
+    "base:classes5.dex"
+   ]
+  },
+  "rec_playable_gids": {
+   "count": 2,
+   "dex": [
+    "base:classes14.dex",
+    "base:classes2.dex"
+   ]
+  },
+  "rec_user_load": {
+   "count": 2,
+   "dex": [
+    "base:classes14.dex",
+    "base:classes5.dex"
+   ]
+  },
+  "rec_quantity": {
+   "count": 1,
+   "dex": [
+    "base:classes14.dex"
+   ]
+  },
+  "rec_extra": {
+   "count": 9,
+   "dex": [
+    "base:classes14.dex",
+    "base:classes2.dex",
+    "base:classes3.dex",
+    "base:classes9.dex",
+    "df_a_dex:classes7.dex",
+    "df_a_dex:classes9.dex"
+   ]
+  },
+  "rec_name_list": {
+   "count": 1,
+   "dex": [
+    "base:classes14.dex"
+   ]
+  },
+  "rec_user_big_card_color_preload_fi": {
+   "count": 2,
+   "dex": [
+    "base:classes14.dex",
+    "base:classes5.dex"
+   ]
+  },
+  "rec_config": {
+   "count": 9,
+   "dex": [
+    "base:classes15.dex",
+    "df_a_dex:classes26.dex",
+    "df_a_dex:classes7.dex"
+   ]
+  },
+  "rec_config_path_sync": {
+   "count": 2,
+   "dex": [
+    "base:classes15.dex",
+    "base:classes5.dex"
+   ]
+  },
+  "rec_buf_speed": {
+   "count": 1,
+   "dex": [
+    "base:classes2.dex"
+   ]
+  },
+  "rec_db": {
+   "count": 2,
+   "dex": [
+    "base:classes2.dex",
+    "df_a_dex:classes4.dex"
+   ]
+  },
+  "rec_buffer_threshold": {
+   "count": 6,
+   "dex": [
+    "base:classes2.dex",
+    "base:classes3.dex",
+    "base:classes4.dex",
+    "base:classes5.dex"
+   ]
+  },
+  "rec_buffer_type": {
+   "count": 6,
+   "dex": [
+    "base:classes2.dex",
+    "base:classes3.dex",
+    "base:classes4.dex",
+    "base:classes5.dex"
+   ]
+  },
+  "rec_url": {
+   "count": 2,
+   "dex": [
+    "base:classes2.dex",
+    "base:classes3.dex"
+   ]
+  },
+  "rec_hit_instructions": {
+   "count": 3,
+   "dex": [
+    "base:classes2.dex",
+    "base:classes3.dex",
+    "df_a_dex:classes24.dex"
+   ]
+  },
+  "rec_match_info": {
+   "count": 3,
+   "dex": [
+    "base:classes2.dex",
+    "base:classes3.dex",
+    "df_a_dex:classes24.dex"
+   ]
+  },
+  "rec_reason_tag": {
+   "count": 3,
+   "dex": [
+    "base:classes2.dex",
+    "base:classes3.dex",
+    "df_a_dex:classes24.dex"
+   ]
+  },
+  "rec_popup_freq_control": {
+   "count": 4,
+   "dex": [
+    "base:classes2.dex",
+    "base:classes5.dex",
+    "base:classes6.dex",
+    "df_a_dex:classes28.dex"
+   ]
+  },
+  "rec_finish": {
+   "count": 6,
+   "dex": [
+    "base:classes3.dex",
+    "base:classes4.dex",
+    "df_a_dex:classes24.dex"
+   ]
+  },
+  "rec_user_list": {
+   "count": 2,
+   "dex": [
+    "base:classes3.dex"
+   ]
+  },
+  "rec_detail_tag_type": {
+   "count": 3,
+   "dex": [
+    "base:classes3.dex",
+    "df_a_dex:classes15.dex",
+    "df_a_dex:classes28.dex"
+   ]
+  },
+  "rec_tag_type": {
+   "count": 3,
+   "dex": [
+    "base:classes3.dex",
+    "df_a_dex:classes15.dex",
+    "df_a_dex:classes28.dex"
+   ]
+  },
+  "rec_friends_frequency": {
+   "count": 2,
+   "dex": [
+    "base:classes3.dex",
+    "df_a_dex:classes9.dex"
+   ]
+  },
+  "rec_product_info": {
+   "count": 1,
+   "dex": [
+    "base:classes3.dex"
+   ]
+  },
+  "rec_strategy": {
+   "count": 1,
+   "dex": [
+    "base:classes3.dex"
+   ]
+  },
+  "rec_level": {
+   "count": 1,
+   "dex": [
+    "base:classes3.dex"
+   ]
+  },
+  "rec_metrics": {
+   "count": 1,
+   "dex": [
+    "base:classes3.dex"
+   ]
+  },
+  "rec_playable_infos": {
+   "count": 3,
+   "dex": [
+    "base:classes3.dex",
+    "base:classes4.dex",
+    "df_a_dex:classes25.dex"
+   ]
+  },
+  "rec_reasons": {
+   "count": 2,
+   "dex": [
+    "base:classes3.dex",
+    "base:classes4.dex"
+   ]
+  },
+  "rec_sku": {
+   "count": 3,
+   "dex": [
+    "base:classes3.dex",
+    "df_a_dex:classes2.dex",
+    "df_a_dex:classes28.dex"
+   ]
+  },
+  "rec_watch": {
+   "count": 3,
+   "dex": [
+    "base:classes4.dex"
+   ]
+  },
+  "rec_explore": {
+   "count": 1,
+   "dex": [
+    "base:classes4.dex"
+   ]
+  },
+  "rec_req_info": {
+   "count": 1,
+   "dex": [
+    "base:classes4.dex"
+   ]
+  },
+  "rec_skip": {
+   "count": 5,
+   "dex": [
+    "base:classes4.dex",
+    "df_a_dex:classes22.dex",
+    "df_a_dex:classes24.dex"
+   ]
+  },
+  "rec_sys_signals": {
+   "count": 1,
+   "dex": [
+    "base:classes4.dex"
+   ]
+  },
+  "rec_disabled": {
+   "count": 1,
+   "dex": [
+    "base:classes5.dex"
+   ]
+  },
+  "rec_use_cache": {
+   "count": 2,
+   "dex": [
+    "base:classes5.dex",
+    "df_a_dex:classes15.dex"
+   ]
+  },
+  "rec_debug": {
+   "count": 1,
+   "dex": [
+    "base:classes5.dex"
+   ]
+  },
+  "rec_for_ai_playground": {
+   "count": 2,
+   "dex": [
+    "base:classes5.dex",
+    "df_a_dex:classes12.dex"
+   ]
+  },
+  "rec_friends_consent": {
+   "count": 1,
+   "dex": [
+    "base:classes5.dex"
+   ]
+  },
+  "rec_type_param_switch": {
+   "count": 2,
+   "dex": [
+    "base:classes5.dex",
+    "df_a_dex:classes11.dex"
+   ]
+  },
+  "rec_module_max_show_count": {
+   "count": 2,
+   "dex": [
+    "base:classes5.dex",
+    "df_a_dex:classes21.dex"
+   ]
+  },
+  "rec_opt": {
+   "count": 2,
+   "dex": [
+    "base:classes5.dex",
+    "df_a_dex:classes2.dex"
+   ]
+  },
+  "rec_session_cache": {
+   "count": 2,
+   "dex": [
+    "base:classes5.dex",
+    "df_a_dex:classes11.dex"
+   ]
+  },
+  "rec_card_anim_align_ios": {
+   "count": 2,
+   "dex": [
+    "base:classes5.dex",
+    "df_a_dex:classes9.dex"
+   ]
+  },
+  "rec_follow": {
+   "count": 3,
+   "dex": [
+    "base:classes5.dex",
+    "df_a_dex:classes22.dex",
+    "df_a_dex:classes24.dex"
+   ]
+  },
+  "rec_list_feedback_cooldown_days": {
+   "count": 2,
+   "dex": [
+    "base:classes5.dex",
+    "df_a_dex:classes15.dex"
+   ]
+  },
+  "rec_list_feedback_debug": {
+   "count": 2,
+   "dex": [
+    "base:classes5.dex",
+    "df_a_dex:classes15.dex"
+   ]
+  },
+  "rec_list_ui_redesign_debug": {
+   "count": 2,
+   "dex": [
+    "base:classes5.dex",
+    "df_a_dex:classes15.dex"
+   ]
+  },
+  "rec_more_by_triad_daily_switch": {
+   "count": 2,
+   "dex": [
+    "base:classes5.dex",
+    "df_a_dex:classes15.dex"
+   ]
+  },
+  "rec_more_by_triad_feature_switch": {
+   "count": 2,
+   "dex": [
+    "base:classes5.dex",
+    "df_a_dex:classes15.dex"
+   ]
+  },
+  "rec_more_by_triad_timeout_switch": {
+   "count": 2,
+   "dex": [
+    "base:classes5.dex",
+    "df_a_dex:classes15.dex"
+   ]
+  },
+  "rec_tag": {
+   "count": 4,
+   "dex": [
+    "base:classes5.dex",
+    "base:classes9.dex",
+    "df_a_dex:classes23.dex"
+   ]
+  },
+  "rec_user_big_card_ability_leak_fix": {
+   "count": 2,
+   "dex": [
+    "base:classes5.dex",
+    "df_a_dex:classes15.dex"
+   ]
+  },
+  "rec_user_big_card_prerender_fix": {
+   "count": 2,
+   "dex": [
+    "base:classes5.dex",
+    "df_a_dex:classes15.dex"
+   ]
+  },
+  "rec_user_big_card_profile_sync_fix": {
+   "count": 2,
+   "dex": [
+    "base:classes5.dex",
+    "df_a_dex:classes15.dex"
+   ]
+  },
+  "rec_user_big_card_shader_view_down": {
+   "count": 2,
+   "dex": [
+    "base:classes5.dex",
+    "df_a_dex:classes15.dex"
+   ]
+  },
+  "rec_user_education_p": {
+   "count": 2,
+   "dex": [
+    "base:classes5.dex"
+   ]
+  },
+  "rec_user_popup_value": {
+   "count": 1,
+   "dex": [
+    "base:classes5.dex"
+   ]
+  },
+  "rec_user_refresh_value": {
+   "count": 1,
+   "dex": [
+    "base:classes5.dex"
+   ]
+  },
+  "rec_user_scene_value": {
+   "count": 1,
+   "dex": [
+    "base:classes5.dex"
+   ]
+  },
+  "rec_and_comment_request_opt": {
+   "count": 2,
+   "dex": [
+    "base:classes5.dex",
+    "base:classes9.dex"
+   ]
+  },
+  "rec_popup_mock_test_switch": {
+   "count": 1,
+   "dex": [
+    "base:classes5.dex"
+   ]
+  },
+  "rec_pages": {
+   "count": 2,
+   "dex": [
+    "base:classes5.dex",
+    "df_a_dex:classes27.dex"
+   ]
+  },
+  "rec_hit_cache_not_report": {
+   "count": 2,
+   "dex": [
+    "base:classes5.dex",
+    "df_a_dex:classes12.dex"
+   ]
+  },
+  "rec_timeout": {
+   "count": 3,
+   "dex": [
+    "base:classes5.dex",
+    "df_a_dex:classes11.dex",
+    "df_a_dex:classes12.dex"
+   ]
+  },
+  "rec_more_count": {
+   "count": 2,
+   "dex": [
+    "base:classes5.dex",
+    "df_a_dex:classes15.dex"
+   ]
+  },
+  "rec_affinity": {
+   "count": 2,
+   "dex": [
+    "base:classes5.dex",
+    "df_a_dex:classes.dex"
+   ]
+  },
+  "rec_poi": {
+   "count": 2,
+   "dex": [
+    "base:classes6.dex",
+    "df_a_dex:classes11.dex"
+   ]
+  },
+  "rec_user_dialog": {
+   "count": 1,
+   "dex": [
+    "base:classes6.dex"
+   ]
+  },
+  "rec_more_after_follow": {
+   "count": 1,
+   "dex": [
+    "base:classes6.dex"
+   ]
+  },
+  "rec_poi_list": {
+   "count": 1,
+   "dex": [
+    "base:classes6.dex"
+   ]
+  },
+  "rec_debug_info": {
+   "count": 2,
+   "dex": [
+    "base:classes6.dex",
+    "df_a_dex:classes16.dex"
+   ]
+  },
+  "rec_item_red_dot_id_list": {
+   "count": 1,
+   "dex": [
+    "base:classes6.dex"
+   ]
+  },
+  "rec_more_after_follow_index": {
+   "count": 1,
+   "dex": [
+    "base:classes6.dex"
+   ]
+  },
+  "rec_poi_id_list_v": {
+   "count": 1,
+   "dex": [
+    "base:classes6.dex"
+   ]
+  },
+  "rec_similiar_poi": {
+   "count": 1,
+   "dex": [
+    "base:classes6.dex"
+   ]
+  },
+  "rec_poi_re_tag_banner": {
+   "count": 2,
+   "dex": [
+    "base:classes6.dex",
+    "df_a_dex:classes11.dex"
+   ]
+  },
+  "rec_poi_re_tag_banner_v": {
+   "count": 1,
+   "dex": [
+    "base:classes6.dex"
+   ]
+  },
+  "rec_user_pop_up_in_fyp": {
+   "count": 1,
+   "dex": [
+    "base:classes7.dex"
+   ]
+  },
+  "rec_box_activity": {
+   "count": 1,
+   "dex": [
+    "base:classes7.dex"
+   ]
+  },
+  "rec_time": {
+   "count": 2,
+   "dex": [
+    "base:classes8.dex",
+    "df_a_dex:classes7.dex"
+   ]
+  },
+  "rec_path": {
+   "count": 2,
+   "dex": [
+    "base:classes9.dex",
+    "df_a_dex:classes24.dex"
+   ]
+  },
+  "rec_keyword": {
+   "count": 1,
+   "dex": [
+    "base:classes9.dex"
+   ]
+  },
+  "rec_user_card_into_friends_tab_": {
+   "count": 1,
+   "dex": [
+    "base:classes9.dex"
+   ]
+  },
+  "rec_user_card_into_rec_feed_": {
+   "count": 1,
+   "dex": [
+    "base:classes9.dex"
+   ]
+  },
+  "rec_card_remix": {
+   "count": 1,
+   "dex": [
+    "base:classes9.dex"
+   ]
+  },
+  "rec_cas": {
+   "count": 2,
+   "dex": [
+    "base:classes9.dex",
+    "df_a_dex:classes25.dex"
+   ]
+  },
+  "rec_score_info": {
+   "count": 1,
+   "dex": [
+    "base:classes9.dex"
+   ]
+  },
+  "rec_user_impression_cache": {
+   "count": 1,
+   "dex": [
+    "base:classes9.dex"
+   ]
+  },
+  "rec_impr_threshold": {
+   "count": 1,
+   "dex": [
+    "base:classes9.dex"
+   ]
+  },
+  "rec_select": {
+   "count": 1,
+   "dex": [
+    "df_a_dex:classes10.dex"
+   ]
+  },
+  "rec_select_play": {
+   "count": 1,
+   "dex": [
+    "df_a_dex:classes10.dex"
+   ]
+  },
+  "rec_product": {
+   "count": 1,
+   "dex": [
+    "df_a_dex:classes11.dex"
+   ]
+  },
+  "rec_session_cache_enable": {
+   "count": 1,
+   "dex": [
+    "df_a_dex:classes11.dex"
+   ]
+  },
+  "rec_virtual_word": {
+   "count": 2,
+   "dex": [
+    "df_a_dex:classes11.dex",
+    "df_a_dex:classes25.dex"
+   ]
+  },
+  "rec_virtual_word_group_id": {
+   "count": 2,
+   "dex": [
+    "df_a_dex:classes11.dex",
+    "df_a_dex:classes25.dex"
+   ]
+  },
+  "rec_poi_id_list": {
+   "count": 1,
+   "dex": [
+    "df_a_dex:classes11.dex"
+   ]
+  },
+  "rec_error": {
+   "count": 1,
+   "dex": [
+    "df_a_dex:classes12.dex"
+   ]
+  },
+  "rec_return_result": {
+   "count": 1,
+   "dex": [
+    "df_a_dex:classes12.dex"
+   ]
+  },
+  "rec_server_judge_duration": {
+   "count": 1,
+   "dex": [
+    "df_a_dex:classes12.dex"
+   ]
+  },
+  "rec_template_card": {
+   "count": 1,
+   "dex": [
+    "df_a_dex:classes13.dex"
+   ]
+  },
+  "rec_template_index": {
+   "count": 1,
+   "dex": [
+    "df_a_dex:classes13.dex"
+   ]
+  },
+  "rec_template_exceed_limit_toast": {
+   "count": 1,
+   "dex": [
+    "df_a_dex:classes13.dex"
+   ]
+  },
+  "rec_template_module": {
+   "count": 1,
+   "dex": [
+    "df_a_dex:classes13.dex"
+   ]
+  },
+  "rec_reason_type": {
+   "count": 2,
+   "dex": [
+    "df_a_dex:classes14.dex",
+    "df_a_dex:classes25.dex"
+   ]
+  },
+  "rec_video_click": {
+   "count": 1,
+   "dex": [
+    "df_a_dex:classes15.dex"
+   ]
+  },
+  "rec_video_show": {
+   "count": 1,
+   "dex": [
+    "df_a_dex:classes15.dex"
+   ]
+  },
+  "rec_previous_group_id": {
+   "count": 1,
+   "dex": [
+    "df_a_dex:classes16.dex"
+   ]
+  },
+  "rec_source_group_id": {
+   "count": 1,
+   "dex": [
+    "df_a_dex:classes16.dex"
+   ]
+  },
+  "rec_source_track_id": {
+   "count": 1,
+   "dex": [
+    "df_a_dex:classes16.dex"
+   ]
+  },
+  "rec_trigger": {
+   "count": 1,
+   "dex": [
+    "df_a_dex:classes16.dex"
+   ]
+  },
+  "rec_previous_page": {
+   "count": 1,
+   "dex": [
+    "df_a_dex:classes17.dex"
+   ]
+  },
+  "rec_show": {
+   "count": 5,
+   "dex": [
+    "df_a_dex:classes17.dex",
+    "df_a_dex:classes18.dex",
+    "df_a_dex:classes27.dex"
+   ]
+  },
+  "rec_clip_id": {
+   "count": 1,
+   "dex": [
+    "df_a_dex:classes17.dex"
+   ]
+  },
+  "rec_order": {
+   "count": 1,
+   "dex": [
+    "df_a_dex:classes17.dex"
+   ]
+  },
+  "rec_user_dialog_dismiss": {
+   "count": 1,
+   "dex": [
+    "df_a_dex:classes17.dex"
+   ]
+  },
+  "rec_user_dialog_display": {
+   "count": 1,
+   "dex": [
+    "df_a_dex:classes17.dex"
+   ]
+  },
+  "rec_user_type": {
+   "count": 2,
+   "dex": [
+    "df_a_dex:classes17.dex",
+    "df_a_dex:classes22.dex"
+   ]
+  },
+  "rec_panel_element_show": {
+   "count": 1,
+   "dex": [
+    "df_a_dex:classes17.dex"
+   ]
+  },
+  "rec_panel_show": {
+   "count": 1,
+   "dex": [
+    "df_a_dex:classes17.dex"
+   ]
+  },
+  "rec_panel_slide": {
+   "count": 1,
+   "dex": [
+    "df_a_dex:classes17.dex"
+   ]
+  },
+  "rec_cohost": {
+   "count": 1,
+   "dex": [
+    "df_a_dex:classes18.dex"
+   ]
+  },
+  "rec_solo": {
+   "count": 1,
+   "dex": [
+    "df_a_dex:classes18.dex"
+   ]
+  },
+  "rec_click": {
+   "count": 4,
+   "dex": [
+    "df_a_dex:classes18.dex",
+    "df_a_dex:classes27.dex"
+   ]
+  },
+  "rec_room_id": {
+   "count": 1,
+   "dex": [
+    "df_a_dex:classes18.dex"
+   ]
+  },
+  "rec_title": {
+   "count": 1,
+   "dex": [
+    "df_a_dex:classes19.dex"
+   ]
+  },
+  "rec_way": {
+   "count": 2,
+   "dex": [
+    "df_a_dex:classes19.dex",
+    "df_a_dex:classes7.dex"
+   ]
+  },
+  "rec_list": {
+   "count": 2,
+   "dex": [
+    "df_a_dex:classes19.dex",
+    "df_a_dex:classes9.dex"
+   ]
+  },
+  "rec_request_top": {
+   "count": 1,
+   "dex": [
+    "df_a_dex:classes19.dex"
+   ]
+  },
+  "rec_deleted": {
+   "count": 1,
+   "dex": [
+    "df_a_dex:classes2.dex"
+   ]
+  },
+  "rec_flag": {
+   "count": 1,
+   "dex": [
+    "df_a_dex:classes2.dex"
+   ]
+  },
+  "rec_add_item_interception_outer_fl": {
+   "count": 1,
+   "dex": [
+    "df_a_dex:classes2.dex"
+   ]
+  },
+  "rec_addr_un_rewrite_items": {
+   "count": 1,
+   "dex": [
+    "df_a_dex:classes2.dex"
+   ]
+  },
+  "rec_goods_card": {
+   "count": 1,
+   "dex": [
+    "df_a_dex:classes2.dex"
+   ]
+  },
+  "rec_order_submit_outer_add_on_modu": {
+   "count": 1,
+   "dex": [
+    "df_a_dex:classes2.dex"
+   ]
+  },
+  "rec_order_submit_outer_add_on_remi": {
+   "count": 1,
+   "dex": [
+    "df_a_dex:classes2.dex"
+   ]
+  },
+  "rec_ug_params": {
+   "count": 2,
+   "dex": [
+    "df_a_dex:classes2.dex",
+    "df_a_dex:classes20.dex"
+   ]
+  },
+  "rec_style_": {
+   "count": 1,
+   "dex": [
+    "df_a_dex:classes2.dex"
+   ]
+  },
+  "rec_auction_outer_flow": {
+   "count": 1,
+   "dex": [
+    "df_a_dex:classes20.dex"
+   ]
+  },
+  "rec_trends_outer_flow": {
+   "count": 1,
+   "dex": [
+    "df_a_dex:classes20.dex"
+   ]
+  },
+  "rec_auction": {
+   "count": 1,
+   "dex": [
+    "df_a_dex:classes20.dex"
+   ]
+  },
+  "rec_trends": {
+   "count": 1,
+   "dex": [
+    "df_a_dex:classes20.dex"
+   ]
+  },
+  "rec_request_latency_tech": {
+   "count": 1,
+   "dex": [
+    "df_a_dex:classes20.dex"
+   ]
+  },
+  "rec_ts": {
+   "count": 1,
+   "dex": [
+    "df_a_dex:classes21.dex"
+   ]
+  },
+  "rec_card": {
+   "count": 1,
+   "dex": [
+    "df_a_dex:classes21.dex"
+   ]
+  },
+  "rec_card_control_info": {
+   "count": 1,
+   "dex": [
+    "df_a_dex:classes21.dex"
+   ]
+  },
+  "rec_po_areas": {
+   "count": 1,
+   "dex": [
+    "df_a_dex:classes21.dex"
+   ]
+  },
+  "rec_users": {
+   "count": 1,
+   "dex": [
+    "df_a_dex:classes21.dex"
+   ]
+  },
+  "rec_user_big_card_view_holder": {
+   "count": 1,
+   "dex": [
+    "df_a_dex:classes22.dex"
+   ]
+  },
+  "rec_feed": {
+   "count": 1,
+   "dex": [
+    "df_a_dex:classes23.dex"
+   ]
+  },
+  "rec_audio_callback": {
+   "count": 1,
+   "dex": [
+    "df_a_dex:classes24.dex"
+   ]
+  },
+  "rec_candidate_clip_id": {
+   "count": 2,
+   "dex": [
+    "df_a_dex:classes24.dex",
+    "df_a_dex:classes27.dex"
+   ]
+  },
+  "rec_click_comment_model_score": {
+   "count": 1,
+   "dex": [
+    "df_a_dex:classes24.dex"
+   ]
+  },
+  "rec_comment": {
+   "count": 1,
+   "dex": [
+    "df_a_dex:classes24.dex"
+   ]
+  },
+  "rec_dislike": {
+   "count": 1,
+   "dex": [
+    "df_a_dex:classes24.dex"
+   ]
+  },
+  "rec_finish_weight": {
+   "count": 1,
+   "dex": [
+    "df_a_dex:classes24.dex"
+   ]
+  },
+  "rec_head": {
+   "count": 1,
+   "dex": [
+    "df_a_dex:classes24.dex"
+   ]
+  },
+  "rec_like_model_score": {
+   "count": 1,
+   "dex": [
+    "df_a_dex:classes24.dex"
+   ]
+  },
+  "rec_share": {
+   "count": 1,
+   "dex": [
+    "df_a_dex:classes24.dex"
+   ]
+  },
+  "rec_card_info": {
+   "count": 1,
+   "dex": [
+    "df_a_dex:classes25.dex"
+   ]
+  },
+  "rec_photo_search_guidance_outer_ma": {
+   "count": 1,
+   "dex": [
+    "df_a_dex:classes25.dex"
+   ]
+  },
+  "rec_photo_search_page_view_outer_m": {
+   "count": 1,
+   "dex": [
+    "df_a_dex:classes25.dex"
+   ]
+  },
+  "rec_scene": {
+   "count": 1,
+   "dex": [
+    "df_a_dex:classes25.dex"
+   ]
+  },
+  "rec_feed_features": {
+   "count": 2,
+   "dex": [
+    "df_a_dex:classes26.dex",
+    "df_a_dex:classes7.dex"
+   ]
+  },
+  "rec_mvp": {
+   "count": 1,
+   "dex": [
+    "df_a_dex:classes26.dex"
+   ]
+  },
+  "rec_request_id": {
+   "count": 1,
+   "dex": [
+    "df_a_dex:classes27.dex"
+   ]
+  },
+  "rec_room_selected_keyword_list": {
+   "count": 1,
+   "dex": [
+    "df_a_dex:classes27.dex"
+   ]
+  },
+  "rec_show_room_keyword_list": {
+   "count": 1,
+   "dex": [
+    "df_a_dex:classes27.dex"
+   ]
+  },
+  "rec_room": {
+   "count": 2,
+   "dex": [
+    "df_a_dex:classes27.dex",
+    "df_a_dex:classes7.dex"
+   ]
+  },
+  "rec_exit": {
+   "count": 1,
+   "dex": [
+    "df_a_dex:classes27.dex"
+   ]
+  },
+  "rec_submit": {
+   "count": 1,
+   "dex": [
+    "df_a_dex:classes27.dex"
+   ]
+  },
+  "rec_toast_show": {
+   "count": 1,
+   "dex": [
+    "df_a_dex:classes27.dex"
+   ]
+  },
+  "rec_trigger_result": {
+   "count": 1,
+   "dex": [
+    "df_a_dex:classes27.dex"
+   ]
+  },
+  "rec_failed": {
+   "count": 1,
+   "dex": [
+    "df_a_dex:classes27.dex"
+   ]
+  },
+  "rec_type_recent": {
+   "count": 1,
+   "dex": [
+    "df_a_dex:classes27.dex"
+   ]
+  },
+  "rec_feedscard": {
+   "count": 1,
+   "dex": [
+    "df_a_dex:classes27.dex"
+   ]
+  },
+  "rec_shop_button": {
+   "count": 1,
+   "dex": [
+    "df_a_dex:classes27.dex"
+   ]
+  },
+  "rec_order_center": {
+   "count": 1,
+   "dex": [
+    "df_a_dex:classes27.dex"
+   ]
+  },
+  "rec_module_load_time": {
+   "count": 1,
+   "dex": [
+    "df_a_dex:classes27.dex"
+   ]
+  },
+  "rec_sticker_show_duration": {
+   "count": 1,
+   "dex": [
+    "df_a_dex:classes3.dex"
+   ]
+  },
+  "rec_anchor_pop": {
+   "count": 1,
+   "dex": [
+    "df_a_dex:classes3.dex"
+   ]
+  },
+  "rec_user_id": {
+   "count": 1,
+   "dex": [
+    "df_a_dex:classes3.dex"
+   ]
+  },
+  "rec_user_number": {
+   "count": 1,
+   "dex": [
+    "df_a_dex:classes3.dex"
+   ]
+  },
+  "rec_source": {
+   "count": 2,
+   "dex": [
+    "df_a_dex:classes4.dex"
+   ]
+  },
+  "rec_create_idea_show_type": {
+   "count": 1,
+   "dex": [
+    "df_a_dex:classes5.dex"
+   ]
+  },
+  "rec_more_daily_keva_": {
+   "count": 1,
+   "dex": [
+    "df_a_dex:classes5.dex"
+   ]
+  },
+  "rec_more_feature_keva_": {
+   "count": 1,
+   "dex": [
+    "df_a_dex:classes5.dex"
+   ]
+  },
+  "rec_product_detail_inner_pdp_creat": {
+   "count": 1,
+   "dex": [
+    "df_a_dex:classes5.dex"
+   ]
+  },
+  "rec_impr_since": {
+   "count": 1,
+   "dex": [
+    "df_a_dex:classes6.dex"
+   ]
+  },
+  "rec_count": {
+   "count": 1,
+   "dex": [
+    "df_a_dex:classes7.dex"
+   ]
+  },
+  "rec_key": {
+   "count": 1,
+   "dex": [
+    "df_a_dex:classes7.dex"
+   ]
+  },
+  "rec_pt_id": {
+   "count": 1,
+   "dex": [
+    "df_a_dex:classes7.dex"
+   ]
+  },
+  "rec_status": {
+   "count": 1,
+   "dex": [
+    "df_a_dex:classes7.dex"
+   ]
+  },
+  "rec_reason_cnt": {
+   "count": 1,
+   "dex": [
+    "df_a_dex:classes8.dex"
+   ]
+  },
+  "rec_duration": {
+   "count": 2,
+   "dex": [
+    "df_a_dex:classes9.dex"
+   ]
+  },
+  "rec_page": {
+   "count": 2,
+   "dex": [
+    "df_a_dex:classes9.dex"
+   ]
+  },
+  "rec_has_more": {
+   "count": 1,
+   "dex": [
+    "df_a_dex:classes9.dex"
+   ]
+  },
+  "rec_modal_info_action": {
+   "count": 1,
+   "dex": [
+    "df_a_dex:classes9.dex"
+   ]
+  },
+  "rec_user_popup_pref": {
+   "count": 1,
+   "dex": [
+    "df_a_dex:classes9.dex"
+   ]
+  },
+  "rec_user_scene_track": {
+   "count": 1,
+   "dex": [
+    "df_a_dex:classes9.dex"
+   ]
+  }
+ },
+ "age_gender": {
+  "gender": {
+   "count": 33,
+   "dex": [
+    "base:classes.dex",
+    "base:classes14.dex",
+    "base:classes2.dex",
+    "base:classes3.dex",
+    "base:classes8.dex",
+    "df_a_dex:classes10.dex",
+    "df_a_dex:classes13.dex",
+    "df_a_dex:classes15.dex",
+    "df_a_dex:classes17.dex",
+    "df_a_dex:classes19.dex",
+    "df_a_dex:classes21.dex",
+    "df_a_dex:classes23.dex",
+    "df_a_dex:classes24.dex",
+    "df_a_dex:classes25.dex",
+    "df_a_dex:classes26.dex",
+    "df_a_dex:classes28.dex",
+    "df_a_dex:classes29.dex",
+    "df_a_dex:classes3.dex",
+    "df_a_dex:classes4.dex",
+    "df_a_dex:classes7.dex"
+   ]
+  },
+  "asia_beauty_gender_opt": {
+   "count": 3,
+   "dex": [
+    "base:classes10.dex",
+    "base:classes11.dex",
+    "df_a_dex:classes3.dex"
+   ]
+  },
+  "effect_gender_algo_resource_id": {
+   "count": 3,
+   "dex": [
+    "base:classes10.dex",
+    "base:classes11.dex",
+    "df_a_dex:classes3.dex"
+   ]
+  },
+  "live_beauty_gender_recognition_result": {
+   "count": 1,
+   "dex": [
+    "base:classes10.dex"
+   ]
+  },
+  "bach_scene_gender": {
+   "count": 2,
+   "dex": [
+    "base:classes11.dex",
+    "df_a_dex:classes4.dex"
+   ]
+  },
+  "enable_gender_difference": {
+   "count": 1,
+   "dex": [
+    "base:classes12.dex"
+   ]
+  },
+  "predicted_age_group": {
+   "count": 3,
+   "dex": [
+    "base:classes13.dex",
+    "base:classes3.dex",
+    "base:classes4.dex"
+   ]
+  },
+  "group_chat_manage_group": {
+   "count": 1,
+   "dex": [
+    "base:classes14.dex"
+   ]
+  },
+  "package_groups": {
+   "count": 1,
+   "dex": [
+    "base:classes14.dex"
+   ]
+  },
+  "manage_group": {
+   "count": 3,
+   "dex": [
+    "base:classes2.dex",
+    "base:classes8.dex",
+    "df_a_dex:classes.dex"
+   ]
+  },
+  "enable_storage_group": {
+   "count": 5,
+   "dex": [
+    "base:classes2.dex",
+    "base:classes8.dex",
+    "base:classes9.dex",
+    "df_a_dex:classes11.dex",
+    "df_a_dex:classes23.dex"
+   ]
+  },
+  "user_gender": {
+   "count": 2,
+   "dex": [
+    "base:classes2.dex",
+    "df_a_dex:classes23.dex"
+   ]
+  },
+  "image_group_id": {
+   "count": 1,
+   "dex": [
+    "base:classes3.dex"
+   ]
+  },
+  "last_prev_page_group_id": {
+   "count": 2,
+   "dex": [
+    "base:classes3.dex",
+    "base:classes6.dex"
+   ]
+  },
+  "nuj_gender_selection": {
+   "count": 2,
+   "dex": [
+    "base:classes4.dex",
+    "df_a_dex:classes19.dex"
+   ]
+  },
+  "gender_selection_page": {
+   "count": 3,
+   "dex": [
+    "base:classes5.dex",
+    "df_a_dex:classes.dex",
+    "df_a_dex:classes19.dex"
+   ]
+  },
+  "performance_logging_stage_group_sample_rates": {
+   "count": 1,
+   "dex": [
+    "base:classes7.dex"
+   ]
+  },
+  "message_group": {
+   "count": 1,
+   "dex": [
+    "base:classes8.dex"
+   ]
+  },
+  "genderFlag": {
+   "count": 1,
+   "dex": [
+    "df_a_dex:classes10.dex"
+   ]
+  },
+  "key_last_gender": {
+   "count": 1,
+   "dex": [
+    "df_a_dex:classes10.dex"
+   ]
+  },
+  "poi_ugc_detail_page_group": {
+   "count": 1,
+   "dex": [
+    "df_a_dex:classes11.dex"
+   ]
+  },
+  "on_stage_group_member_cnt": {
+   "count": 1,
+   "dex": [
+    "df_a_dex:classes13.dex"
+   ]
+  },
+  "ai_self_model_picture_gender": {
+   "count": 1,
+   "dex": [
+    "df_a_dex:classes15.dex"
+   ]
+  },
+  "genderContent": {
+   "count": 2,
+   "dex": [
+    "df_a_dex:classes17.dex"
+   ]
+  },
+  "genderType": {
+   "count": 2,
+   "dex": [
+    "df_a_dex:classes17.dex"
+   ]
+  },
+  "genderSource": {
+   "count": 2,
+   "dex": [
+    "df_a_dex:classes17.dex"
+   ]
+  },
+  "ad_topic_change_gender": {
+   "count": 1,
+   "dex": [
+    "df_a_dex:classes17.dex"
+   ]
+  },
+  "ad_topic_click_gender": {
+   "count": 1,
+   "dex": [
+    "df_a_dex:classes17.dex"
+   ]
+  },
+  "gender_content": {
+   "count": 1,
+   "dex": [
+    "df_a_dex:classes17.dex"
+   ]
+  },
+  "gender_edit": {
+   "count": 1,
+   "dex": [
+    "df_a_dex:classes17.dex"
+   ]
+  },
+  "gender_source": {
+   "count": 1,
+   "dex": [
+    "df_a_dex:classes17.dex"
+   ]
+  },
+  "gender_type": {
+   "count": 1,
+   "dex": [
+    "df_a_dex:classes17.dex"
+   ]
+  },
+  "gender_value": {
+   "count": 1,
+   "dex": [
+    "df_a_dex:classes17.dex"
+   ]
+  },
+  "open_gender": {
+   "count": 1,
+   "dex": [
+    "df_a_dex:classes17.dex"
+   ]
+  },
+  "genderselection": {
+   "count": 3,
+   "dex": [
+    "df_a_dex:classes19.dex",
+    "df_a_dex:classes3.dex"
+   ]
+  },
+  "exit_gender_selection": {
+   "count": 1,
+   "dex": [
+    "df_a_dex:classes19.dex"
+   ]
+  },
+  "gender_selection": {
+   "count": 1,
+   "dex": [
+    "df_a_dex:classes19.dex"
+   ]
+  },
+  "gender_status": {
+   "count": 1,
+   "dex": [
+    "df_a_dex:classes19.dex"
+   ]
+  },
+  "manage_group_repo_": {
+   "count": 1,
+   "dex": [
+    "df_a_dex:classes19.dex"
+   ]
+  },
+  "nuj_upload_gender_status": {
+   "count": 1,
+   "dex": [
+    "df_a_dex:classes19.dex"
+   ]
+  },
+  "genderSelection": {
+   "count": 1,
+   "dex": [
+    "df_a_dex:classes19.dex"
+   ]
+  },
+  "show_gender_selection": {
+   "count": 1,
+   "dex": [
+    "df_a_dex:classes19.dex"
+   ]
+  },
+  "image_group": {
+   "count": 1,
+   "dex": [
+    "df_a_dex:classes20.dex"
+   ]
+  },
+  "package_group_id": {
+   "count": 1,
+   "dex": [
+    "df_a_dex:classes28.dex"
+   ]
+  },
+  "m_predicted_age_group_classifier_latest": {
+   "count": 1,
+   "dex": [
+    "df_a_dex:classes29.dex"
+   ]
+  },
+  "predicted_age_group_classifier_latest": {
+   "count": 1,
+   "dex": [
+    "df_a_dex:classes29.dex"
+   ]
+  },
+  "gender_gan": {
+   "count": 1,
+   "dex": [
+    "df_a_dex:classes3.dex"
+   ]
+  },
+  "gendergan": {
+   "count": 1,
+   "dex": [
+    "df_a_dex:classes3.dex"
+   ]
+  },
+  "stage_group": {
+   "count": 1,
+   "dex": [
+    "df_a_dex:classes4.dex"
+   ]
+  },
+  "ttsocial_school_page_group_status_click": {
+   "count": 1,
+   "dex": [
+    "df_a_dex:classes6.dex"
+   ]
+  },
+  "ttsocial_school_page_group_status_show": {
+   "count": 1,
+   "dex": [
+    "df_a_dex:classes6.dex"
+   ]
+  },
+  "genderProbability": {
+   "count": 1,
+   "dex": [
+    "df_a_dex:classes7.dex"
+   ]
+  },
+  "gender_probability": {
+   "count": 1,
+   "dex": [
+    "df_a_dex:classes7.dex"
+   ]
+  },
+  "img_gender": {
+   "count": 1,
+   "dex": [
+    "df_a_dex:classes7.dex"
+   ]
+  }
+ },
+ "har_fields": {
+  "wchar_t": {
+   "count": 3,
+   "dex": [
+    "base:classes10.dex",
+    "df_a_dex:classes4.dex"
+   ]
+  },
+  "live_broadcast_har_model_for_driving_setting": {
+   "count": 3,
+   "dex": [
+    "base:classes10.dex",
+    "base:classes11.dex",
+    "df_a_dex:classes3.dex"
+   ]
+  },
+  "live_har_config": {
+   "count": 1,
+   "dex": [
+    "base:classes10.dex"
+   ]
+  },
+  "livesdk_har_status": {
+   "count": 2,
+   "dex": [
+    "base:classes10.dex",
+    "base:classes11.dex"
+   ]
+  },
+  "vote_option_char_num": {
+   "count": 1,
+   "dex": [
+    "base:classes12.dex"
+   ]
+  },
+  "vote_title_char_num": {
+   "count": 1,
+   "dex": [
+    "base:classes12.dex"
+   ]
+  },
+  "max_char_count_limit": {
+   "count": 1,
+   "dex": [
+    "base:classes13.dex"
+   ]
+  },
+  "char_index_": {
+   "count": 1,
+   "dex": [
+    "base:classes14.dex"
+   ]
+  },
+  "fully_customized_char_limit": {
+   "count": 1,
+   "dex": [
+    "base:classes14.dex"
+   ]
+  },
+  "skip_har_status": {
+   "count": 1,
+   "dex": [
+    "base:classes14.dex"
+   ]
+  },
+  "text_char_count": {
+   "count": 2,
+   "dex": [
+    "base:classes14.dex",
+    "df_a_dex:classes18.dex"
+   ]
+  },
+  "cur_har_last_left_right_att": {
+   "count": 2,
+   "dex": [
+    "base:classes4.dex",
+    "base:classes6.dex"
+   ]
+  },
+  "cur_har_last_result": {
+   "count": 1,
+   "dex": [
+    "base:classes4.dex"
+   ]
+  },
+  "cur_har_last_screen_up_down_att": {
+   "count": 2,
+   "dex": [
+    "base:classes4.dex",
+    "base:classes6.dex"
+   ]
+  },
+  "cur_har_last_status": {
+   "count": 5,
+   "dex": [
+    "base:classes4.dex",
+    "base:classes5.dex",
+    "base:classes6.dex",
+    "df_a_dex:classes22.dex",
+    "df_a_dex:classes24.dex"
+   ]
+  },
+  "cur_har_last_support_status": {
+   "count": 2,
+   "dex": [
+    "base:classes4.dex",
+    "base:classes6.dex"
+   ]
+  },
+  "cur_har_last_top_down_att": {
+   "count": 2,
+   "dex": [
+    "base:classes4.dex",
+    "base:classes6.dex"
+   ]
+  },
+  "enable_har_predict": {
+   "count": 1,
+   "dex": [
+    "base:classes4.dex"
+   ]
+  },
+  "smart_har_ml": {
+   "count": 2,
+   "dex": [
+    "base:classes4.dex",
+    "base:classes5.dex"
+   ]
+  },
+  "ai_remix_input_box_max_char_count": {
+   "count": 1,
+   "dex": [
+    "base:classes5.dex"
+   ]
+  },
+  "autofill_keyboard_delete_char_count": {
+   "count": 2,
+   "dex": [
+    "base:classes5.dex",
+    "df_a_dex:classes15.dex"
+   ]
+  },
+  "char_shift_exp": {
+   "count": 1,
+   "dex": [
+    "base:classes5.dex"
+   ]
+  },
+  "effect_publish_name_char_limit_hint": {
+   "count": 2,
+   "dex": [
+    "base:classes5.dex",
+    "df_a_dex:classes19.dex"
+   ]
+  },
+  "photo_mode_ai_smart_text_char_threshold_enable": {
+   "count": 2,
+   "dex": [
+    "base:classes5.dex",
+    "df_a_dex:classes15.dex"
+   ]
+  },
+  "photo_mode_ai_smart_text_min_char_count": {
+   "count": 2,
+   "dex": [
+    "base:classes5.dex",
+    "df_a_dex:classes15.dex"
+   ]
+  },
+  "single_char_nickname_ellipsize_fix": {
+   "count": 2,
+   "dex": [
+    "base:classes5.dex",
+    "base:classes6.dex"
+   ]
+  },
+  "sug_next_char_count": {
+   "count": 2,
+   "dex": [
+    "base:classes5.dex",
+    "df_a_dex:classes.dex"
+   ]
+  },
+  "sug_prefetch_char_limit": {
+   "count": 2,
+   "dex": [
+    "base:classes5.dex",
+    "df_a_dex:classes.dex"
+   ]
+  },
+  "tako_perf_top1_defer_video_char_threshold": {
+   "count": 2,
+   "dex": [
+    "base:classes5.dex",
+    "df_a_dex:classes14.dex"
+   ]
+  },
+  "test_comment_char_limit": {
+   "count": 2,
+   "dex": [
+    "base:classes5.dex",
+    "base:classes9.dex"
+   ]
+  },
+  "manifest_char_size": {
+   "count": 1,
+   "dex": [
+    "base:classes7.dex"
+   ]
+  },
+  "char_count_before_hint": {
+   "count": 1,
+   "dex": [
+    "base:classes8.dex"
+   ]
+  },
+  "has_char_limit_hint": {
+   "count": 1,
+   "dex": [
+    "base:classes8.dex"
+   ]
+  },
+  "char_limit": {
+   "count": 1,
+   "dex": [
+    "base:classes9.dex"
+   ]
+  },
+  "max_input_char_count": {
+   "count": 1,
+   "dex": [
+    "base:classes9.dex"
+   ]
+  },
+  "char_len": {
+   "count": 1,
+   "dex": [
+    "df_a_dex:classes11.dex"
+   ]
+  },
+  "abbr_char_cnt_lmt": {
+   "count": 1,
+   "dex": [
+    "df_a_dex:classes13.dex"
+   ]
+  },
+  "desc_char_cnt_lmt": {
+   "count": 1,
+   "dex": [
+    "df_a_dex:classes13.dex"
+   ]
+  },
+  "max_char_limit": {
+   "count": 1,
+   "dex": [
+    "df_a_dex:classes13.dex"
+   ]
+  },
+  "template_char_limit": {
+   "count": 1,
+   "dex": [
+    "df_a_dex:classes13.dex"
+   ]
+  },
+  "char_average_cost": {
+   "count": 1,
+   "dex": [
+    "df_a_dex:classes14.dex"
+   ]
+  },
+  "char_count_per_step": {
+   "count": 1,
+   "dex": [
+    "df_a_dex:classes14.dex"
+   ]
+  },
+  "char_count_strategy": {
+   "count": 1,
+   "dex": [
+    "df_a_dex:classes14.dex"
+   ]
+  },
+  "char_count_strategy_params": {
+   "count": 1,
+   "dex": [
+    "df_a_dex:classes14.dex"
+   ]
+  },
+  "bind_char_name": {
+   "count": 1,
+   "dex": [
+    "df_a_dex:classes15.dex"
+   ]
+  },
+  "wchar_size": {
+   "count": 1,
+   "dex": [
+    "df_a_dex:classes15.dex"
+   ]
+  },
+  "display_name_min_char_count": {
+   "count": 1,
+   "dex": [
+    "df_a_dex:classes18.dex"
+   ]
+  },
+  "ellipsis_char_count": {
+   "count": 1,
+   "dex": [
+    "df_a_dex:classes18.dex"
+   ]
+  },
+  "min_char_length": {
+   "count": 1,
+   "dex": [
+    "df_a_dex:classes29.dex"
+   ]
+  },
+  "enable_har_detect": {
+   "count": 1,
+   "dex": [
+    "df_a_dex:classes4.dex"
+   ]
+  },
+  "img_char_num": {
+   "count": 1,
+   "dex": [
+    "df_a_dex:classes7.dex"
+   ]
+  },
+  "img_char_uri": {
+   "count": 1,
+   "dex": [
+    "df_a_dex:classes7.dex"
+   ]
+  }
+ },
+ "kairos_fields": {
+  "kairos_casper_next_open_predict": {
+   "count": 2,
+   "dex": [
+    "base:classes14.dex",
+    "base:classes9.dex"
+   ]
+  },
+  "kairos_next_open_predict_config": {
+   "count": 2,
+   "dex": [
+    "base:classes14.dex",
+    "base:classes5.dex"
+   ]
+  },
+  "app_next_open_predict": {
+   "count": 2,
+   "dex": [
+    "base:classes4.dex",
+    "base:classes6.dex"
+   ]
+  },
+  "kairos_next_open_prediction_v1": {
+   "count": 2,
+   "dex": [
+    "base:classes4.dex",
+    "base:classes6.dex"
+   ]
+  },
+  "ml_kairos_accuracy": {
+   "count": 1,
+   "dex": [
+    "base:classes6.dex"
+   ]
+  },
+  "ml_kairos_daily_first_accuracy": {
+   "count": 1,
+   "dex": [
+    "base:classes6.dex"
+   ]
+  },
+  "ml_kairos_error": {
+   "count": 1,
+   "dex": [
+    "base:classes6.dex"
+   ]
+  },
+  "ml_kairos_next_open_accuracy": {
+   "count": 1,
+   "dex": [
+    "base:classes6.dex"
+   ]
+  },
+  "ml_kairos_prediction_generated": {
+   "count": 1,
+   "dex": [
+    "base:classes6.dex"
+   ]
+  },
+  "ml_kairos_process_first_foreground": {
+   "count": 1,
+   "dex": [
+    "base:classes6.dex"
+   ]
+  }
+ }
+}

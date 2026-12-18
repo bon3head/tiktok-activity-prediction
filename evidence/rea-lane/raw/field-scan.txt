@@ -1,0 +1,8 @@
+FIELD com.zhiliaoapp.musically.apk classes4.dex real_time_client_info_v2 LX/064L; LX/06j2;
+FIELD com.zhiliaoapp.musically.apk classes4.dex by_car_percent LX/06TX; Ljava/lang/Double;
+FIELD com.zhiliaoapp.musically.apk classes4.dex lie_down_percent LX/06TX; Ljava/lang/Double;
+FIELD com.zhiliaoapp.musically.apk classes4.dex static_percent LX/06TX; Ljava/lang/Double;
+FIELD com.zhiliaoapp.musically.apk classes4.dex walking_percent LX/06TX; Ljava/lang/Double;
+FIELD com.zhiliaoapp.musically.apk classes4.dex har_predict LX/06Xe; LX/06TX;
+FIELD com.zhiliaoapp.musically.apk classes4.dex play_time_predict LX/06Xe; LX/06t1;
+FIELD com.zhiliaoapp.musically.apk classes4.dex enable_har_predict Lcom/ss/android/ugc/aweme/experiment/consumption/PerformanceParamsWithRequestConfig; Z

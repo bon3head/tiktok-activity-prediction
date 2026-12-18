@@ -1,0 +1,4 @@
+targets found: {58862: 'kairos_next_open_predict_config', 58861: 'kairos_casper_next_open_predict'}
+('kairos_next_open_predict_config', 'LX/0S33;', 'LX/0S33;->invoke', 'virtual', 5)
+('kairos_casper_next_open_predict', 'LX/0S33;', 'LX/0S33;->invoke', 'virtual', 64)
+total xrefs 2

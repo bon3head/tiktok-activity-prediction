@@ -1,0 +1,6 @@
+*.xapk
+*.apk
+*.so
+*.dex
+*.epmock
+slices/
