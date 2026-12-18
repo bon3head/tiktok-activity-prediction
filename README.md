@@ -4,7 +4,7 @@ Static reverse engineering of TikTok Android 47.9.3, focused on on-device
 activity prediction, related behavioral models, server-controlled model
 delivery, and the device telemetry included in feed requests.
 
-![TikTok activity prediction infographic](assets/infographic.png)
+![TikTok activity prediction infographic](assets/infographic-neon.png)
 
 ## Key findings
 

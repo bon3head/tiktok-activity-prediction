@@ -1,0 +1,188 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="2600" viewBox="0 0 1600 2600" role="img" aria-labelledby="doc-title doc-desc">
+  <title id="doc-title">TikTok activity prediction</title>
+  <desc id="doc-desc">Reverse-engineering findings for Android 47.9.3 covering sensors, predictions, request fields, field meanings, server control, and unproven claims.</desc>
+  <style>
+    .title {
+      font-family: Inter, Arial, sans-serif;
+      font-size: 62px;
+      font-weight: 700;
+      fill: #F0EBE3;
+      letter-spacing: -1.1px;
+    }
+    .subtitle {
+      font-family: Inter, Arial, sans-serif;
+      font-size: 26px;
+      font-weight: 400;
+      fill: #9A948B;
+    }
+    .section-head {
+      font-family: Inter, Arial, sans-serif;
+      font-size: 30px;
+      font-weight: 600;
+      fill: #F0EBE3;
+      letter-spacing: -0.3px;
+    }
+    .col-head {
+      font-family: Inter, Arial, sans-serif;
+      font-size: 24px;
+      font-weight: 500;
+      fill: #857F76;
+    }
+    .body {
+      font-family: Inter, Arial, sans-serif;
+      font-size: 25px;
+      font-weight: 400;
+      fill: #DBD5CC;
+    }
+    .body-muted {
+      font-family: Inter, Arial, sans-serif;
+      font-size: 25px;
+      font-weight: 400;
+      fill: #B3ADA4;
+    }
+    .strong {
+      font-weight: 600;
+      fill: #F0EBE3;
+    }
+    .verdict {
+      fill: #9A948B;
+    }
+    .code {
+      font-family: "DejaVu Sans Mono", monospace;
+      font-size: 24px;
+      font-weight: 400;
+      fill: #D9D3CA;
+      white-space: pre;
+    }
+    .id-teal {
+      font-family: "DejaVu Sans Mono", monospace;
+      font-size: 24px;
+      font-weight: 400;
+      fill: #5dbcc3;
+      white-space: pre;
+    }
+    .id-ember {
+      font-family: "DejaVu Sans Mono", monospace;
+      font-size: 24px;
+      font-weight: 400;
+      fill: #de6907;
+      white-space: pre;
+    }
+    .arrow {
+      fill: #de6907;
+    }
+    .punct {
+      fill: #857F76;
+    }
+    .footer {
+      font-family: Inter, Arial, sans-serif;
+      font-size: 22px;
+      font-weight: 400;
+      fill: #8C867D;
+    }
+    .footer-mono {
+      font-family: "DejaVu Sans Mono", monospace;
+      font-size: 22px;
+      font-weight: 400;
+      fill: #9E988F;
+    }
+  </style>
+
+  <!-- Canvas background -->
+  <rect x="0" y="0" width="1600" height="2600" fill="#111112"/>
+
+  <!-- Header -->
+  <line x1="120" y1="96" x2="176" y2="96" stroke="#de6907" stroke-width="3"/>
+  <text x="120" y="178" class="title">TikTok activity prediction</text>
+  <text x="120" y="228" class="subtitle">Reverse-engineering findings · Android 47.9.3</text>
+
+  <!-- 1. Sensors -->
+  <line x1="120" y1="288" x2="1480" y2="288" stroke="#343236" stroke-width="1"/>
+  <text x="120" y="342" class="section-head">Sensors</text>
+  <text x="120" y="404" class="body">Accelerometer + gyroscope <tspan class="arrow">→</tspan> <tspan class="id-teal">SmartHARServiceImpl</tspan> <tspan class="arrow">→</tspan> downloaded model <tspan class="id-ember">har_service_android</tspan></text>
+  <text x="120" y="460" class="body-muted">No Android activity-recognition API. No permission prompt for motion sensors.</text>
+
+  <!-- 2. Predictions -->
+  <line x1="120" y1="528" x2="1480" y2="528" stroke="#343236" stroke-width="1"/>
+  <text x="120" y="582" class="section-head">Predictions</text>
+
+  <text x="120" y="638" class="col-head">Identifier</text>
+  <text x="640" y="638" class="col-head">Meaning</text>
+  <line x1="120" y1="656" x2="1480" y2="656" stroke="#2D2C2F" stroke-width="1"/>
+
+  <text x="120" y="702" class="id-teal">har_predict</text>
+  <text x="640" y="702" class="body">still / walking / lying down / in car percentages</text>
+  <line x1="120" y1="722" x2="1480" y2="722" stroke="#242326" stroke-width="1"/>
+
+  <text x="120" y="758" class="id-teal">ohr_predict</text>
+  <text x="640" y="758" class="body">left-hand vs right-hand probability</text>
+  <line x1="120" y1="778" x2="1480" y2="778" stroke="#242326" stroke-width="1"/>
+
+  <text x="120" y="814" class="id-teal">play_time_predict</text>
+  <text x="640" y="814" class="body">chance of watching past 2s, 8s, 12s</text>
+  <line x1="120" y1="834" x2="1480" y2="834" stroke="#242326" stroke-width="1"/>
+
+  <text x="120" y="870" class="id-teal">enhance_drowsy</text>
+  <text x="640" y="870" class="body">likely dozing state</text>
+  <line x1="120" y1="890" x2="1480" y2="890" stroke="#242326" stroke-width="1"/>
+
+  <text x="120" y="926" class="id-teal">kairos_casper_next_open_predict</text>
+  <text x="640" y="926" class="body">predicted next app open</text>
+
+  <!-- 3. Request fields -->
+  <line x1="120" y1="988" x2="1480" y2="988" stroke="#343236" stroke-width="1"/>
+  <text x="120" y="1042" class="section-head">Request fields</text>
+  <text x="120" y="1102" class="body"><tspan class="id-ember">real_time_client_info_v2</tspan> wraps <tspan class="id-teal">device_info</tspan>.</text>
+  <text x="120" y="1148" class="body">About <tspan class="strong">190</tspan> request fields. <tspan class="id-teal">device_info</tspan> has <tspan class="strong">29</tspan> fields.</text>
+
+  <line x1="121" y1="1192" x2="121" y2="1420" stroke="#3C3A3F" stroke-width="2"/>
+  <text x="148" y="1216" class="id-ember" xml:space="preserve">real_time_client_info_v2</text>
+  <text x="148" y="1254" class="id-teal" xml:space="preserve">  device_info</text>
+  <text x="148" y="1292" class="code" xml:space="preserve">    <tspan class="id-teal">har_predict</tspan> <tspan class="punct">{</tspan> static, walking, lie_down, by_car <tspan class="punct">}</tspan></text>
+  <text x="148" y="1330" class="code" xml:space="preserve">    <tspan class="id-teal">ohr_predict</tspan> <tspan class="punct">{</tspan> left, right, confidence <tspan class="punct">}</tspan></text>
+  <text x="148" y="1368" class="code" xml:space="preserve">    <tspan class="id-teal">play_time_predict</tspan> <tspan class="punct">{</tspan> gt2s, gt8s, gt12s <tspan class="punct">}</tspan></text>
+  <text x="148" y="1406" class="code" xml:space="preserve">    <tspan class="id-teal">app_ads_detect_rsp</tspan> <tspan class="punct">{</tspan> detect bitmap, install bitmap, version <tspan class="punct">}</tspan></text>
+
+  <!-- 4. What fields mean -->
+  <line x1="120" y1="1482" x2="1480" y2="1482" stroke="#343236" stroke-width="1"/>
+  <text x="120" y="1536" class="section-head">What fields mean</text>
+
+  <text x="120" y="1604" class="id-teal">battery_pct / is_charge</text>
+  <text x="640" y="1604" class="body">battery level and charging state</text>
+  <line x1="120" y1="1624" x2="1480" y2="1624" stroke="#242326" stroke-width="1"/>
+
+  <text x="120" y="1660" class="id-teal">brightness.env_light</text>
+  <text x="640" y="1660" class="body">ambient light around the phone</text>
+  <line x1="120" y1="1680" x2="1480" y2="1680" stroke="#242326" stroke-width="1"/>
+
+  <text x="120" y="1716" class="id-teal">thermals_state</text>
+  <text x="640" y="1716" class="body">how hot the phone is running</text>
+  <line x1="120" y1="1736" x2="1480" y2="1736" stroke="#242326" stroke-width="1"/>
+
+  <text x="120" y="1772" class="id-teal">app_ads_detect_rsp</text>
+  <text x="640" y="1772" class="body">yes/no bits for a server-defined installed-app watchlist</text>
+  <line x1="120" y1="1792" x2="1480" y2="1792" stroke="#242326" stroke-width="1"/>
+
+  <text x="120" y="1828" class="id-ember">enable_har_predict</text>
+  <text x="640" y="1828" class="body">server switch for activity prediction</text>
+
+  <!-- 5. Server control -->
+  <line x1="120" y1="1896" x2="1480" y2="1896" stroke="#343236" stroke-width="1"/>
+  <text x="120" y="1950" class="section-head">Server control</text>
+  <text x="120" y="2012" class="body"><tspan class="strong">13</tspan> models ship in the app. <tspan class="strong">140+</tspan> model names referenced.</text>
+  <text x="120" y="2058" class="body"><tspan class="strong">Pitaya</tspan> can deliver more models after install.</text>
+  <text x="120" y="2104" class="body">Server gates decide whether features run. No user toggle found.</text>
+
+  <!-- 6. Limitations -->
+  <line x1="120" y1="2170" x2="1480" y2="2170" stroke="#343236" stroke-width="1"/>
+  <text x="120" y="2224" class="section-head">Limitations</text>
+  <text x="120" y="2284" class="body">Gate defaults and per-account activation are not in the client.</text>
+  <text x="120" y="2328" class="body">Runtime-delivered model weights are not in the package.</text>
+  <text x="120" y="2372" class="body">Server-side use and retention cannot be determined from the client.</text>
+  <text x="120" y="2416" class="body">The iOS app was not examined.</text>
+
+  <!-- Footer -->
+  <line x1="120" y1="2474" x2="1480" y2="2474" stroke="#343236" stroke-width="1"/>
+  <text x="120" y="2524" class="footer">Static analysis only · XAPK SHA-256 <tspan class="footer-mono">36d59cd3…349c48</tspan> · <tspan class="footer-mono">lie_down_percent</tspan>: <tspan class="footer-mono">classes4.dex</tspan> string 54532</text>
+</svg>
